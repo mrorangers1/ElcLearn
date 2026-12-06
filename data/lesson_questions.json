@@ -1,0 +1,3728 @@
+{
+"version": 1,
+"questions": [
+{
+"options": [
+"10A",
+"6.25A",
+"20A",
+"7.14A"
+],
+"id": "lsn-ac-analysis-1",
+"topic": "正弦稳态分析：相量法全流程",
+"type": "choice",
+"difficulty": 2,
+"stem": "RLC 串联 R=8Ω、XL=10Ω、XC=4Ω，接 100V 电源，电流为？",
+"answer": "A",
+"explain": "Z=8+j6=10∠36.9°；I=100/10=10A。电抗先代数相加（10−4=6）再合成。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"56.56∠8.1°A",
+"28.28∠8.1°A",
+"56.56∠16.2°A",
+"80∠0°A"
+],
+"id": "lsn-ac-analysis-2",
+"topic": "正弦稳态分析：相量法全流程",
+"type": "choice",
+"difficulty": 3,
+"stem": "上例中若电源改为 200∠0°V，总电流为？",
+"answer": "A",
+"explain": "线性电路电压加倍、电流加倍（齐次性），相位不变：28.28×2=56.56A。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"超前 90°",
+"滞后 90°",
+"超前 45°",
+"同相"
+],
+"id": "lsn-ac-phasor-1",
+"topic": "正弦量与相量：把微分方程变代数",
+"type": "choice",
+"difficulty": 2,
+"stem": "u1=220√2·sin(ωt+45°)，u2=220√2·sin(ωt−45°)，u1 相对 u2 的关系是？",
+"answer": "A",
+"explain": "相位差=初相之差 45−(−45)=90°，为正即超前。相位差与计时起点无关。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"20√3∠0°A",
+"40∠0°A",
+"20∠0°A",
+"20√3∠60°A"
+],
+"id": "lsn-ac-phasor-2",
+"topic": "正弦量与相量：把微分方程变代数",
+"type": "choice",
+"difficulty": 2,
+"stem": "两同频率相量 İ1=20∠30°A、İ2=20∠−30°A，其和为？",
+"answer": "A",
+"explain": "直角坐标相加：(17.3+j10)+(17.3−j10)=34.6+j0=20√3∠0°。虚部抵消是这类对称题的标志。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"500VA、0.6",
+"700VA、0.43",
+"500VA、0.8",
+"400VA、0.75"
+],
+"id": "lsn-ac-power-1",
+"topic": "功率与功率因数提高",
+"type": "choice",
+"difficulty": 2,
+"stem": "某电路 P=300W、Q=400var，视在功率与功率因数为？",
+"answer": "A",
+"explain": "S=√(300²+400²)=500VA；cosφ=P/S=0.6。3-4-5 功率三角形。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"电源侧电流减小、负载工作状态不变",
+"负载电流减小",
+"负载功率因数提高",
+"线路损耗增大"
+],
+"id": "lsn-ac-power-2",
+"topic": "功率与功率因数提高",
+"type": "choice",
+"difficulty": 2,
+"stem": "并联电容补偿后，下列说法正确的是？",
+"answer": "A",
+"explain": "补偿只改变电源侧（线路）的无功与电流；负载电压不变，其电流、功率、功率因数都不变。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"让低频通过、衰减高频",
+"让高频通过",
+"全部通过",
+"全部阻断"
+],
+"id": "lsn-analog-processing-1",
+"topic": "模拟信号处理",
+"type": "choice",
+"difficulty": 2,
+"stem": "RC 低通滤波器的作用是？",
+"answer": "A",
+"explain": "电容\"通高频阻低频\"（高频旁路到地），输出取电容电压 → 通低频阻高频。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"剪力斜直线、弯矩抛物线",
+"剪力水平、弯矩斜线",
+"都是抛物线",
+"都是水平线"
+],
+"id": "lsn-bending-1",
+"topic": "弯曲：内力与应力",
+"type": "choice",
+"difficulty": 2,
+"stem": "简支梁受均布载荷 q 时，剪力图与弯矩图形状为？",
+"answer": "A",
+"explain": "q→剪力斜率（斜线）、剪力→弯矩斜率（抛物线）——q 向下剪力递减、弯矩开口向下。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"6.67×10⁵mm³",
+"6.67×10⁴mm³",
+"3.33×10⁵mm³",
+"2×10⁵mm³"
+],
+"id": "lsn-bending-2",
+"topic": "弯曲：内力与应力",
+"type": "choice",
+"difficulty": 2,
+"stem": "矩形截面梁 b=100mm、h=200mm，抗弯截面系数 W 为？",
+"answer": "A",
+"explain": "W=bh²/6=100×40000/6=6.67×10⁵mm³——高度加倍 W 变四倍。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"流速最大、压强最小",
+"流速最小、压强最大",
+"都最大",
+"都最小"
+],
+"id": "lsn-bernoulli-1",
+"topic": "连续性方程与伯努利方程",
+"type": "choice",
+"difficulty": 2,
+"stem": "文丘里管喉部（截面最小处）的压强与流速特点是？",
+"answer": "A",
+"explain": "连续性使喉部流速最大，伯努利使压强最小——\"快处压低\"。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"28μA、1.4mA",
+"30μA、1.5mA",
+"40μA、2mA",
+"28μA、28mA"
+],
+"id": "lsn-bjt-bias-1",
+"topic": "三极管与静态工作点",
+"type": "choice",
+"difficulty": 2,
+"stem": "固定偏置电路 UCC=12V、RB=400kΩ、β=50，静态 IB 与 IC 为？（UBE=0.7V）",
+"answer": "A",
+"explain": "IB=(12−0.7)/400k=28μA；IC=50×28μA=1.4mA。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"Q 点过高产生饱和失真",
+"Q 点过低产生截止失真",
+"交越失真",
+"频率失真"
+],
+"id": "lsn-bjt-bias-2",
+"topic": "三极管与静态工作点",
+"type": "choice",
+"difficulty": 2,
+"stem": "共射放大电路输出波形底部被削平，原因是？",
+"answer": "A",
+"explain": "输出与输入反相：输入正半周对应输出负半周，Q 点过高时三极管进入饱和区，输出底部削平。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"经外电路从负极流向正极",
+"从正极流向负极",
+"不流动",
+"在溶液中流动"
+],
+"id": "lsn-chem-equilibrium-1",
+"topic": "反应速率、平衡与电化学",
+"type": "choice",
+"difficulty": 2,
+"stem": "原电池中电子的流向是？",
+"answer": "A",
+"explain": "负极失电子（氧化）经外电路流向正极（还原）——电流方向与电子流向相反。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"氧化型物质氧化性越强",
+"还原型还原性越强",
+"氧化性越弱",
+"与氧化还原无关"
+],
+"id": "lsn-chem-equilibrium-2",
+"topic": "反应速率、平衡与电化学",
+"type": "choice",
+"difficulty": 2,
+"stem": "电极电势 E 越大，说明该电对？",
+"answer": "A",
+"explain": "E 是得电子能力的度量：E 大氧化性强；E 小则还原型还原性强。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"加成反应",
+"取代反应",
+"氧化反应",
+"聚合反应"
+],
+"id": "lsn-chem-organic-1",
+"topic": "有机化学",
+"type": "choice",
+"difficulty": 2,
+"stem": "乙烯使溴水褪色的反应类型是？",
+"answer": "A",
+"explain": "CH₂=CH₂+Br₂→CH₂BrCH₂Br——双键特征加成；甲烷与氯气光照才是取代。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"正四面体",
+"平面正方形",
+"直线形",
+"三角锥"
+],
+"id": "lsn-chem-organic-2",
+"topic": "有机化学",
+"type": "choice",
+"difficulty": 2,
+"stem": "甲烷分子的空间构型是？",
+"answer": "A",
+"explain": "甲烷 sp³ 杂化正四面体——苯是平面六边形，两者是构型题双常客。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"10⁻⁵ mol/L",
+"10⁵ mol/L",
+"5 mol/L",
+"10⁻⁹ mol/L"
+],
+"id": "lsn-chem-solution-1",
+"topic": "溶液与酸碱平衡",
+"type": "choice",
+"difficulty": 2,
+"stem": "某溶液 pH=5，其 [H⁺] 为？",
+"answer": "A",
+"explain": "[H⁺]=10^(−pH)=10⁻⁵ mol/L——pH 与浓度是对数关系。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"向逆反应（吸热）方向移动",
+"向正反应方向移动",
+"不移动",
+"先正后逆"
+],
+"id": "lsn-chem-solution-2",
+"topic": "溶液与酸碱平衡",
+"type": "choice",
+"difficulty": 2,
+"stem": "放热反应达到平衡后升高温度，平衡将？",
+"answer": "A",
+"explain": "升温使平衡向吸热方向移动——但升温加快反应速率，方向与快慢别混。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"0、1、2",
+"1、2、3",
+"0、1、2、3",
+"任意"
+],
+"id": "lsn-chem-structure-1",
+"topic": "物质结构",
+"type": "choice",
+"difficulty": 2,
+"stem": "主量子数 n=3 时，角量子数 l 可取的值是？",
+"answer": "A",
+"explain": "l 取 0~n−1：n=3 → l=0(3s)、1(3p)、2(3d)。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"原子晶体",
+"分子晶体",
+"离子晶体",
+"金属晶体"
+],
+"id": "lsn-chem-structure-2",
+"topic": "物质结构",
+"type": "choice",
+"difficulty": 2,
+"stem": "金刚石的晶体类型是？",
+"answer": "A",
+"explain": "金刚石由共价键空间网状构成——原子晶体，自然界最硬物质；干冰 CO₂ 才是分子晶体。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"恒为负",
+"恒为正",
+"与电流方向有关",
+"恒为零"
+],
+"id": "lsn-circuit-101-1",
+"topic": "电路分析第一课：从 KCL/KVL 到节点电压法",
+"type": "choice",
+"difficulty": 2,
+"stem": "节点电压方程中互电导的符号是？",
+"answer": "A",
+"explain": "自电导恒正（相连电导之和），互电导恒负（公共电导），这是写方程时的符号约定。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"7V",
+"8V",
+"6V",
+"9V"
+],
+"id": "lsn-circuit-101-2",
+"topic": "电路分析第一课：从 KCL/KVL 到节点电压法",
+"type": "choice",
+"difficulty": 2,
+"stem": "上题中若 8V 支路改为 4V 串 4Ω，则 Ua 变为？",
+"answer": "A",
+"explain": "Ua=(12/2+4/4)/1=(6+1)/1=7V。分子是各支路等效电流源之和，分母是电导之和。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"(12−Ua)/4",
+"Ua/4",
+"(Ua−12)/4",
+"12/4"
+],
+"id": "lsn-circuit-101-3",
+"topic": "电路分析第一课：从 KCL/KVL 到节点电压法",
+"type": "choice",
+"difficulty": 3,
+"stem": "节点 a 经 4Ω 电阻接 12V 电压源正极（负极接地），该支路流入 a 的电流表达式为？",
+"answer": "A",
+"explain": "支路电流从电压源侧流向节点：i=(12−Ua)/4；若写成 (Ua−12)/4 则是流出方向，列 KCL 时符号要对应。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"220V",
+"311V",
+"156V",
+"440V"
+],
+"id": "lsn-circuit-dc-ac-1",
+"topic": "电路基础：直流与交流",
+"type": "choice",
+"difficulty": 2,
+"stem": "正弦电压最大值 311V，有效值为？",
+"answer": "A",
+"explain": "U=Um/√2=311/1.414=220V——市电 220V 是有效值。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"轴向拉伸 + 弯曲（M=Fe）",
+"纯拉伸",
+"纯弯曲",
+"扭转"
+],
+"id": "lsn-combined-buckling-1",
+"topic": "组合变形与压杆稳定",
+"type": "choice",
+"difficulty": 2,
+"stem": "偏心拉伸（力 F 偏心距 e）的应力相当于？",
+"answer": "A",
+"explain": "力向形心简化：σ=F/A±Fe/W——偏心距 e 越大弯曲项越大。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"1:4（两端固定是铰支的 4 倍）",
+"1:2",
+"1:1",
+"4:1"
+],
+"id": "lsn-combined-buckling-2",
+"topic": "组合变形与压杆稳定",
+"type": "choice",
+"difficulty": 2,
+"stem": "两端铰支与两端固定的压杆（其他相同），临界力之比为？",
+"answer": "A",
+"explain": "Pcr∝1/μ²：μ=1 vs μ=0.5 → (1/1²):(1/0.5²)=1:4——约束越强临界力越大。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"运算器和控制器",
+"内存和硬盘",
+"主机和外设",
+"输入和输出"
+],
+"id": "lsn-computer-system-1",
+"topic": "计算机系统组成",
+"type": "choice",
+"difficulty": 2,
+"stem": "CPU 由哪两部分组成？",
+"answer": "A",
+"explain": "运算器+控制器=CPU——内存是独立的存储部件，不属于 CPU。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"63.7Ω",
+"127Ω",
+"31.8Ω",
+"200Ω"
+],
+"id": "lsn-conduction-magnet-1",
+"topic": "恒定电场与恒定磁场：接地电阻与安培环路",
+"type": "choice",
+"difficulty": 2,
+"stem": "半球接地体 a=0.5m、ρ=200Ω·m，接地电阻为？",
+"answer": "A",
+"explain": "R=ρ/(2πa)=200/(2π×0.5)=63.7Ω。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"4 倍",
+"2 倍",
+"1 倍",
+"1/2"
+],
+"id": "lsn-conduction-magnet-2",
+"topic": "恒定电场与恒定磁场：接地电阻与安培环路",
+"type": "choice",
+"difficulty": 2,
+"stem": "长直导线电流加倍、距离减半，磁感应强度变为原来的？",
+"answer": "A",
+"explain": "B∝I/r：I×2、r÷2 → B×4。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"提交投标文件截止时间的同一时间",
+"截止时间之前",
+"截止后一周",
+"任意时间"
+],
+"id": "lsn-construction-law-1",
+"topic": "建筑法与招标投标法",
+"type": "choice",
+"difficulty": 2,
+"stem": "开标时间应当是？",
+"answer": "A",
+"explain": "开标与投标截止同一时间——保证公平，截止后不得再接收投标文件。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"投标是要约、中标通知书是承诺",
+"投标是承诺、中标是要约",
+"都是要约",
+"都是承诺"
+],
+"id": "lsn-contract-ip-1",
+"topic": "合同法与知识产权",
+"type": "choice",
+"difficulty": 2,
+"stem": "招标投标中，投标与中标通知书分别属于？",
+"answer": "A",
+"explain": "投标=要约（投标人提出条件），中标通知书=承诺（招标人同意）——合同自承诺生效时成立。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"20 年",
+"10 年",
+"50 年",
+"永久"
+],
+"id": "lsn-contract-ip-2",
+"topic": "合同法与知识产权",
+"type": "choice",
+"difficulty": 2,
+"stem": "我国发明专利的保护期限为？",
+"answer": "A",
+"explain": "发明 20 年、实用新型 10 年、外观设计 15 年——均自申请日起算，不可续展。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"开路电压除以短路电流",
+"受控源开路后串并联",
+"受控源短路后串并联",
+"所有源置零后串并联"
+],
+"id": "lsn-controlled-sources-1",
+"topic": "受控源与最大功率传输",
+"type": "choice",
+"difficulty": 2,
+"stem": "求含受控源二端网络的等效内阻，正确做法是？",
+"answer": "A",
+"explain": "受控源不能置零（控制关系会丢），用 Uoc/Isc 或外加电源法。这是真题方法判断题的固定答案。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"6Ω、24W",
+"6Ω、96W",
+"3Ω、32W",
+"12Ω、16W"
+],
+"id": "lsn-controlled-sources-2",
+"topic": "受控源与最大功率传输",
+"type": "choice",
+"difficulty": 2,
+"stem": "某网络戴维南等效为 24V 串 6Ω，负载获得最大功率时 RL 与 Pmax 为？",
+"answer": "A",
+"explain": "匹配 RL=Req=6Ω；Pmax=24²/(4×6)=576/24=24W。分母是 4Req。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"每个分电路都保留",
+"与独立源一起置零",
+"只在第一个分电路保留",
+"换算成电阻"
+],
+"id": "lsn-controlled-sources-3",
+"topic": "受控源与最大功率传输",
+"type": "choice",
+"difficulty": 3,
+"stem": "用叠加定理分析含受控源电路时，受控源应？",
+"answer": "A",
+"explain": "受控源不是独立激励，不能置零；它在每个分电路中随控制量变化，最后叠加的是各分电路的响应。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"向上（与加速度相反）",
+"向下",
+"与速度同向",
+"不需要加"
+],
+"id": "lsn-dalembert-virtual-1",
+"topic": "达朗贝尔与虚位移",
+"type": "choice",
+"difficulty": 2,
+"stem": "用动静法分析加速下降的物体（加速度 a 向下），应加的惯性力方向是？",
+"answer": "A",
+"explain": "惯性力 F*=−ma 总与加速度方向相反——加速下降时惯性力向上。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"110010",
+"101010",
+"100110",
+"111100"
+],
+"id": "lsn-data-representation-1",
+"topic": "信息表示与编码",
+"type": "choice",
+"difficulty": 2,
+"stem": "十进制数 50 对应的二进制数是？",
+"answer": "A",
+"explain": "50=32+16+2=110010——按权凑数或除 2 取余。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"152A",
+"211A",
+"122A",
+"80A"
+],
+"id": "lsn-demand-factor-1",
+"topic": "需要系数法",
+"type": "choice",
+"difficulty": 2,
+"stem": "设备组 Pe=200kW、Kd=0.4、cosφ=0.8（tanφ=0.75），计算电流约为？（U=380V）",
+"answer": "A",
+"explain": "全链条：Pjs=0.4×200=80kW；Qjs=80×0.75=60kvar；Sjs=√(80²+60²)=100kVA；Ijs=Sjs/(√3U)=100/(1.732×0.38)=152A——需要系数法四步一环都不能少。",
+"library": "gpd",
+"auto": false
+},
+{
+"options": [
+"变号",
+"不变",
+"变为零",
+"变为倒数"
+],
+"id": "lsn-determinant-matrix-1",
+"topic": "行列式与矩阵",
+"type": "choice",
+"difficulty": 2,
+"stem": "交换行列式的两行，行列式的值？",
+"answer": "A",
+"explain": "换两行（列）变号——行列式性质第一条，配合\"两行相同则为零\"使用。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"B⁻¹A⁻¹",
+"A⁻¹B⁻¹",
+"AB",
+"E"
+],
+"id": "lsn-determinant-matrix-2",
+"topic": "行列式与矩阵",
+"type": "choice",
+"difficulty": 2,
+"stem": "(AB)⁻¹ 等于？",
+"answer": "A",
+"explain": "乘积的逆要反转顺序：B⁻¹A⁻¹——验证 (AB)(B⁻¹A⁻¹)=A(BB⁻¹)A⁻¹=E。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"0.2",
+"0.1",
+"0.4",
+"0.8"
+],
+"id": "lsn-diffraction-polar-1",
+"topic": "光的衍射与偏振",
+"type": "choice",
+"difficulty": 2,
+"stem": "光栅常数 d=4μm，λ=400nm 的光垂直入射，二级主极大 sinφ 为？",
+"answer": "A",
+"explain": "sinφ=kλ/d=2×400/4000=0.2。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"I₀/2",
+"I₀/4",
+"I₀",
+"I₀/8"
+],
+"id": "lsn-diffraction-polar-2",
+"topic": "光的衍射与偏振",
+"type": "choice",
+"difficulty": 2,
+"stem": "偏振光以 θ=45° 通过偏振片，出射光强为？",
+"answer": "A",
+"explain": "I=I₀cos²45°=I₀×(√2/2)²=I₀/2。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"8kHz",
+"4kHz",
+"2kHz",
+"16kHz"
+],
+"id": "lsn-digital-signal-1",
+"topic": "数字信号与信息",
+"type": "choice",
+"difficulty": 2,
+"stem": "信号最高频率 fmax=4kHz，采样频率至少为？",
+"answer": "A",
+"explain": "fs≥2fmax=8kHz——电话语音 4kHz 带宽用 8kHz 采样（正是 PCM 标准）。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"1/4096",
+"1/12",
+"1/1024",
+"1/2048"
+],
+"id": "lsn-digital-signal-2",
+"topic": "数字信号与信息",
+"type": "choice",
+"difficulty": 2,
+"stem": "12 位 A/D 转换器的分辨率是？",
+"answer": "A",
+"explain": "1/2¹²=1/4096——位数越多分辨率越高。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"0.3V",
+"0.7V",
+"1.5V",
+"0V"
+],
+"id": "lsn-diode-1",
+"topic": "半导体与二极管：从 PN 结到整流稳压",
+"type": "choice",
+"difficulty": 2,
+"stem": "锗二极管正偏导通后的压降约为？",
+"answer": "A",
+"explain": "锗管 0.2–0.4V（取 0.3V），硅管 0.6–0.8V（取 0.7V）——材料不同死区电压不同。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"反向击穿且电流在允许范围内，串联限流电阻",
+"正向导通",
+"反向电压越大越好",
+"直接接电源"
+],
+"id": "lsn-diode-2",
+"topic": "半导体与二极管：从 PN 结到整流稳压",
+"type": "choice",
+"difficulty": 2,
+"stem": "稳压管正常稳压的条件是？",
+"answer": "A",
+"explain": "限流电阻是稳压管的\"保护神\"：电流过小（<IZmin）不稳压、过大（>IZmax）烧管。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"160kvar",
+"352kvar",
+"192kvar",
+"400kvar"
+],
+"id": "lsn-distribution-reactive-1",
+"topic": "配电接线与无功补偿",
+"type": "choice",
+"difficulty": 2,
+"stem": "负荷 P=400kW、cosφ 由 0.75 提高到 0.9（tanφ 0.88→0.48），补偿容量为？",
+"answer": "A",
+"explain": "Qc=P(tanφ1−tanφ2)=400×(0.88−0.48)=160kvar。",
+"library": "gpd",
+"auto": false
+},
+{
+"options": [
+"80J",
+"20J",
+"50J",
+"30J"
+],
+"id": "lsn-dynamics-1",
+"topic": "动力学基本定理",
+"type": "choice",
+"difficulty": 2,
+"stem": "合外力对物体做功 50J，物体初动能 30J，末动能为？",
+"answer": "A",
+"explain": "W=Ek−Ek₀ → Ek=30+50=80J——合外力功等于动能增量。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"30m/s",
+"10m/s",
+"3m/s",
+"300m/s"
+],
+"id": "lsn-dynamics-2",
+"topic": "动力学基本定理",
+"type": "choice",
+"difficulty": 2,
+"stem": "恒力 F=100N 作用在 m=10kg 物体上（初速为零），3s 后速度为？",
+"answer": "A",
+"explain": "v=Ft/m=100×3/10=30m/s——冲量 Ft 等于动量增量。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"2 和 3",
+"1 和 5",
+"6 和 1",
+"0 和 0"
+],
+"id": "lsn-eigen-1",
+"topic": "特征值与特征向量",
+"type": "choice",
+"difficulty": 2,
+"stem": "对角矩阵 |2 0;0 3| 的特征值是？",
+"answer": "A",
+"explain": "对角（三角）矩阵的特征值就是对角元——|λE−A|=(λ−2)(λ−3)。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"迹（对角元之和）与行列式",
+"行列式与迹",
+"都是迹",
+"都是行列式"
+],
+"id": "lsn-eigen-2",
+"topic": "特征值与特征向量",
+"type": "choice",
+"difficulty": 2,
+"stem": "矩阵特征值之和与之积分别等于？",
+"answer": "A",
+"explain": "Σλᵢ=tr(A)、Πλᵢ=|A|——特征值计算的自检两条。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"不变（仍为 Q/ε0）",
+"变为 1/4",
+"变为 4 倍",
+"变为 1/2"
+],
+"id": "lsn-electrostatic-1",
+"topic": "静电场：高斯定理与电位",
+"type": "choice",
+"difficulty": 2,
+"stem": "用球面高斯面包围点电荷 Q，半径增大一倍时，穿过球面的电通量？",
+"answer": "A",
+"explain": "通量只数面内电荷，与面的大小无关；场强才随 1/r² 变。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"kQ²/(2h)² 的吸引力",
+"kQ²/h² 的吸引力",
+"kQ²/(2h)² 的排斥力",
+"零"
+],
+"id": "lsn-electrostatic-2",
+"topic": "静电场：高斯定理与电位",
+"type": "choice",
+"difficulty": 2,
+"stem": "点电荷 Q 距接地导体平面 h，导体对电荷的作用力为？",
+"answer": "A",
+"explain": "镜像 −Q 在 2h 处，异号相吸：F=kQ²/(2h)²。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"感应电流的效果总是阻碍引起感应的磁通变化",
+"感应电流与原电流同向",
+"感应电动势与磁通成正比",
+"感应电流方向任意"
+],
+"id": "lsn-em-basic-1",
+"topic": "电磁学基本概念",
+"type": "choice",
+"difficulty": 2,
+"stem": "楞次定律的内容是？",
+"answer": "A",
+"explain": "\"增反减同\"——磁通增加时感应电流的磁场反抗增加，减少时补偿减少。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"≥1.0lx、≥90min",
+"≥100lx、≥30min",
+"≥10lx、≥10min",
+"≥0.1lx、≥24h"
+],
+"id": "lsn-emergency-lighting-1",
+"topic": "应急照明与照明控制",
+"type": "choice",
+"difficulty": 2,
+"stem": "疏散走道地面最低水平照度与应急持续时间要求为？",
+"answer": "A",
+"explain": "疏散走道≥1.0lx（能看清方向）、蓄电池≥90min（保证疏散完成）——特殊场所（医院/高层）180min。",
+"library": "gpd",
+"auto": false
+},
+{
+"options": [
+"铁芯磁通饱和，感应出数千伏高压危及人身设备",
+"二次电流为零无影响",
+"一次电流消失",
+"测量更准"
+],
+"id": "lsn-equipment-1",
+"topic": "电气设备选择：断路器与互感器",
+"type": "choice",
+"difficulty": 2,
+"stem": "运行中的电流互感器二次侧严禁开路，因为开路会？",
+"answer": "A",
+"explain": "CT 二次电流产生的磁动势平衡一次磁动势；开路后一次电流全用于励磁，铁芯深度饱和感应高电压。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"导体材料（铝约 143、铜约 250）",
+"电压等级",
+"电缆长度",
+"敷设方式"
+],
+"id": "lsn-equipment-2",
+"topic": "电气设备选择：断路器与互感器",
+"type": "choice",
+"difficulty": 2,
+"stem": "电缆热稳定校验公式 S≥I″√t/C 中，C 值取决于？",
+"answer": "A",
+"explain": "C 为材料热稳定系数：铜导体散热好 C 大（所需截面小），铝 C 小——材料混用是常见错误。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"使建筑物内各可导电部分同电位，防反击与接触电压",
+"装饰",
+"增大电阻",
+"只用于照明"
+],
+"id": "lsn-equipotential-spd-1",
+"topic": "等电位联结与 SPD 配置",
+"type": "choice",
+"difficulty": 2,
+"stem": "总等电位联结（MEB）的主要作用是？",
+"answer": "A",
+"explain": "MEB 把 PE、金属管、钢筋连成等电位——雷电流/故障时各部位无电位差，防止反击打火与触电。",
+"library": "gpd",
+"auto": false
+},
+{
+"options": [
+"3A 并 3Ω",
+"3A 串 3Ω",
+"27A 并 3Ω",
+"1/3 A 并 9Ω"
+],
+"id": "lsn-equivalent-transform-1",
+"topic": "等效变换：串并联、Y-Δ 与电源互换",
+"type": "choice",
+"difficulty": 2,
+"stem": "\"9V 串 3Ω\"支路等效为电流源模型时是？",
+"answer": "A",
+"explain": "IS=US/R=9/3=3A，内阻数值不变改并联；电流源箭头指向原电压源正极。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"6A",
+"2A",
+"4A",
+"8A"
+],
+"id": "lsn-equivalent-transform-2",
+"topic": "等效变换：串并联、Y-Δ 与电源互换",
+"type": "choice",
+"difficulty": 2,
+"stem": "4Ω 与 12Ω 并联，总电流 8A，流过 4Ω 的电流为？",
+"answer": "A",
+"explain": "分流乘对方电阻：i=8×12/(4+12)=6A。电阻小的支路电流大，6A>2A 合理。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"6Ω",
+"2/3 Ω",
+"2Ω",
+"4Ω"
+],
+"id": "lsn-equivalent-transform-3",
+"topic": "等效变换：串并联、Y-Δ 与电源互换",
+"type": "choice",
+"difficulty": 3,
+"stem": "对称 Y 接法每臂 2Ω，等效 Δ 接法每边为？",
+"answer": "A",
+"explain": "对称情形 RΔ=3RY=6Ω。\"三角大、星形小\"，方向记反会得 2/3Ω。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"收益率超过基准收益率，项目可行",
+"项目亏损",
+"投资回收期短",
+"没有风险"
+],
+"id": "lsn-financial-eval-1",
+"topic": "财务评价指标",
+"type": "choice",
+"difficulty": 2,
+"stem": "项目 NPV>0 说明？",
+"answer": "A",
+"explain": "NPV>0 表示折现后净收益为正——收益跑赢基准收益率，项目可行。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"感温探测器（防油烟误报）",
+"感烟探测器",
+"任意探测器",
+"不需要"
+],
+"id": "lsn-fire-alarm-1",
+"topic": "火灾自动报警与联动",
+"type": "choice",
+"difficulty": 2,
+"stem": "厨房（油烟大）宜选用的探测器是？",
+"answer": "A",
+"explain": "感烟对油烟误报敏感：厨房等油烟场所用感温探测器——按火灾早期特征与场所环境选型。",
+"library": "gpd",
+"auto": false
+},
+{
+"options": [
+"双重电源并在最末一级配电箱处自动切换",
+"单电源",
+"双回路即可",
+"无需备用"
+],
+"id": "lsn-fire-power-1",
+"topic": "消防电源与配电",
+"type": "choice",
+"difficulty": 2,
+"stem": "一级消防负荷的供电要求是？",
+"answer": "A",
+"explain": "双重电源+末端互投：切换点放在最末一级配电箱（离设备最近）——保证火灾时可靠供电。",
+"library": "gpd",
+"auto": false
+},
+{
+"options": [
+"层流",
+"湍流",
+"过渡流",
+"无法判断"
+],
+"id": "lsn-flow-resistance-1",
+"topic": "流动阻力与水头损失",
+"type": "choice",
+"difficulty": 2,
+"stem": "圆管流 Re=1500，流态为？",
+"answer": "A",
+"explain": "Re<2000 为层流——1500 明显小于临界值。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"49kPa",
+"9.8kPa",
+"98kPa",
+"490kPa"
+],
+"id": "lsn-fluid-statics-1",
+"topic": "流体静力学",
+"type": "choice",
+"difficulty": 2,
+"stem": "水深 5m 处的静水压强（相对压强）为？",
+"answer": "A",
+"explain": "p=ρgh=1000×9.8×5=49kPa——每 10m 水深约增加 98kPa。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"(5/2)PV",
+"(3/2)PV",
+"(7/2)PV",
+"PV"
+],
+"id": "lsn-gas-kinetic-1",
+"topic": "气体动理论",
+"type": "choice",
+"difficulty": 2,
+"stem": "双原子理想气体的内能为？（自由度 i=5）",
+"answer": "A",
+"explain": "E=(i/2)PV=(5/2)PV——单原子 3/2、双原子 5/2、多原子 3。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"PV=常量",
+"P/T=常量",
+"V/T=常量",
+"PV/T 变化"
+],
+"id": "lsn-gas-kinetic-2",
+"topic": "气体动理论",
+"type": "choice",
+"difficulty": 2,
+"stem": "一定量理想气体等温变化时，正确的关系是？",
+"answer": "A",
+"explain": "等温→玻意耳定律 PV=C；等压→盖吕萨克 V/T=C；等容→查理 P/T=C。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"两个与非结果的线与",
+"线或",
+"异或",
+"无逻辑关系"
+],
+"id": "lsn-gates-combo-1",
+"topic": "门电路与组合逻辑",
+"type": "choice",
+"difficulty": 2,
+"stem": "两个 OC 与非门输出并联（有上拉电阻），实现的逻辑是？",
+"answer": "A",
+"explain": "OC 门并联：任一门输出低则总线低——Y=$\\overline{AB}\\cdot\\overline{CD}$，即\"线与\"。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"全加器考虑低位进位 Ci",
+"全加器更快",
+"半加器能级联",
+"没有区别"
+],
+"id": "lsn-gates-combo-2",
+"topic": "门电路与组合逻辑",
+"type": "choice",
+"difficulty": 2,
+"stem": "全加器与半加器的区别在于？",
+"answer": "A",
+"explain": "全加器 S=A⊕B⊕Ci、Co=AB+(A⊕B)Ci；半加器只能用于最低位。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"5.9Ω",
+"8.4Ω",
+"33.7Ω",
+"135Ω"
+],
+"id": "lsn-grounding-resistance-1",
+"topic": "接地装置与接地电阻",
+"type": "choice",
+"difficulty": 2,
+"stem": "单根接地极 33.7Ω，4 根并联（利用系数 0.7），总电阻约为？",
+"answer": "A",
+"explain": "R≈33.7/4×0.7=5.9Ω——并联降阻但受屏蔽（利用系数<1）。",
+"library": "gpd",
+"auto": false
+},
+{
+"options": [
+"5、7 次谐波",
+"2、4 次",
+"3、9 次",
+"只有基波"
+],
+"id": "lsn-harmonics-1",
+"topic": "谐波与治理",
+"type": "choice",
+"difficulty": 2,
+"stem": "三相 6 脉波整流设备产生的主要特征谐波是？",
+"answer": "A",
+"explain": "6 脉波特征谐波 h=6k±1：5、7、11、13 次——以 5、7 次为主。",
+"library": "gpd",
+"auto": false
+},
+{
+"options": [
+"400MVA",
+"100MVA",
+"250MVA",
+"25MVA"
+],
+"id": "lsn-hv-short-circuit-1",
+"topic": "高压短路电流计算",
+"type": "choice",
+"difficulty": 2,
+"stem": "X*Σ=0.25、SB=100MVA，短路容量为？",
+"answer": "A",
+"explain": "Ssc=SB/X*Σ=100/0.25=400MVA——电抗越小短路容量越大（系统越强）。",
+"library": "gpd",
+"auto": false
+},
+{
+"options": [
+"0.8（清洁）/0.7（一般）",
+"1.0",
+"0.5",
+"0.1"
+],
+"id": "lsn-illuminance-calc-1",
+"topic": "照度计算：利用系数法与逐点法",
+"type": "choice",
+"difficulty": 2,
+"stem": "利用系数法中维护系数 K 一般取？",
+"answer": "A",
+"explain": "K 考虑光源衰减与灯具污染——保证整个使用期内照度仍达标，不能取 1。",
+"library": "gpd",
+"auto": false
+},
+{
+"options": [
+"6",
+"0.6",
+"0.06",
+"0.6%"
+],
+"id": "lsn-impedance-calc-1",
+"topic": "短路计算准备：阻抗归算",
+"type": "choice",
+"difficulty": 2,
+"stem": "变压器 Uk%=6、SN=1000kVA（=1MVA），换算到 SB=100MVA 的阻抗标么值为？",
+"answer": "A",
+"explain": "X*T=(Uk%/100)×(SB/SN)=0.06×(100/1)=6——小容量变压器折算到大基准后标么值放大（与 SB 成正比）。",
+"library": "gpd",
+"auto": false
+},
+{
+"options": [
+"电流超前电压 90°，容抗随频率减小",
+"电压超前电流 90°，容抗增大",
+"同相，与频率无关",
+"电流滞后 90°，容抗减小"
+],
+"id": "lsn-impedance-1",
+"topic": "阻抗与导纳：R/L/C 的相量模型",
+"type": "choice",
+"difficulty": 2,
+"stem": "电容元件电压与电流的相位关系及容抗随频率变化是？",
+"answer": "A",
+"explain": "电容\"急性子\"：电流超前电压 90°；XC=1/(ωC) 随 f 增大而减小。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"10∠−36.9°Ω，容性",
+"10∠36.9°Ω，感性",
+"14Ω，阻性",
+"10∠36.9°Ω，容性"
+],
+"id": "lsn-impedance-2",
+"topic": "阻抗与导纳：R/L/C 的相量模型",
+"type": "choice",
+"difficulty": 2,
+"stem": "R=8Ω 与 XC=6Ω 串联，阻抗 Z 与性质为？",
+"answer": "A",
+"explain": "Z=8−j6=10∠−36.9°；虚部为负即容性。8-6-10 也是常见三角形。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"六类（Cat6）或超五类（Cat5e）",
+"三类",
+"电话线",
+"电力电缆"
+],
+"id": "lsn-intelligent-1",
+"topic": "建筑智能化",
+"type": "choice",
+"difficulty": 2,
+"stem": "综合布线系统支持千兆以太网，常用的电缆等级是？",
+"answer": "A",
+"explain": "六类/超五类支持千兆传输——等级决定带宽（三类已淘汰）。",
+"library": "gpd",
+"auto": false
+},
+{
+"options": [
+"±(2k+1)λ/2",
+"±kλ",
+"λ/4",
+"2kλ"
+],
+"id": "lsn-interference-1",
+"topic": "光的干涉",
+"type": "choice",
+"difficulty": 2,
+"stem": "双缝干涉出现暗纹的条件是光程差 δ 等于？",
+"answer": "A",
+"explain": "半波长奇数倍反相抵消成暗纹；整数倍波长同相加强成明纹。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"λ/(4n)",
+"λ/2",
+"λ/4",
+"λ/n"
+],
+"id": "lsn-interference-2",
+"topic": "光的干涉",
+"type": "choice",
+"difficulty": 2,
+"stem": "增透膜（折射率 n）的最小厚度为？",
+"answer": "A",
+"explain": "2ne=λ/2 → e=λ/(4n)——忘除 n 是最常见错误。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"40m/s²",
+"2m/s²",
+"200m/s²",
+"0"
+],
+"id": "lsn-kinematics-1",
+"topic": "运动学：点与刚体",
+"type": "choice",
+"difficulty": 2,
+"stem": "质点以 v=20m/s 做半径 R=10m 的匀速圆周运动，向心加速度为？",
+"answer": "A",
+"explain": "a=v²/R=400/10=40m/s²——匀速圆周运动必有向心加速度。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"2.5kg·m²",
+"5kg·m²",
+"1.25kg·m²",
+"10kg·m²"
+],
+"id": "lsn-kinematics-2",
+"topic": "运动学：点与刚体",
+"type": "choice",
+"difficulty": 2,
+"stem": "均质圆盘 m=20kg、R=0.5m，对中心轴的转动惯量为？",
+"answer": "A",
+"explain": "J=mR²/2=20×0.25/2=2.5kg·m²。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"$\\bar C$",
+"C",
+"$\\bar A$",
+"B"
+],
+"id": "lsn-kmap-1",
+"topic": "卡诺图化简",
+"type": "choice",
+"difficulty": 2,
+"stem": "三变量函数 F=Σm(0,2,4,6) 化简结果为？",
+"answer": "A",
+"explain": "m0/m2/m4/m6 恰为 C=0 的全部四格，圈四格消两变量，保留 C=0 → F=$\\bar C$。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"化简需要时当 1、不需要时当 0",
+"一律当 0",
+"一律当 1",
+"不能圈进任何圈"
+],
+"id": "lsn-kmap-2",
+"topic": "卡诺图化简",
+"type": "choice",
+"difficulty": 2,
+"stem": "卡诺图中无关项的正确处理是？",
+"answer": "A",
+"explain": "无关项的价值就是\"灵活\"：当 1 能扩大圈就取 1，否则取 0，目标是更简的与或式。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"300lx",
+"50lx",
+"1000lx",
+"100lx"
+],
+"id": "lsn-lighting-standard-1",
+"topic": "照明标准与光源灯具",
+"type": "choice",
+"difficulty": 2,
+"stem": "一般办公室的照度标准值约为？",
+"answer": "A",
+"explain": "办公 300lx（高档 500lx）——照度标准值是设计目标，过亮浪费且易眩光。",
+"library": "gpd",
+"auto": false
+},
+{
+"options": [
+"45m",
+"30m",
+"60m",
+"20m"
+],
+"id": "lsn-lightning-class-1",
+"topic": "防雷分类与防雷装置",
+"type": "choice",
+"difficulty": 2,
+"stem": "第二类防雷建筑物的滚球半径为？",
+"answer": "A",
+"explain": "一类 30m、二类 45m、三类 60m——类别越高滚球越小。",
+"library": "gpd",
+"auto": false
+},
+{
+"options": [
+"15m",
+"30m",
+"45m",
+"7.5m"
+],
+"id": "lsn-lightning-grounding-1",
+"topic": "过电压、防雷与接地",
+"type": "choice",
+"difficulty": 2,
+"stem": "单支避雷针 h=30m，在 hx=15m 高度处的保护半径为？（p=1）",
+"answer": "A",
+"explain": "rx=(h−hx)p=(30−15)×1=15m。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"≤0.5Ω",
+"≤4Ω",
+"≤10Ω",
+"≤30Ω"
+],
+"id": "lsn-lightning-grounding-2",
+"topic": "过电压、防雷与接地",
+"type": "choice",
+"difficulty": 2,
+"stem": "110kV 大接地电流系统接地网电阻一般要求？",
+"answer": "A",
+"explain": "大电流系统接地电阻 ≤0.5Ω——限制单相接地时的接触电压与跨步电压。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"按躲末端最大短路电流整定，末端短路电流小于整定值不动作",
+"继电器太慢",
+"故意不设",
+"电压太低"
+],
+"id": "lsn-line-protection-1",
+"topic": "线路保护整定",
+"type": "choice",
+"difficulty": 2,
+"stem": "电流速断保护不能保护线路全长的原因是？",
+"answer": "A",
+"explain": "速断整定值高于末端短路电流：靠近末端短路时电流达不到整定值→不动作——需要 II 段保全线。",
+"library": "gpd",
+"auto": false
+},
+{
+"options": [
+"两个独立电源+应急电源",
+"双回路即可",
+"单电源即可",
+"普通市电"
+],
+"id": "lsn-load-class-1",
+"topic": "负荷分级与设备功率",
+"type": "choice",
+"difficulty": 2,
+"stem": "一级负荷中特别重要的负荷（如数据中心核心），供电要求是？",
+"answer": "A",
+"explain": "特别重要负荷在双独立电源基础上还要加应急电源（柴发/UPS/EPS）——双电源同时故障时仍有保障。",
+"library": "gpd",
+"auto": false
+},
+{
+"options": [
+"36.3kvar",
+"3.63kvar",
+"363kvar",
+"110kvar"
+],
+"id": "lsn-load-line-1",
+"topic": "电力负荷与输电线路参数",
+"type": "choice",
+"difficulty": 2,
+"stem": "110kV 线路电纳 B=3×10⁻⁶ S，充电功率为？",
+"answer": "A",
+"explain": "QC=B·UN²=3×10⁻⁶×(110×10³)²=36.3kvar——空载长线路末端电压升高的原因（费拉梯效应）。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"4380h",
+"3650h",
+"8760h",
+"5000h"
+],
+"id": "lsn-load-line-2",
+"topic": "电力负荷与输电线路参数",
+"type": "choice",
+"difficulty": 2,
+"stem": "某厂年用电量 3504 万 kWh、最大负荷 8000kW，年最大负荷利用小时数为？",
+"answer": "A",
+"explain": "Tmax=W/Pmax=3504×10⁴/8000=4380h。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"0010 0101",
+"0001 1001",
+"11001",
+"0010 0110"
+],
+"id": "lsn-logic-algebra-1",
+"topic": "数制与逻辑代数",
+"type": "choice",
+"difficulty": 2,
+"stem": "十进制 25 的 8421BCD 码是？",
+"answer": "A",
+"explain": "BCD 逐位编码：2=0010、5=0101 → 0010 0101；0001 1001 是纯二进制 25 的写法（干扰项）。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"A$\\bar B$",
+"$\\bar A$+B",
+"AB",
+"$\\bar A\\bar B$"
+],
+"id": "lsn-logic-algebra-2",
+"topic": "数制与逻辑代数",
+"type": "choice",
+"difficulty": 2,
+"stem": "逻辑式 $\\overline{\\overline{A}+B}$ 化简为？",
+"answer": "A",
+"explain": "摩根定律：$\\overline{\\bar A+B}=\\overline{\\bar A}\\cdot\\bar B$=A$\\bar B$。非号过杠、与或互换。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"3.5A",
+"2.5A",
+"5A",
+"1.5A"
+],
+"id": "lsn-loop-superposition-1",
+"topic": "回路电流法与叠加定理",
+"type": "choice",
+"difficulty": 3,
+"stem": "两网孔公共支路接 2A 电流源（方向同网孔2 环流），网孔1 有 10V 源、自有 2Ω、公共 2Ω，则 i1 为？",
+"answer": "A",
+"explain": "i2=2A 被锁定；网孔1：10=2i1+2(i1−2)=4i1−4，i1=3.5A。电流源支路不再列方程。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"2.5A",
+"5.5A",
+"4A",
+"6A"
+],
+"id": "lsn-loop-superposition-2",
+"topic": "回路电流法与叠加定理",
+"type": "choice",
+"difficulty": 2,
+"stem": "电压源单独作用某支路电流 4A，电流源单独作用同支路 1.5A（方向相反），共同作用时为？",
+"answer": "A",
+"explain": "方向相反取负：4−1.5=2.5A。叠加的是代数和，不是绝对值相加。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"功率也可以按分电路叠加",
+"只适用于线性电路",
+"电压源不作用时短路",
+"电流源不作用时开路"
+],
+"id": "lsn-loop-superposition-3",
+"topic": "回路电流法与叠加定理",
+"type": "choice",
+"difficulty": 2,
+"stem": "关于叠加定理，下列说法错误的是？",
+"answer": "A",
+"explain": "功率是二次量不能叠加；A 是本题唯一错误说法（题目选\"错误的是\"）。判断题常把\"功率可叠加\"混进正确表述里。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"加大（三次谐波在 N 线叠加可达相电流 3 倍）",
+"与相线相同",
+"比相线细",
+"取消 N 线"
+],
+"id": "lsn-lv-distribution-1",
+"topic": "低压配电系统与导体",
+"type": "choice",
+"difficulty": 2,
+"stem": "三次谐波含量大的回路（大量开关电源），N 线截面应？",
+"answer": "A",
+"explain": "三次谐波（150Hz）在三相中同相位，在 N 线叠加：谐波大时 N 线电流可超相电流——必须加大截面。",
+"library": "gpd",
+"auto": false
+},
+{
+"options": [
+"36.1kA",
+"25kA",
+"14.4kA",
+"62.5kA"
+],
+"id": "lsn-lv-short-circuit-1",
+"topic": "低压短路电流计算",
+"type": "choice",
+"difficulty": 2,
+"stem": "变压器 1000kVA、Uk%=4、二次 0.4kV，忽略系统阻抗时低压三相短路电流为？",
+"answer": "A",
+"explain": "I″=U2/(√3×ZT)=400/(1.732×6.4)=36.1kA（或 SN/(√3U2·Uk%)=1000/(1.732×0.4×0.04) 互验）。",
+"library": "gpd",
+"auto": false
+},
+{
+"options": [
+"断路器→负荷侧刀闸→电源侧刀闸",
+"电源侧刀闸→负荷侧刀闸→断路器",
+"先刀闸后断路器",
+"任意顺序"
+],
+"id": "lsn-main-wiring-1",
+"topic": "电气主接线：形式选择与倒闸操作",
+"type": "choice",
+"difficulty": 2,
+"stem": "停电倒闸操作的正确顺序是？",
+"answer": "A",
+"explain": "断路器先灭弧；刀闸负荷侧先断——误操作时电弧在负荷侧，事故范围最小。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"线路较长、变压器不常切换的场合",
+"变压器频繁投切",
+"只有一台变压器",
+"任何场合"
+],
+"id": "lsn-main-wiring-2",
+"topic": "电气主接线：形式选择与倒闸操作",
+"type": "choice",
+"difficulty": 2,
+"stem": "内桥接线适用于？",
+"answer": "A",
+"explain": "内桥桥断路器在内侧：切变压器需动两台断路器（适合不常切），切线路方便；外桥正相反。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"1",
+"0",
+"e",
+"∞"
+],
+"id": "lsn-math-application-1",
+"topic": "中值定理与导数应用",
+"type": "choice",
+"difficulty": 2,
+"stem": "lim(x→0) ln(1+x)/x = ？",
+"answer": "A",
+"explain": "0/0 型：洛必达 (1/(1+x))/1→1；也可等价替换 ln(1+x)~x 秒答。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"x=1",
+"x=−1",
+"x=0",
+"x=3"
+],
+"id": "lsn-math-application-2",
+"topic": "中值定理与导数应用",
+"type": "choice",
+"difficulty": 2,
+"stem": "f(x)=x³−3x 的极小值点是？",
+"answer": "A",
+"explain": "f'=3x²−3=0 得 x=±1；f''(1)=6>0 极小、f''(−1)=−6<0 极大。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"3e^(3x)",
+"e^(3x)",
+"3e^x",
+"e^(3x)/3"
+],
+"id": "lsn-math-derivative-1",
+"topic": "导数与微分",
+"type": "choice",
+"difficulty": 2,
+"stem": "y=e^(3x) 的导数是？",
+"answer": "A",
+"explain": "链式法则：外层 e^u 求导不变，内层 3x 求导得 3，相乘 3e^(3x)。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"(e^x−y)/x",
+"e^x−y",
+"y/x",
+"e^x/x"
+],
+"id": "lsn-math-derivative-2",
+"topic": "导数与微分",
+"type": "choice",
+"difficulty": 2,
+"stem": "隐函数 xy=e^x 确定的 y(x)，y' 为？",
+"answer": "A",
+"explain": "两边对 x 求导：y+xy'=e^x → y'=(e^x−y)/x（乘法法则 y+xy'）。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"2x+y−z=0",
+"2x+y−z=2",
+"x+y+z=0",
+"2x−y+z=0"
+],
+"id": "lsn-math-geometry-1",
+"topic": "空间解析几何",
+"type": "choice",
+"difficulty": 2,
+"stem": "过点 (0,0,0) 且法向量 n=(2,1,−1) 的平面方程为？",
+"answer": "A",
+"explain": "点法式：2(x−0)+1(y−0)−1(z−0)=0 → 2x+y−z=0。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"旋转抛物面",
+"球面",
+"圆锥面",
+"圆柱面"
+],
+"id": "lsn-math-geometry-2",
+"topic": "空间解析几何",
+"type": "choice",
+"difficulty": 2,
+"stem": "方程 z=x²+y² 表示的曲面是？",
+"answer": "A",
+"explain": "z 等于两个平方和（z 一次）→ 旋转抛物面；z²=x²+y²（z 平方）才是圆锥。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"ln|x|+C",
+"1/x²+C",
+"ln x",
+"−1/x²+C"
+],
+"id": "lsn-math-integral-1",
+"topic": "不定积分与定积分",
+"type": "choice",
+"difficulty": 2,
+"stem": "∫(1/x) dx = ？",
+"answer": "A",
+"explain": "∫(1/x)dx=ln|x|+C——绝对值不能丢，这是最常写的公式之一。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"32π/5",
+"8π/3",
+"4π",
+"16π/5"
+],
+"id": "lsn-math-integral-2",
+"topic": "不定积分与定积分",
+"type": "choice",
+"difficulty": 2,
+"stem": "曲线 y=x²（0≤x≤2）绕 x 轴旋转的体积为？",
+"answer": "A",
+"explain": "V=π∫₀²x⁴dx=π×32/5=32π/5。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"1",
+"0",
+"e",
+"∞"
+],
+"id": "lsn-math-limit-1",
+"topic": "极限与连续",
+"type": "choice",
+"difficulty": 2,
+"stem": "lim(x→0) (e^x−1)/x = ？",
+"answer": "A",
+"explain": "e^x−1~x → 极限 1。等价无穷小表是上午场最高频的送分工具。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"可去间断点",
+"跳跃间断点",
+"无穷间断点",
+"连续点"
+],
+"id": "lsn-math-limit-2",
+"topic": "极限与连续",
+"type": "choice",
+"difficulty": 2,
+"stem": "f(x)=(x²−1)/(x−1) 在 x=1 处是？",
+"answer": "A",
+"explain": "化简得 x+1（x≠1），极限=2 存在但函数在 x=1 无定义——可去间断点。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"2",
+"4",
+"3",
+"5"
+],
+"id": "lsn-math-multivariable-1",
+"topic": "多元微积分",
+"type": "choice",
+"difficulty": 2,
+"stem": "z=x²+y² 在点 (1,2) 处 ∂z/∂x 为？",
+"answer": "A",
+"explain": "∂z/∂x=2x，代入 x=1 得 2（与 y=2 无关——偏导只动 x）。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"r dr dθ",
+"dr dθ",
+"r² dr dθ",
+"dx dy"
+],
+"id": "lsn-math-multivariable-2",
+"topic": "多元微积分",
+"type": "choice",
+"difficulty": 3,
+"stem": "∬_D (x²+y²) dxdy（D：x²+y²≤4）用极坐标计算时面积微元为？",
+"answer": "A",
+"explain": "极坐标变换 dxdy=r dr dθ——多出的 r 是雅可比行列式，漏乘 r 是最常见错误。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"电动机额定电流（1.0~1.05IN）",
+"起动电流",
+"10 倍额定",
+"任意值"
+],
+"id": "lsn-motor-cap-auto-1",
+"topic": "电动机/电容器保护与自动装置",
+"type": "choice",
+"difficulty": 2,
+"stem": "电动机热继电器的整定电流一般为？",
+"answer": "A",
+"explain": "热继电器按额定电流整定：躲正常起动（短时），过载时反时限动作——按起动电流整定会失去过载保护。",
+"library": "gpd",
+"auto": false
+},
+{
+"options": [
+"都降为 1/3",
+"电流 1/3、转矩不变",
+"电流不变、转矩 1/3",
+"都降为 1/2"
+],
+"id": "lsn-motor-select-1",
+"topic": "电动机选择与起动",
+"type": "choice",
+"difficulty": 2,
+"stem": "星三角起动与直接起动相比，起动电流与起动转矩分别为？",
+"answer": "A",
+"explain": "Y 接相电压降 1/√3：电流与转矩都降为 1/3——所以星三角只适合轻载起动。",
+"library": "gpd",
+"auto": false
+},
+{
+"options": [
+"G1=1、G2A=G2B=0",
+"G1=0",
+"三个都接 1",
+"三个都接地"
+],
+"id": "lsn-msi-flipflop-1",
+"topic": "常用组合器件与触发器",
+"type": "choice",
+"difficulty": 2,
+"stem": "74138 正常译码的使能条件是？",
+"answer": "A",
+"explain": "G1 高有效、G2A/G2B 低有效；不满足时输出全 1（不译码）。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"1（置位）",
+"0",
+"翻转",
+"保持"
+],
+"id": "lsn-msi-flipflop-2",
+"topic": "常用组合器件与触发器",
+"type": "choice",
+"difficulty": 2,
+"stem": "JK 触发器 J=1、K=0，时钟有效沿后 Q 为？",
+"answer": "A",
+"explain": "J≠K 时跟随 J：J=1 置 1、J=0 复位；J=K=1 才翻转、J=K=0 保持。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"10A",
+"14A",
+"7A",
+"48A"
+],
+"id": "lsn-non-sinusoidal-1",
+"topic": "非正弦周期电路",
+"type": "choice",
+"difficulty": 2,
+"stem": "电流含直流 6A 与基波有效值 8A，总有效值为？",
+"answer": "A",
+"explain": "I=√(6²+8²)=10A——6-8-10，平方和开方，不是 6+8。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"30Ω",
+"6Ω",
+"1.2Ω",
+"12Ω"
+],
+"id": "lsn-non-sinusoidal-2",
+"topic": "非正弦周期电路",
+"type": "choice",
+"difficulty": 2,
+"stem": "电感对基波感抗 6Ω，对五次谐波的感抗为？",
+"answer": "A",
+"explain": "XLk=kωL=5×6=30Ω——谐波次数越高感抗越大（容抗反之）。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"e^x",
+"e^(−x)",
+"e^(x²)",
+"x"
+],
+"id": "lsn-ode-first-1",
+"topic": "一阶微分方程",
+"type": "choice",
+"difficulty": 2,
+"stem": "微分方程 y'+y=e^x 的积分因子是？",
+"answer": "A",
+"explain": "积分因子 e^(∫P dx)=e^(∫1 dx)=e^x——乘方程两边凑成全微分 (ye^x)'=e^(2x)。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"y=2e^x",
+"y=e^x",
+"y=2x",
+"y=e^(2x)"
+],
+"id": "lsn-ode-first-2",
+"topic": "一阶微分方程",
+"type": "choice",
+"difficulty": 2,
+"stem": "微分方程 y'=y 满足 y(0)=2 的特解是？",
+"answer": "A",
+"explain": "通解 y=Ce^x，y(0)=C=2 → y=2e^x。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"y=(C₁+C₂x)e^(−x)",
+"y=C₁e^(−x)+C₂e^(x)",
+"y=C₁cosx+C₂sinx",
+"y=(C₁+C₂x)e^(x)"
+],
+"id": "lsn-ode-second-1",
+"topic": "二阶线性微分方程",
+"type": "choice",
+"difficulty": 2,
+"stem": "方程 y''+2y'+y=0 的通解为？",
+"answer": "A",
+"explain": "r²+2r+1=(r+1)²=0 → r=−1 重根 → (C₁+C₂x)e^(−x)。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"y*=axe^x",
+"y*=ae^x",
+"y*=ax",
+"y*=axe^(−x)"
+],
+"id": "lsn-ode-second-2",
+"topic": "二阶线性微分方程",
+"type": "choice",
+"difficulty": 3,
+"stem": "方程 y''−y=e^x 的特解应设为？（特征根 r=±1）",
+"answer": "A",
+"explain": "e^x 的指数 1 是单特征根 → 特解乘 x：y*=axe^x（\"重复乘 x\"）。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"0.57V",
+"0.47V",
+"0.1V",
+"4.7V"
+],
+"id": "lsn-opamp-feedback-1",
+"topic": "集成运放与负反馈",
+"type": "choice",
+"difficulty": 2,
+"stem": "同相比例电路 RF=47kΩ、R1=10kΩ、Ui=0.1V，输出为？",
+"answer": "A",
+"explain": "Uo=(1+47/10)×0.1=5.7×0.1=0.57V。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"10",
+"100",
+"1",
+"0.1"
+],
+"id": "lsn-opamp-feedback-2",
+"topic": "集成运放与负反馈",
+"type": "choice",
+"difficulty": 2,
+"stem": "某放大电路引入电压串联负反馈 F=0.1，深度负反馈下闭环增益为？",
+"answer": "A",
+"explain": "Auf≈1/F=1/0.1=10——闭环增益只由反馈网络决定。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"水深流速沿程不变，水力坡度等于底坡（J=i）",
+"流速越来越大",
+"水深沿程减小",
+"压力沿程增加"
+],
+"id": "lsn-orifice-similarity-1",
+"topic": "孔口管嘴与相似原理",
+"type": "choice",
+"difficulty": 2,
+"stem": "明渠均匀流的特征是？",
+"answer": "A",
+"explain": "明渠均匀流靠重力驱动：J=i 是均匀流的判据——非均匀流则 J≠i。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"不满足（100/63=1.59<1.6）",
+"满足",
+"刚好",
+"与比值无关"
+],
+"id": "lsn-overcurrent-1",
+"topic": "过电流保护与选择性配合",
+"type": "choice",
+"difficulty": 2,
+"stem": "上级断路器 100A、下级 63A，过载选择性？",
+"answer": "A",
+"explain": "1.6:1 是经验选择性比：100/63=1.587<1.6 → 不满足全选择性，应调整档位。",
+"library": "gpd",
+"auto": false
+},
+{
+"options": [
+"25mm²",
+"50mm²",
+"16mm²",
+"35mm²"
+],
+"id": "lsn-pe-conductor-1",
+"topic": "接地配置与保护导体",
+"type": "choice",
+"difficulty": 2,
+"stem": "相线截面 S=50mm² 时，PE 线最小截面为？",
+"answer": "A",
+"explain": "S=50>35 → PE≥S/2=25mm²——\"大半\"档。",
+"library": "gpd",
+"auto": false
+},
+{
+"options": [
+"校验母线电压波动与保护电器躲过起动电流",
+"选择导线截面",
+"计算电费",
+"选择电缆颜色"
+],
+"id": "lsn-peak-current-1",
+"topic": "尖峰电流与综合应用",
+"type": "choice",
+"difficulty": 2,
+"stem": "尖峰电流的主要用途是？",
+"answer": "A",
+"explain": "尖峰电流是起动瞬间的冲击：校验电压波动（会不会影响其他设备）与保护整定（会不会误动）——导线截面按计算负荷选。",
+"library": "gpd",
+"auto": false
+},
+{
+"options": [
+"5.5kA、1.1Ω",
+"0.55kA、11Ω",
+"5.5kA、11Ω",
+"550A、1.1Ω"
+],
+"id": "lsn-per-unit-1",
+"topic": "标么值：电力系统的通用语言",
+"type": "choice",
+"difficulty": 2,
+"stem": "SB=100MVA、UB=10.5kV，基准电流与基准阻抗为？",
+"answer": "A",
+"explain": "IB=100/(√3×10.5)=5.5kA；ZB=10.5²/100=1.1Ω。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"0.105",
+"10.5",
+"1.05",
+"0.0105"
+],
+"id": "lsn-per-unit-2",
+"topic": "标么值：电力系统的通用语言",
+"type": "choice",
+"difficulty": 2,
+"stem": "变压器铭牌 Uk%=10.5，其电抗标么值约为？",
+"answer": "A",
+"explain": "百分数÷100=标么值：Uk%≈XT*=0.105（近似，精确需按基准换算）。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"防止正反转接触器同时吸合造成短路",
+"加速起动",
+"节能",
+"装饰"
+],
+"id": "lsn-plc-control-1",
+"topic": "电气控制与 PLC",
+"type": "choice",
+"difficulty": 2,
+"stem": "正反转控制回路中互锁的作用是？",
+"answer": "A",
+"explain": "互锁（串联对方常闭触点）保证正反转只能一个吸合——电气安全的基本联锁。",
+"library": "gpd",
+"auto": false
+},
+{
+"options": [
+"2.73kV",
+"5.45kV",
+"1.36kV",
+"3.64kV"
+],
+"id": "lsn-power-flow-1",
+"topic": "潮流计算：电压降落与功率损耗",
+"type": "choice",
+"difficulty": 2,
+"stem": "线路输送 P=20MW、Q=10Mvar、X=30Ω（R 忽略）、UN=110kV，电压降落纵分量约为？",
+"answer": "A",
+"explain": "ΔU≈QX/U=10×30/110=2.73kV（R≈0 时 P 不产生压降）。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"8MVA",
+"4MVA",
+"6MVA",
+"12MVA"
+],
+"id": "lsn-power-flow-2",
+"topic": "潮流计算：电压降落与功率损耗",
+"type": "choice",
+"difficulty": 2,
+"stem": "两端供电网两段阻抗 Z1=4+j8、Z2=8+j16，负荷 12MVA，Z1 侧功率为？",
+"answer": "A",
+"explain": "Sa=12×(8+j16)/(12+j24)=12×(2/3)=8MVA。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"1",
+"∞",
+"e",
+"0"
+],
+"id": "lsn-power-fourier-1",
+"topic": "幂级数与傅里叶级数",
+"type": "choice",
+"difficulty": 2,
+"stem": "幂级数 Σ(xⁿ/n) 的收敛半径为？",
+"answer": "A",
+"explain": "R=lim|aₙ/aₙ₊₁|=lim(n+1)/n=1；端点 x=±1 需单独判断（x=1 发散、x=−1 条件收敛）。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"正弦项",
+"余弦项",
+"直流分量",
+"全部项"
+],
+"id": "lsn-power-fourier-2",
+"topic": "幂级数与傅里叶级数",
+"type": "choice",
+"difficulty": 2,
+"stem": "周期 2π 的奇函数的傅里叶级数只含？",
+"answer": "A",
+"explain": "奇函数关于原点对称，余弦（偶函数）系数全为零——正弦级数。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"+9%，不合格（>+7%）",
+"+9%，合格",
+"+0.9%，合格",
+"−9%，合格"
+],
+"id": "lsn-power-quality-1",
+"topic": "电能质量指标",
+"type": "choice",
+"difficulty": 2,
+"stem": "10kV 母线实测电压 10.9kV，电压偏差与是否合格？",
+"answer": "A",
+"explain": "偏差=(10.9−10)/10=+9%>+7% → 不合格——需分接头调压或补偿。",
+"library": "gpd",
+"auto": false
+},
+{
+"options": [
+"UPS（毫秒级切换）",
+"EPS",
+"柴油发电机",
+"普通市电"
+],
+"id": "lsn-power-supply-system-1",
+"topic": "供配电系统与电源选择",
+"type": "choice",
+"difficulty": 2,
+"stem": "数据中心核心设备（不允许任何中断）应选？",
+"answer": "A",
+"explain": "不允许中断→UPS（在线式不间断）；EPS 用于应急照明（允许秒级）；柴发用于大容量长时间（分钟级起动）。",
+"library": "gpd",
+"auto": false
+},
+{
+"options": [
+"14.06W",
+"28.1W",
+"7W",
+"56.25W"
+],
+"id": "lsn-power-supply-1",
+"topic": "功放与直流稳压电源",
+"type": "choice",
+"difficulty": 2,
+"stem": "OCL 功放 UCC=±15V、RL=8Ω，最大输出功率为？",
+"answer": "A",
+"explain": "Pom=UCC²/(2RL)=225/16=14.06W。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"18V",
+"13.5V",
+"15V",
+"21.2V"
+],
+"id": "lsn-power-supply-2",
+"topic": "功放与直流稳压电源",
+"type": "choice",
+"difficulty": 2,
+"stem": "桥式整流电容滤波电路变压器次级电压 U2=15V，输出直流电压约为？",
+"answer": "A",
+"explain": "Uo≈1.2U2=18V（无滤波才是 0.9×15=13.5V）。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"P(AB)=P(A)P(B)",
+"P(A)=P(B)",
+"P(AB)=0",
+"P(A|B)=0"
+],
+"id": "lsn-probability-1",
+"topic": "随机事件与概率",
+"type": "choice",
+"difficulty": 2,
+"stem": "事件 A 与 B 相互独立的充要条件是？",
+"answer": "A",
+"explain": "独立=联合概率等于边缘乘积；注意与互斥（P(AB)=0）是两回事。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"0.4",
+"0.2",
+"0.5",
+"0.1"
+],
+"id": "lsn-probability-2",
+"topic": "随机事件与概率",
+"type": "choice",
+"difficulty": 2,
+"stem": "已知 P(B)=0.5、P(AB)=0.2，则 P(A|B) 为？",
+"answer": "A",
+"explain": "P(A|B)=P(AB)/P(B)=0.2/0.5=0.4。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"躲过本线路末端最大三相短路电流，故只能保护线路一部分",
+"躲过负荷电流，保护全线",
+"任意整定，无局限",
+"按最小短路电流，保护下级"
+],
+"id": "lsn-protection-3stage-1",
+"topic": "三段式电流保护",
+"type": "choice",
+"difficulty": 2,
+"stem": "I 段电流速断保护按什么整定，因此有什么局限？",
+"answer": "A",
+"explain": "躲末端最大短路保证区外故障不误动，代价是保护范围受限——这正是需要 II 段保全线的原因。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"越靠近电源侧时限越长（阶梯原则）",
+"全部同时动作",
+"电源侧时限最短",
+"随机整定"
+],
+"id": "lsn-protection-3stage-2",
+"topic": "三段式电流保护",
+"type": "choice",
+"difficulty": 2,
+"stem": "三段式保护时限配合的规律是？",
+"answer": "A",
+"explain": "阶梯时限保证选择性：故障点最近保护先动作，逐级后备——停电范围最小。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"20A",
+"800A",
+"40A",
+"5A"
+],
+"id": "lsn-protection-basic-1",
+"topic": "继保基础与互感器",
+"type": "choice",
+"difficulty": 2,
+"stem": "保护一次动作电流 800A，CT 变比 200/5，二次动作电流为？",
+"answer": "A",
+"explain": "Idz2=800/40=20A——继电器按二次电流整定，除以 CT 变比（40）。",
+"library": "gpd",
+"auto": false
+},
+{
+"options": [
+"10.5kV、0.4kV",
+"10kV、0.38kV",
+"11kV、0.44kV",
+"10.5kV、0.38kV"
+],
+"id": "lsn-ps-basics-1",
+"topic": "电力系统第一课：组成、额定电压与中性点",
+"type": "choice",
+"difficulty": 2,
+"stem": "10kV 线路首端发电机额定电压与直配变压器二次（供 380V）额定电压为？",
+"answer": "A",
+"explain": "发电机 1.05UN=10.5kV；降压变二次 1.05×380=400V=0.4kV。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"升为线电压（√3 倍），可运行 1–2 小时",
+"不变，可长期运行",
+"升为零，立即停电",
+"升为 3 倍，不能运行"
+],
+"id": "lsn-ps-basics-2",
+"topic": "电力系统第一课：组成、额定电压与中性点",
+"type": "choice",
+"difficulty": 2,
+"stem": "中性点不接地系统单相接地后，非故障相电压与允许运行时间是？",
+"answer": "A",
+"explain": "中性点漂移使非故障相对地电压升为线电压；线电压仍对称故可短时运行，但绝缘薄弱处易发展为两相短路。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"标记后跳过，先把会做的分拿到，第二轮再回来",
+"死磕到底",
+"随便选一个不再看",
+"放弃本科目"
+],
+"id": "lsn-pub-mock-strategy-1",
+"topic": "全真模拟：上午场做题策略与时间分配",
+"type": "choice",
+"difficulty": 2,
+"stem": "上午场做题时遇到 3 分钟没思路的题，正确做法是？",
+"answer": "A",
+"explain": "2 分钟/题是平均预算：卡壳题标记跳过，第一轮保证会做题全部落袋，第二轮再攻——避免\"一道题毁掉一张卷\"。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"回到该板块的课程与概念卡重学，再做章节测验专项突破",
+"继续刷下一套卷",
+"放弃该板块",
+"只背答案"
+],
+"id": "lsn-pub-mock-strategy-2",
+"topic": "全真模拟：上午场做题策略与时间分配",
+"type": "choice",
+"difficulty": 2,
+"stem": "模拟卷某板块正确率低于 50%，下一步应该？",
+"answer": "A",
+"explain": "查漏的价值在于\"回到知识树补短板\"：重学课程→章节测验→一周后再测，比盲目刷卷有效得多。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"8",
+"4",
+"5",
+"9"
+],
+"id": "lsn-random-variable-1",
+"topic": "随机变量、数字特征与统计",
+"type": "choice",
+"difficulty": 2,
+"stem": "已知 E(X)=3、D(X)=2，则 D(2X+1) 为？",
+"answer": "A",
+"explain": "D(aX+b)=a²D(X)=4×2=8（常数 b 不影响方差）。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"1",
+"4",
+"2",
+"0.25"
+],
+"id": "lsn-random-variable-2",
+"topic": "随机变量、数字特征与统计",
+"type": "choice",
+"difficulty": 2,
+"stem": "总体 N(50,16)，n=16 的样本均值标准差为？",
+"answer": "A",
+"explain": "标准误=σ/√n=4/4=1——D(X̄)=σ²/n=1。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"负载功率与转速三次方成正比（降速大幅降功率）",
+"电机效率提高",
+"电压降低",
+"与转速无关"
+],
+"id": "lsn-reactive-saving-1",
+"topic": "无功补偿与节能",
+"type": "choice",
+"difficulty": 2,
+"stem": "风机水泵变频调速节能显著的原因是？",
+"answer": "A",
+"explain": "P∝n³：转速降 20% 功率降约 50%——比阀门节流节能得多。",
+"library": "gpd",
+"auto": false
+},
+{
+"options": [
+"2200V",
+"110V",
+"220V",
+"55V"
+],
+"id": "lsn-resonance-transformer-1",
+"topic": "谐振与互感变压器",
+"type": "choice",
+"difficulty": 2,
+"stem": "串联谐振电路 Q=20、电源电压 110V，谐振时电容电压为？",
+"answer": "A",
+"explain": "UC=Q·U=20×110=2200V。串联谐振的电压放大作用（高压试验利用它，电力系统防范它）。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"100Ω、二次 44V",
+"20Ω、二次 44V",
+"100Ω、二次 1100V",
+"20Ω、二次 1100V"
+],
+"id": "lsn-resonance-transformer-2",
+"topic": "谐振与互感变压器",
+"type": "choice",
+"difficulty": 2,
+"stem": "理想变压器 n=5，二次侧负载 4Ω，一次侧等效阻抗与电压变换（一次 220V）为？",
+"answer": "A",
+"explain": "Zin=n²ZL=25×4=100Ω；U2=220/5=44V。阻抗按 n² 变换。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"52m",
+"30m",
+"60m",
+"42.4m"
+],
+"id": "lsn-rolling-sphere-1",
+"topic": "滚球法保护范围",
+"type": "choice",
+"difficulty": 2,
+"stem": "三类防雷（hr=60m）接闪杆 h=30m，地面保护半径为？",
+"answer": "A",
+"explain": "rx0=√(h(2hr−h))=√(30×(120−30))=√(30×90)=√2700=52m——滚球法地面保护半径标准计算。",
+"library": "gpd",
+"auto": false
+},
+{
+"options": [
+"还需注册取得执业资格，设计文件须注册师签字盖章",
+"即可直接执业",
+"终身有效无需注册",
+"只能从事施工"
+],
+"id": "lsn-safety-license-1",
+"topic": "安全生产与执业制度",
+"type": "choice",
+"difficulty": 2,
+"stem": "注册电气工程师考试合格后，正确的说法是？",
+"answer": "A",
+"explain": "考试+注册双门槛：注册后才能以注册电气工程师名义执业，设计文件须签字盖章。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"10.5kW",
+"6.1kW",
+"15.2kW",
+"8.3kW"
+],
+"id": "lsn-safety-1",
+"topic": "三相电路与安全用电",
+"type": "choice",
+"difficulty": 2,
+"stem": "对称三相 UL=380V、IL=20A、cosφ=0.8，有功功率为？",
+"answer": "A",
+"explain": "P=√3×380×20×0.8=10.5kW——√3 漏乘会得 6.1kW（经典错误）。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"设备外壳接零线（PE），漏电时形成短路使保护装置跳闸",
+"外壳独立接地",
+"不采取任何措施",
+"提高电压"
+],
+"id": "lsn-safety-2",
+"topic": "三相电路与安全用电",
+"type": "choice",
+"difficulty": 2,
+"stem": "TN 系统（中性点接地）的防触电措施是？",
+"answer": "A",
+"explain": "TN 用接零（PE 线）：漏电→短路→断路器跳闸；TT 才用独立接地——同一系统不能混用。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"4Ω",
+"2Ω",
+"8Ω",
+"0.25Ω"
+],
+"id": "lsn-second-order-1",
+"topic": "二阶电路与振荡",
+"type": "choice",
+"difficulty": 2,
+"stem": "RLC 电路 L=0.4H、C=0.1F，临界阻尼电阻为？",
+"answer": "A",
+"explain": "R临=2√(L/C)=2√(0.4/0.1)=2×2=4Ω。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"欠阻尼衰减振荡",
+"过阻尼",
+"临界阻尼",
+"等幅振荡"
+],
+"id": "lsn-second-order-2",
+"topic": "二阶电路与振荡",
+"type": "choice",
+"difficulty": 2,
+"stem": "某 RLC 电路 R=100Ω、临界电阻 200Ω，其响应为？",
+"answer": "A",
+"explain": "R<2√(L/C)（100<200）→ 欠阻尼，按指数包络衰减的振荡。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"1010",
+"1001",
+"1111",
+"0110"
+],
+"id": "lsn-sequential-555-1",
+"topic": "时序逻辑电路与 555",
+"type": "choice",
+"difficulty": 2,
+"stem": "74161 反馈清零法构成模 10 计数器，译码清零的状态是？",
+"answer": "A",
+"explain": "异步清零在状态 10（1010）出现瞬间归零，有效状态 0–9 共 10 个；74160（BCD 版）天然模 10。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"1.1ms",
+"0.11ms",
+"11ms",
+"0.55ms"
+],
+"id": "lsn-sequential-555-2",
+"topic": "时序逻辑电路与 555",
+"type": "choice",
+"difficulty": 2,
+"stem": "555 单稳态电路 R=10kΩ、C=0.1μF，输出脉冲宽度为？",
+"answer": "A",
+"explain": "tw=1.1RC=1.1×10⁴×10⁻⁷=1.1×10⁻³s=1.1ms。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"发散",
+"收敛",
+"绝对收敛",
+"条件收敛"
+],
+"id": "lsn-series-test-1",
+"topic": "数项级数敛散性",
+"type": "choice",
+"difficulty": 2,
+"stem": "级数 Σ(1/n)（调和级数）的敛散性是？",
+"answer": "A",
+"explain": "p=1 的 p 级数发散——它是\"通项趋零仍发散\"的标准反例。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"绝对收敛的级数必收敛",
+"条件收敛比绝对收敛更强",
+"绝对收敛可能发散",
+"二者等价"
+],
+"id": "lsn-series-test-2",
+"topic": "数项级数敛散性",
+"type": "choice",
+"difficulty": 2,
+"stem": "关于绝对收敛与条件收敛，正确的是？",
+"answer": "A",
+"explain": "Σ|aₙ| 收敛 ⟹ Σaₙ 收敛；条件收敛是\"原级数收敛但加绝对值后发散\"（如 Σ(−1)ⁿ/n）。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"沿半径线性分布，外缘最大",
+"均匀分布",
+"圆心最大",
+"抛物线分布"
+],
+"id": "lsn-shear-torsion-1",
+"topic": "剪切与扭转",
+"type": "choice",
+"difficulty": 2,
+"stem": "圆轴扭转时横截面切应力分布规律是？",
+"answer": "A",
+"explain": "τ=ρT/Ip：与到圆心距离 ρ 成正比——圆心为零、外缘最大。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"故障电流形成金属性短路回路，过电流保护速断",
+"RCD",
+"等电位联结 alone",
+"熔断器 alone"
+],
+"id": "lsn-shock-protection-1",
+"topic": "电击防护与接地系统",
+"type": "choice",
+"difficulty": 2,
+"stem": "TN 系统设备外壳故障带电时，切断保护依靠？",
+"answer": "A",
+"explain": "TN 外壳接零：故障电流经 PE 形成大短路电流（Id=U/Z）使断路器瞬时动作——TT 电流小才靠 RCD。",
+"library": "gpd",
+"auto": false
+},
+{
+"options": [
+"保持恒定不衰减",
+"逐渐衰减到零",
+"先升后降",
+"无限增大"
+],
+"id": "lsn-short-circuit-basic-1",
+"topic": "短路概念与无限大系统",
+"type": "choice",
+"difficulty": 2,
+"stem": "无限大系统三相短路后，短路电流周期分量将？",
+"answer": "A",
+"explain": "电源电压恒定 → 周期分量幅值恒定；衰减的只是非周期（直流）分量。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"不同电压等级的参数才能直接相加化简",
+"标么值更大",
+"为了好看",
+"没有原因"
+],
+"id": "lsn-short-circuit-basic-2",
+"topic": "短路概念与无限大系统",
+"type": "choice",
+"difficulty": 2,
+"stem": "短路计算中把各元件电抗统一成标么值的原因是？",
+"answer": "A",
+"explain": "标么值是\"通用货币\"：110kV 与 10kV 的电抗换算后同基准，串联直接相加。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"离散的（基波与各次谐波谱线）",
+"连续的",
+"只有一条谱线",
+"无频谱"
+],
+"id": "lsn-signal-class-1",
+"topic": "信号分类与频谱",
+"type": "choice",
+"difficulty": 2,
+"stem": "周期信号的频谱特点是？",
+"answer": "A",
+"explain": "周期信号→离散谱线（基频整数倍）；非周期信号才是连续频谱。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"-100",
+"100",
+"-33",
+"-300"
+],
+"id": "lsn-small-signal-1",
+"topic": "动态分析：微变等效电路",
+"type": "choice",
+"difficulty": 2,
+"stem": "共射电路 β=100、RC=3kΩ、rbe=3kΩ，电压增益为？",
+"answer": "A",
+"explain": "Au=−βRC/rbe=−100×3/3=−100。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"基本翻倍（rbe 减半）",
+"减半",
+"不变",
+"变为 4 倍"
+],
+"id": "lsn-small-signal-2",
+"topic": "动态分析：微变等效电路",
+"type": "choice",
+"difficulty": 3,
+"stem": "上题若 IE 增大到 4.6mA（其余不变），Au 绝对值约变为？",
+"answer": "A",
+"explain": "IE 加倍 → rbe≈200+51×26/4.6≈488Ω≈原来 63%（近似减半），Au 绝对值近似反比增大。rbe 与 IE 的联动是进阶考点。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"操作系统 Windows",
+"Word",
+"Photoshop",
+"微信"
+],
+"id": "lsn-software-network-1",
+"topic": "软件、操作系统与网络",
+"type": "choice",
+"difficulty": 2,
+"stem": "下列属于系统软件的是？",
+"answer": "A",
+"explain": "操作系统是系统软件（管理硬件、支撑应用）；Word 等都是应用软件。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"A 类",
+"B 类",
+"C 类",
+"D 类"
+],
+"id": "lsn-software-network-2",
+"topic": "软件、操作系统与网络",
+"type": "choice",
+"difficulty": 2,
+"stem": "IP 地址 10.0.0.1 属于哪一类？",
+"answer": "A",
+"explain": "首段 10 在 1–126 范围 → A 类（10.x.x.x 也是常用私有地址）。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"Ⅰ级试验 SPD（10/350μs 波形）",
+"Ⅱ级即可",
+"Ⅲ级",
+"不需要"
+],
+"id": "lsn-spd-1",
+"topic": "电压骚扰防护与 SPD",
+"type": "choice",
+"difficulty": 2,
+"stem": "建筑物进线处（雷击风险高）应装设的 SPD 级别是？",
+"answer": "A",
+"explain": "进线（LPZ0→1 区）装Ⅰ级试验 SPD 承受部分直击雷电流；Ⅱ/Ⅲ级在后逐级钳压。",
+"library": "gpd",
+"auto": false
+},
+{
+"options": [
+"U/f 恒定、恒转矩",
+"恒功率",
+"恒电压",
+"弱磁"
+],
+"id": "lsn-speed-control-1",
+"topic": "调速与变频",
+"type": "choice",
+"difficulty": 2,
+"stem": "变频调速基频（50Hz）以下的控制特点是？",
+"answer": "A",
+"explain": "基频以下保持压频比恒定（磁通不变）→ 恒转矩；基频以上电压到顶才弱磁恒功率。",
+"library": "gpd",
+"auto": false
+},
+{
+"options": [
+"满足（I″²t=200<625）",
+"不满足",
+"刚好",
+"无法判断"
+],
+"id": "lsn-stability-check-1",
+"topic": "动热稳定校验与设备选择",
+"type": "choice",
+"difficulty": 2,
+"stem": "断路器安装点 I″=20kA、短路持续 0.5s，设备热稳定 25kA(1s)，热稳定校验？",
+"answer": "A",
+"explain": "I″²t=20²×0.5=200kA²s < 设备 25²×1=625kA²s → 满足热稳定要求。",
+"library": "gpd",
+"auto": false
+},
+{
+"options": [
+"3 个",
+"2 个",
+"1 个",
+"6 个"
+],
+"id": "lsn-statics-balance-1",
+"topic": "平面力系与平衡计算",
+"type": "choice",
+"difficulty": 2,
+"stem": "平面一般力系的独立平衡方程个数是？",
+"answer": "A",
+"explain": "ΣFx=0、ΣFy=0、ΣM=0 共 3 个——可解 3 个未知量（静定判据）。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"45°",
+"30°",
+"60°",
+"90°"
+],
+"id": "lsn-statics-balance-2",
+"topic": "平面力系与平衡计算",
+"type": "choice",
+"difficulty": 2,
+"stem": "摩擦系数 f=1 时，摩擦角为？",
+"answer": "A",
+"explain": "tanφ=f=1 → φ=45°——摩擦角只取决于摩擦系数。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"60N·m",
+"200N·m",
+"66.7N·m",
+"600N·m"
+],
+"id": "lsn-statics-basic-1",
+"topic": "静力学基础与受力分析",
+"type": "choice",
+"difficulty": 2,
+"stem": "力 F=200N、力臂 d=0.3m，力矩大小为？",
+"answer": "A",
+"explain": "M=Fd=200×0.3=60N·m——力臂是力到矩心的垂直距离。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"80MPa",
+"60MPa",
+"100MPa",
+"40MPa"
+],
+"id": "lsn-stress-state-1",
+"topic": "应力状态与强度理论",
+"type": "choice",
+"difficulty": 2,
+"stem": "σx=60MPa、σy=0、τ=40MPa 的主应力 σ₁ 为？",
+"answer": "A",
+"explain": "σ₁=30+√(30²+40²)=30+50=80MPa（3-4-5 三角形）。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"第三或第四强度理论",
+"第一强度理论",
+"第二强度理论",
+"都可以"
+],
+"id": "lsn-stress-state-2",
+"topic": "应力状态与强度理论",
+"type": "choice",
+"difficulty": 2,
+"stem": "低碳钢（塑性材料）弯扭组合变形，宜选用的强度理论是？",
+"answer": "A",
+"explain": "塑性材料屈服由切应力/畸变能控制——第三（最大切应力）或第四（Mises）理论。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"7m",
+"3m",
+"5m",
+"15m"
+],
+"id": "lsn-substation-1",
+"topic": "变配电所所址与布置",
+"type": "choice",
+"difficulty": 2,
+"stem": "配电室长度超过多少时应设置两个出口？",
+"answer": "A",
+"explain": "GB 50053：配电室长>7m 设两个出口——事故时快速撤离。",
+"library": "gpd",
+"auto": false
+},
+{
+"options": [
+"改变变压器变比从而改变二次电压（不产生无功）",
+"产生无功功率",
+"改变系统频率",
+"增大线路阻抗"
+],
+"id": "lsn-tap-compensate-1",
+"topic": "分接头调压与并联补偿计算",
+"type": "choice",
+"difficulty": 2,
+"stem": "分接头调压的本质是？",
+"answer": "A",
+"explain": "分接头只搬动电压分布；系统无功缺额时单靠它调压无效。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"7.3kV",
+"3.6kV",
+"14.5kV",
+"5.5kV"
+],
+"id": "lsn-tap-compensate-2",
+"topic": "分接头调压与并联补偿计算",
+"type": "choice",
+"difficulty": 2,
+"stem": "补偿 Qc=20Mvar、X=40Ω、U=110kV，电压提高约为？",
+"answer": "A",
+"explain": "ΔU=Qc·X/U=20×40/110=7.3kV。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"200MPa",
+"100MPa",
+"50MPa",
+"250MPa"
+],
+"id": "lsn-tension-1",
+"topic": "轴向拉伸与压缩",
+"type": "choice",
+"difficulty": 2,
+"stem": "拉杆 F=50kN、A=250mm²，横截面正应力为？",
+"answer": "A",
+"explain": "σ=F/A=50×10³/(250×10⁻⁶)=200MPa——注意 mm² 与 m² 的换算。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"6kA²·s",
+"3kA²·s",
+"12kA²·s",
+"2kA²·s"
+],
+"id": "lsn-thermal-unbalance-1",
+"topic": "热稳定与不对称短路概念",
+"type": "choice",
+"difficulty": 2,
+"stem": "无限大系统 I″=2kA、持续 1.5s，短路热效应为？",
+"answer": "A",
+"explain": "Qk=I″²t=4×1.5=6kA²·s（周期分量恒定，直接平方乘时间）。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"接地电流大，继电保护立即跳闸",
+"可继续运行 1–2 小时",
+"电流为零",
+"只发信号不跳闸"
+],
+"id": "lsn-thermal-unbalance-2",
+"topic": "热稳定与不对称短路概念",
+"type": "choice",
+"difficulty": 2,
+"stem": "中性点直接接地系统发生单相接地时，正确的处理与电流特征是？",
+"answer": "A",
+"explain": "直接接地系统单相接地构成金属性短路回路，电流可达三相短路水平，必须速断；不接地系统才可短时续运。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"40%",
+"60%",
+"66.7%",
+"33.3%"
+],
+"id": "lsn-thermodynamics-1",
+"topic": "热力学定律",
+"type": "choice",
+"difficulty": 2,
+"stem": "卡诺热机 T₁=500K、T₂=300K，效率为？",
+"answer": "A",
+"explain": "η=1−300/500=40%——必须用开尔文温度（若误用摄氏 227℃/27℃ 会得完全不同结果）。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"功可以完全转化为热，热不能完全转化为功而不产生其他影响",
+"热与功可以无条件互转",
+"第二类永动机可以实现",
+"第二定律可由能量守恒推出"
+],
+"id": "lsn-thermodynamics-2",
+"topic": "热力学定律",
+"type": "choice",
+"difficulty": 2,
+"stem": "关于热力学第二定律，正确的是？",
+"answer": "A",
+"explain": "方向性是核心：功→热无条件，热→功必须有其他影响（温差/补偿）。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"电压源短路、电流源开路",
+"电压源开路、电流源短路",
+"全部保留",
+"全部换成受控源"
+],
+"id": "lsn-thevenin-1",
+"topic": "戴维南定理：两步把复杂网络打包成\"电池串电阻\"",
+"type": "choice",
+"difficulty": 2,
+"stem": "求戴维南等效内阻时，对独立源的处理是？",
+"answer": "A",
+"explain": "置零规则与叠加定理一致：电压源置零=短路，电流源置零=开路；受控源保留。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"1A",
+"2A",
+"4/3 A",
+"3A"
+],
+"id": "lsn-thevenin-2",
+"topic": "戴维南定理：两步把复杂网络打包成\"电池串电阻\"",
+"type": "choice",
+"difficulty": 2,
+"stem": "上题中若负载改为 RL=6Ω，负载电流为？",
+"answer": "A",
+"explain": "I = Uoc/(Req+RL) = 8/(2+6) = 1A。戴维南等效后，任何负载都是一道欧姆定律口算题。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"8W、50%",
+"8W、100%",
+"16W、50%",
+"4W、75%"
+],
+"id": "lsn-thevenin-3",
+"topic": "戴维南定理：两步把复杂网络打包成\"电池串电阻\"",
+"type": "choice",
+"difficulty": 2,
+"stem": "上题网络（Uoc=8V、Req=2Ω）的最大功率与此时效率为？",
+"answer": "A",
+"explain": "Pmax=8²/(4×2)=8W；RL=Req 时效率恒为 50%。电力系统负载阻抗远大于电源内阻，正是为了躲开这个低效区。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"8−6e^(−4t) V",
+"2+6e^(−4t) V",
+"8−2e^(−4t) V",
+"6(1−e^(−4t)) V"
+],
+"id": "lsn-three-element-1",
+"topic": "一阶电路三要素法",
+"type": "choice",
+"difficulty": 2,
+"stem": "一阶电路 uC(0+)=2V、uC(∞)=8V、τ=0.25s，uC(t) 为？",
+"answer": "A",
+"explain": "uC=8+(2−8)e^(−t/0.25)=8−6e^(−4t)。稳态在外、差值在指数项。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"0.02s",
+"0.5s",
+"12.5s",
+"50s"
+],
+"id": "lsn-three-element-2",
+"topic": "一阶电路三要素法",
+"type": "choice",
+"difficulty": 2,
+"stem": "RL 电路 L=0.5H、R=25Ω，τ 为？",
+"answer": "A",
+"explain": "τ=L/R=0.5/25=0.02s。注意与 RC 的乘积形式对偶（除法）。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"1.26kA",
+"2.5kA",
+"0.63kA",
+"0.4kA"
+],
+"id": "lsn-three-phase-sc-1",
+"topic": "三相短路电流实用计算",
+"type": "choice",
+"difficulty": 2,
+"stem": "X*Σ=0.4、SB=100MVA、UB=115kV（IB=0.502kA），短路电流有名值为？",
+"answer": "A",
+"explain": "I″*=1/0.4=2.5；I″=2.5×0.502=1.26kA。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"1.09kA",
+"1.26kA",
+"0.63kA",
+"2.18kA"
+],
+"id": "lsn-three-phase-sc-2",
+"topic": "三相短路电流实用计算",
+"type": "choice",
+"difficulty": 2,
+"stem": "三相短路电流 1.26kA，同点两相短路电流为？",
+"answer": "A",
+"explain": "I(2)=0.866×1.26=1.09kA。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"22A",
+"38A",
+"44A",
+"12.7A"
+],
+"id": "lsn-three-phase-1",
+"topic": "三相电路：对称三相的口算套路",
+"type": "choice",
+"difficulty": 2,
+"stem": "Y 接对称负载接于 380V 三相电源，每相阻抗 10Ω，线电流为？",
+"answer": "A",
+"explain": "Up=380/√3=220V；IL=Ip=220/10=22A。忘除 √3 直接用 380 会得 38A。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"11.4kW",
+"6.6kW",
+"13.2kW",
+"19.7kW"
+],
+"id": "lsn-three-phase-2",
+"topic": "三相电路：对称三相的口算套路",
+"type": "choice",
+"difficulty": 2,
+"stem": "对称三相 UL=380V、IL=20A、cosφ=0.866，三相有功功率约为？",
+"answer": "A",
+"explain": "P=√3×380×20×0.866=11.4kW。漏乘 √3 会得 6.6kW。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"12100 元",
+"12000 元",
+"11000 元",
+"12200 元"
+],
+"id": "lsn-time-value-1",
+"topic": "工程经济：资金时间价值",
+"type": "choice",
+"difficulty": 2,
+"stem": "本金 10000 元、年利率 10%、存 2 年，复利终值为？",
+"answer": "A",
+"explain": "F=10000×1.1²=12100 元——比单利 12000 多 100（第二年的利息也生息）。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"30.25Ω",
+"3.025Ω",
+"302.5Ω",
+"10Ω"
+],
+"id": "lsn-transformer-eq-1",
+"topic": "变压器等值电路",
+"type": "choice",
+"difficulty": 2,
+"stem": "变压器 Uk%=10、UN=110kV、SN=40MVA，XT 为？",
+"answer": "A",
+"explain": "XT=10×110²/(100×40)=10×12100/4000=30.25Ω。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"GT 与 BT（铁耗与励磁）",
+"RT 与 XT",
+"短路阻抗",
+"变比误差"
+],
+"id": "lsn-transformer-eq-2",
+"topic": "变压器等值电路",
+"type": "choice",
+"difficulty": 2,
+"stem": "变压器空载试验（额定电压、低压侧开路）测得的是？",
+"answer": "A",
+"explain": "\"空载测铁、短路测铜\"：空载试验电压额定电流小，反映铁芯支路。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"1A",
+"10A",
+"100A",
+"0.1A"
+],
+"id": "lsn-transformer-motor-1",
+"topic": "变压器与异步电动机",
+"type": "choice",
+"difficulty": 2,
+"stem": "理想变压器一次 220V、二次 22V，二次电流 10A，一次电流为？",
+"answer": "A",
+"explain": "I1/I2=N2/N1=1/10 → I1=1A——电流与电压变换方向相反。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"0.04",
+"0.4",
+"0.96",
+"4"
+],
+"id": "lsn-transformer-motor-2",
+"topic": "变压器与异步电动机",
+"type": "choice",
+"difficulty": 2,
+"stem": "同步转速 1500r/min、转子 1440r/min，转差率为？",
+"answer": "A",
+"explain": "s=(1500−1440)/1500=0.04——额定运行转差率一般 0.02~0.06。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"励磁涌流（空载合闸 6~8 倍额定冲击）与不平衡电流",
+"负荷电流",
+"电压波动",
+"频率变化"
+],
+"id": "lsn-transformer-prot-1",
+"topic": "变压器保护配置",
+"type": "choice",
+"difficulty": 2,
+"stem": "变压器差动保护整定必须躲过的是？",
+"answer": "A",
+"explain": "励磁涌流是合闸瞬间的大电流冲击（含二次谐波），不躲过会导致差动误动——整定躲过或二次谐波制动。",
+"library": "gpd",
+"auto": false
+},
+{
+"options": [
+"绕组或引出线内部短路（两侧 CT 之间区域故障）",
+"外部线路故障",
+"正常负荷波动",
+"雷击线路"
+],
+"id": "lsn-transformer-protection-1",
+"topic": "变压器保护与自动装置",
+"type": "choice",
+"difficulty": 2,
+"stem": "变压器差动保护动作跳闸，最可能的原因是？",
+"answer": "A",
+"explain": "差动保护只反应两侧 CT 之间的区内故障：绕组、套管、引出线短路——区外故障差流为零不动作。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"重合一次不成功即闭锁不再重合",
+"反复重合直到成功",
+"拒绝动作",
+"延时一天后重合"
+],
+"id": "lsn-transformer-protection-2",
+"topic": "变压器保护与自动装置",
+"type": "choice",
+"difficulty": 2,
+"stem": "自动重合闸对永久性故障的处理是？",
+"answer": "A",
+"explain": "永久故障重合会再次短路，一次重合失败后闭锁——既给瞬时故障机会，又不反复冲击系统。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"变比相同、Uk% 相等、接线组别相同",
+"容量相同",
+"品牌相同",
+"颜色相同"
+],
+"id": "lsn-transformer-select-1",
+"topic": "变压器选择与运行",
+"type": "choice",
+"difficulty": 2,
+"stem": "两台变压器并联运行的条件是？",
+"answer": "A",
+"explain": "三条件缺一不可：变比（环流）、Uk%（负荷分配）、组别（相位）——容量可以不同（Uk% 相等即可按比例分配）。",
+"library": "gpd",
+"auto": false
+},
+{
+"options": [
+"电容电压与电感电流",
+"电容电流与电感电压",
+"所有电压",
+"所有电流"
+],
+"id": "lsn-transient-switch-1",
+"topic": "换路定则与初始值",
+"type": "choice",
+"difficulty": 2,
+"stem": "换路瞬间，下列量中不能跃变的是？",
+"answer": "A",
+"explain": "储能连续 → uC、iL 连续；iC、uL 可以跃变，这正是 0+ 等效电路存在的意义。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"1A",
+"2A",
+"5A",
+"3A"
+],
+"id": "lsn-transient-switch-2",
+"topic": "换路定则与初始值",
+"type": "choice",
+"difficulty": 2,
+"stem": "电容初始电压 8V，换路后经 4Ω 电阻与 12V 电源（顺向）接通，初始电流为？",
+"answer": "A",
+"explain": "i(0+)=(12−8)/4=1A——电容电压不能跃变，差值 4V 加在电阻上。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"−0.5",
+"0.5",
+"−1",
+"0"
+],
+"id": "lsn-transmission-line-1",
+"topic": "均匀传输线",
+"type": "choice",
+"difficulty": 2,
+"stem": "Z0=75Ω 传输线接 ZL=25Ω 负载，反射系数为？",
+"answer": "A",
+"explain": "Γ=(25−75)/(25+75)=−0.5——ZL<Z0 时负反射。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"0.5",
+"0.33",
+"0.67",
+"0.25"
+],
+"id": "lsn-transmission-line-2",
+"topic": "均匀传输线",
+"type": "choice",
+"difficulty": 2,
+"stem": "驻波比 S=3 对应反射系数 |Γ| 为？",
+"answer": "A",
+"explain": "|Γ|=(S−1)/(S+1)=2/4=0.5。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"nex=(ΣPe)²/ΣPe²",
+"nex=ΣPe",
+"nex=设备实际台数",
+"nex=Ku×Pe"
+],
+"id": "lsn-utilization-1",
+"topic": "利用系数法与单相负荷",
+"type": "choice",
+"difficulty": 2,
+"stem": "有效台数 nex 的计算公式是？",
+"answer": "A",
+"explain": "把容量不等的多台设备等效为同容量台数——平方和与和的平方之比。",
+"library": "gpd",
+"auto": false
+},
+{
+"options": [
+"功能提高、成本降低",
+"功能不变、成本提高",
+"功能降低、成本不变",
+"功能成本同比提高"
+],
+"id": "lsn-value-engineering-1",
+"topic": "价值工程与方案比选",
+"type": "choice",
+"difficulty": 2,
+"stem": "价值工程中提高价值最理想的途径是？",
+"answer": "A",
+"explain": "F↑C↓ 使 V 最大化——价值工程追求\"又好又省\"。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"2 个",
+"4 个",
+"6 个",
+"1 个"
+],
+"id": "lsn-vector-equations-1",
+"topic": "向量组与线性方程组",
+"type": "choice",
+"difficulty": 2,
+"stem": "齐次方程组 Ax=0（n=4、R(A)=2）的基础解系含解向量？",
+"answer": "A",
+"explain": "基础解系含 n−R(A)=4−2=2 个解向量，通解是它们的线性组合。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"线性相关（成比例）",
+"线性无关",
+"正交",
+"无法判断"
+],
+"id": "lsn-vector-equations-2",
+"topic": "向量组与线性方程组",
+"type": "choice",
+"difficulty": 2,
+"stem": "向量组 α₁=(1,2)、α₂=(2,4) 的线性相关性是？",
+"answer": "A",
+"explain": "α₂=2α₁ → 2α₁−α₂=0 有不全零系数 → 线性相关。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"并联无功补偿就地平衡",
+"只调变压器分接头",
+"提高频率",
+"增大线路电阻"
+],
+"id": "lsn-voltage-reg-1",
+"topic": "电压调整：四大措施怎么选",
+"type": "choice",
+"difficulty": 2,
+"stem": "系统无功功率不足导致电压偏低，根本的解决措施是？",
+"answer": "A",
+"explain": "分接头只改变电压分布（无功总量不变）；无功缺额必须靠补偿装置就地补足。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"逆调压",
+"顺调压",
+"不调压",
+"只降不升"
+],
+"id": "lsn-voltage-reg-2",
+"topic": "电压调整：四大措施怎么选",
+"type": "choice",
+"difficulty": 2,
+"stem": "电压波动频繁且幅度大的线路，应采用的调压方式是？",
+"answer": "A",
+"explain": "逆调压=大负荷抬压补大压降、小负荷降压防过压，专为波动大场合设计。",
+"library": "pro",
+"auto": false
+},
+{
+"options": [
+"减弱（反相抵消）",
+"加强",
+"不变",
+"无法判断"
+],
+"id": "lsn-wave-1",
+"topic": "机械振动与机械波",
+"type": "choice",
+"difficulty": 2,
+"stem": "两相干波在某点相位差 Δφ=π 时，该点振动？",
+"answer": "A",
+"explain": "Δφ=(2k+1)π 为减弱条件——反相叠加相互抵消。",
+"library": "pub",
+"auto": false
+},
+{
+"options": [
+"λ/2",
+"λ",
+"λ/4",
+"2λ"
+],
+"id": "lsn-wave-2",
+"topic": "机械振动与机械波",
+"type": "choice",
+"difficulty": 2,
+"stem": "驻波相邻两波节之间的距离为？",
+"answer": "A",
+"explain": "波节间距 λ/2；波节与相邻波腹间距 λ/4——两者别混。",
+"library": "pub",
+"auto": false
+}
+]
+}

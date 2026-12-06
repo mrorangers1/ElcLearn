@@ -1,0 +1,7332 @@
+{
+"version": 1,
+"generatedAt": "",
+"libraries": [
+{
+"key": "pub",
+"name": "公共基础",
+"short": "公共",
+"color": "#38c6e0"
+},
+{
+"key": "pro",
+"name": "专业基础",
+"short": "专基",
+"color": "#f5a524"
+},
+{
+"key": "gpd",
+"name": "专业·供配电",
+"short": "供配电",
+"color": "#34d399"
+},
+{
+"key": "fsb",
+"name": "专业·发输变电",
+"short": "发输变电",
+"color": "#a78bfa"
+}
+],
+"nodes": [
+{
+"id": "pub-2db8fa24",
+"library": "pub",
+"folder": "数学基础",
+"path": "pub-01-01_两个重要极限.md",
+"title": "两个重要极限",
+"tags": [
+"极限",
+"重要极限",
+"等价无穷小"
+],
+"updated": "2026-11-30",
+"summary": "lim(x→0) sinx/x = 1（第一重要极限）与 lim(x→∞) (1+1/x)^x = e（第二重要极限）——所有三角与指数对数极限的源头。",
+"plain": "第一极限是\"小角度下 sin 约等于角度本身\"；第二极限是\"复利极限\"——(1+1/x)^x 当 x 无穷大时收敛到 e≈2.718。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>$\\lim_{x\\to0}\\dfrac{\\sin x}{x}=1$；$\\lim_{x\\to\\infty}(1+\\dfrac{1}{x})^x=e$ 变形：lim sin(kx)/x=k；(1+k/x)^x=e^k；lim(x→0) ln(1+x)/x=1</p>",
+"pitfalls": [
+"sin(kx)/x 的系数 k 忘乘（sin3x/x→3 不是 1）。",
+"(1+k/x)^x=e^k 的 k 位置看错。",
+"等价替换只能用于乘除因子，加减项不能直接换。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p><button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pub-640da93d\">等价无穷小表</button> 是第一极限的扩展应用；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pub-5245f7be\">洛必达法则</button> 处理更复杂的未定式。</p>"
+}
+],
+"hasMath": true,
+"words": 414,
+"links": [
+{
+"t": "洛必达法则",
+"id": "pub-5245f7be"
+},
+{
+"t": "等价无穷小表",
+"id": "pub-640da93d"
+}
+]
+},
+{
+"id": "pub-640da93d",
+"library": "pub",
+"folder": "数学基础",
+"path": "pub-01-02_等价无穷小表.md",
+"title": "等价无穷小表",
+"tags": [
+"等价无穷小",
+"极限计算",
+"替换"
+],
+"updated": "2026-11-30",
+"summary": "x→0 时：sin x x、tan x x、e^x−1 x、ln(1+x) x、1−cos x x²/2、(1+x)^α−1 αx——乘除因子可用等价替换求极限。",
+"plain": "等价无穷小是\"极限的替身演员\"：x 很小时这些函数的行为和 x（或 x²/2）一模一样，替换后复杂极限秒变口算。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>sin x~x、tan x~x、e^x−1~x、ln(1+x)~x 1−cos x~x²/2、(1+x)^α−1~αx、a^x−1~x ln a</p>",
+"pitfalls": [
+"加减项中乱替换（只有乘除因子可换）。",
+"1−cos x x²/2 记成 x²。",
+"替换后忘记检查是否仍为未定式。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>极限计算第一利器（m104–m107）；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pub-2db8fa24\">两个重要极限</button> 是其理论基础。</p>"
+}
+],
+"hasMath": false,
+"words": 329,
+"links": [
+{
+"t": "两个重要极限",
+"id": "pub-2db8fa24"
+}
+]
+},
+{
+"id": "pub-5386e39e",
+"library": "pub",
+"folder": "数学基础",
+"path": "pub-01-03_导数定义与求导法则.md",
+"title": "导数定义与求导法则",
+"tags": [
+"导数",
+"链式法则",
+"隐函数求导"
+],
+"updated": "2026-11-30",
+"summary": "导数 f'(x₀)=lim Δy/Δx 是瞬时变化率（几何：切线斜率）；链式法则处理复合函数、隐函数求导把 y 当 x 的函数两边求导。",
+"plain": "导数就是\"变化的快慢\"：位移的导数是速度、电荷的导数是电流；链式法则是\"剥皮\"——一层一层从外往里求。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>链式法则：$\\frac{dy}{dx}=\\frac{dy}{du}\\cdot\\frac{du}{dx}$（y=sin2x → y'=2cos2x） 隐函数：x²+y²=4 → 2x+2y·y'=0 → y'=−x/y 参数方程：$\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$</p>",
+"pitfalls": [
+"复合函数漏乘内层导数（链式断链）。",
+"隐函数 y² 求导忘乘 y'。",
+"(ln x)'=1/x 与 (e^x)'=e^x 记混。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>求导是微分学一切应用（<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pub-bb6035d4\">单调极值与凹凸</button>、<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pub-5245f7be\">洛必达法则</button>）的基本功。</p>"
+}
+],
+"hasMath": true,
+"words": 391,
+"links": [
+{
+"t": "单调极值与凹凸",
+"id": "pub-bb6035d4"
+},
+{
+"t": "洛必达法则",
+"id": "pub-5245f7be"
+}
+]
+},
+{
+"id": "pub-5245f7be",
+"library": "pub",
+"folder": "数学基础",
+"path": "pub-01-04_洛必达法则.md",
+"title": "洛必达法则",
+"tags": [
+"洛必达",
+"未定式",
+"极限"
+],
+"updated": "2026-11-30",
+"summary": "0/0 型或 ∞/∞ 型未定式：lim f/g = lim f'/g'（导数之比的极限），可连续使用直到不再是未定式。",
+"plain": "分子分母都趋于 0（或 ∞）比不出胜负时，洛必达让它们\"比变化速度\"——求一次导还比不出就再求一次。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>$\\lim\\dfrac{f}{g}=\\lim\\dfrac{f'}{g'}$（0/0 或 ∞/∞） 例：(e^x−1−x)/x² → (e^x−1)/2x → e^x/2 → 1/2</p>",
+"pitfalls": [
+"不是未定式也用洛必达（先用代入法检验）。",
+"0·∞、∞−∞ 型不变形直接用（先化为 0/0 或 ∞/∞）。",
+"导数之比极限不存在时误以为原极限不存在（法则失效不等于极限不存在）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>洛必达（m117–m120）与 <button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pub-640da93d\">等价无穷小表</button> 双剑合璧：能等价先等价，不行再洛必达。</p>"
+}
+],
+"hasMath": true,
+"words": 357,
+"links": [
+{
+"t": "等价无穷小表",
+"id": "pub-640da93d"
+}
+]
+},
+{
+"id": "pub-bb6035d4",
+"library": "pub",
+"folder": "数学基础",
+"path": "pub-01-05_单调极值与凹凸.md",
+"title": "单调极值与凹凸",
+"tags": [
+"单调性",
+"极值",
+"凹凸性",
+"渐近线"
+],
+"updated": "2026-11-30",
+"summary": "f' 0 单调增、f'<0 单调减；f'=0 的驻点由 f''符号判极值（f'' 0 极小、f''<0 极大）；f'' 0 凹、f''<0 凸，变号点为拐点。",
+"plain": "一阶导数是\"坡度\"（正负定上下坡），二阶导数是\"弯度\"（正负定碗口朝上还是朝下）——极值点在山顶/山谷（坡度为零处）。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>极值必要（可导）：f'=0（驻点） 极值充分：f''(x₀)&gt;0 极小、f''(x₀)&lt;0 极大 凹凸：f''&gt;0 凹（下凸）、f''&lt;0 凸（上凸）</p>",
+"pitfalls": [
+"驻点一定是极值点（x³ 在 x=0 驻但无极值）。",
+"凹凸的中文表述混乱（f'' 0 凹=下凸=开口向上，记住 y=x² 即可）。",
+"渐近线：y→常数为水平、x→常数时 y→∞ 为垂直。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>极值与单调区间计算（m122–m125）是固定题型；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pub-5386e39e\">导数定义与求导法则</button> 是前提。</p>"
+}
+],
+"hasMath": false,
+"words": 377,
+"links": [
+{
+"t": "导数定义与求导法则",
+"id": "pub-5386e39e"
+}
+]
+},
+{
+"id": "pub-907066f5",
+"library": "pub",
+"folder": "数学基础",
+"path": "pub-01-06_向量与平面直线.md",
+"title": "向量与平面直线",
+"tags": [
+"向量",
+"数量积",
+"平面方程"
+],
+"updated": "2026-11-30",
+"summary": "数量积 a·b= a b cosθ（对应坐标乘积之和）；平面点法式：法向量 n=(A,B,C) 过点 (x₀,y₀,z₀) 的平面为 A(x−x₀)+B(y−y₀)+C(z−z₀)=0。",
+"plain": "点积是\"两向量有多同向\"（夹角余弦的载体），法向量是平面的\"朝向\"——抓住法向量与面上一点，平面方程立刻写出。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>a·b = a₁b₁+a₂b₂+a₃b₃（=|a||b|cosθ） 平面点法式：A(x−x₀)+B(y−y₀)+C(z−z₀)=0 两平面平行 ⟺ 法向量平行；垂直 ⟺ 法向量垂直（点积=0）</p>",
+"pitfalls": [
+"点积结果当向量（点积是标量，叉积才是向量）。",
+"法向量与平面方程系数不对应。",
+"平面平行与重合不分（常数项相同才重合）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>向量运算与平面方程（m126–m128）是空间解析几何的基础；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pub-75078715\">二次曲面速查</button> 负责曲面识别。</p>"
+}
+],
+"hasMath": false,
+"words": 379,
+"links": [
+{
+"t": "二次曲面速查",
+"id": "pub-75078715"
+}
+]
+},
+{
+"id": "pub-75078715",
+"library": "pub",
+"folder": "数学基础",
+"path": "pub-01-07_二次曲面速查.md",
+"title": "二次曲面速查",
+"tags": [
+"二次曲面",
+"球面",
+"抛物面"
+],
+"updated": "2026-11-30",
+"summary": "球面 x²+y²+z²=R²；椭球面 x²/a²+y²/b²+z²/c²=1；旋转抛物面 z=x²+y²；圆锥面 z²=x²+y²；圆柱面 x²+y²=R²（缺 z）。",
+"plain": "认曲面看\"配方\"：三项平方和=球/椭球；z 等于两个平方和=抛物面（碗）；z 的平方等于两平方和=圆锥（冰淇淋筒）；缺一个变量=柱面。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>球面：x²+y²+z²=R²；圆柱：x²+y²=R² 抛物面：z=x²+y²（开口向上）；双曲抛物面（马鞍面）：z=x²−y² 圆锥面：z²=x²+y²</p>",
+"pitfalls": [
+"z=x²+y² 与 z²=x²+y² 混淆（抛物面 vs 圆锥）。",
+"x²+y²=R² 当球面（缺 z 是圆柱）。",
+"母线平行于缺省变量的轴。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>曲面识别（m129、m130）是送分题，公式表背熟即可。</p>"
+}
+],
+"hasMath": false,
+"words": 356,
+"links": []
+},
+{
+"id": "pub-f86e8e36",
+"library": "pub",
+"folder": "数学基础",
+"path": "pub-01-08_换元与分部积分.md",
+"title": "换元与分部积分",
+"tags": [
+"换元积分",
+"分部积分",
+"不定积分"
+],
+"updated": "2026-11-30",
+"summary": "换元积分：看到复合结构令 u=内层（∫x·e^(x²)dx 令 u=x²）；分部积分：∫u dv=uv−∫v du，按\"反对幂指三\"选 u。",
+"plain": "换元是\"变量替身\"（把 x² 打包成 u 就看清结构），分部是\"互相转嫁\"（把一个难积的换成两个好积的）——幂函数乘三角/指数首选分部。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>换元：∫f(φ(x))φ'(x)dx=∫f(u)du 分部：$\\int u\\,dv = uv - \\int v\\,du$ 选 u 口诀：反对幂指三（反三角/对数优先作 u）</p>",
+"pitfalls": [
+"换元后忘换微元（du=2x dx 的 2 倍关系）。",
+"分部积分 uv 与 ∫v du 符号记错（是减）。",
+"不定积分忘写 +C。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>两大积分法（m131–m134）覆盖 90% 不定积分题；<span class=\"wikilink\">定积分应用</span> 是它们的用武之地。</p>"
+}
+],
+"hasMath": true,
+"words": 360,
+"links": []
+},
+{
+"id": "pub-6404ef20",
+"library": "pub",
+"folder": "数学基础",
+"path": "pub-01-09_定积分应用.md",
+"title": "定积分应用（面积/体积）",
+"tags": [
+"定积分",
+"面积",
+"旋转体体积"
+],
+"updated": "2026-11-30",
+"summary": "平面图形面积=∫(上−下)dx；旋转体体积=π∫y²dx（圆盘法）；对称区间上奇函数积分为零（秒题技巧）。",
+"plain": "定积分是\"无限求和\"：面积就是把曲线切成细条加起来（上减下），体积就是把旋转体切成圆盘加起来（πy² 累加）。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>面积：$A=\\int_a^b [f_{上}(x)-f_{下}(x)]dx$ 旋转体：$V=\\pi\\int_a^b y^2 dx$ 奇偶性：奇函数对称区间积分=0；偶函数=2 倍半区间</p>",
+"pitfalls": [
+"上下函数搞反（面积变负）。",
+"旋转体忘平方（π∫y dx 是错的）。",
+"广义积分 p≤1 也当收敛（1/x^p 要 p 1）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>面积与体积（m141、m142）是定积分应用的固定考法；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pub-f86e8e36\">换元与分部积分</button> 提供计算工具。</p>"
+}
+],
+"hasMath": true,
+"words": 337,
+"links": [
+{
+"t": "换元与分部积分",
+"id": "pub-f86e8e36"
+}
+]
+},
+{
+"id": "pub-d3e1edba",
+"library": "pub",
+"folder": "数学基础",
+"path": "pub-01-10_偏导数与二重积分.md",
+"title": "偏导数与二重积分",
+"tags": [
+"偏导数",
+"全微分",
+"二重积分",
+"极坐标"
+],
+"updated": "2026-11-30",
+"summary": "偏导数：对谁求导谁是变量、其余当常数；全微分 dz=z x dx+z y dy；二重积分矩形区域可分离，圆域用极坐标（dxdy=r dr dθ，别丢 r）。",
+"plain": "偏导是\"只许一个变量动\"的导数；二重积分是\"铺在一块区域上求和\"——方区域拆开算，圆区域换极坐标（r 是面积放大因子）。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>$dz=\\dfrac{\\partial z}{\\partial x}dx+\\dfrac{\\partial z}{\\partial y}dy$ 极坐标：$x=r\\cos\\theta, y=r\\sin\\theta$，$dxdy=r\\,drd\\theta$ ∬dA=区域面积（被积函数为 1 时）</p>",
+"pitfalls": [
+"偏导时把另一变量也求导（当常数！）。",
+"极坐标忘乘 r（最常见的丢分点）。",
+"二重积分上下限顺序写反。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>偏导与二重积分（m143–m148）是多元微积分主力；曲线积分（m150）作了解性掌握。</p>"
+}
+],
+"hasMath": true,
+"words": 404,
+"links": []
+},
+{
+"id": "pub-2c2d2530",
+"library": "pub",
+"folder": "数学基础",
+"path": "pub-02-01_数项级数判别法.md",
+"title": "数项级数判别法",
+"tags": [
+"级数",
+"收敛判别",
+"p级数",
+"比值法"
+],
+"updated": "2026-11-30",
+"summary": "级数收敛必要条件：通项→0（不充分）；正项级数用比较/比值/根值判别；p 级数 Σ1/n^p：p 1 收敛、p≤1 发散。",
+"plain": "判别三步走：先看通项是否趋零（不趋零直接判发散），是正项就用比值法（含阶乘指数首选），拿不准对照 p 级数。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>必要条件：$\\lim a_n=0$（不成立 ⟹ 发散） 比值法：$\\lim a_{n+1}/a_n=\\rho$：&lt;1 收敛、&gt;1 发散 p 级数：$\\sum 1/n^p$：p&gt;1 收敛（p=2→π²/6）、p≤1 发散</p>",
+"pitfalls": [
+"通项趋零就判收敛（调和级数 1/n 发散）。",
+"比较判别时放缩方向搞反。",
+"交错级数用莱布尼茨（单调减+趋零则收敛）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p><span class=\"wikilink\">绝对收敛与条件收敛</span> 处理含负项级数；<span class=\"wikilink\">幂级数收敛半径</span> 是级数的函数化。</p>"
+}
+],
+"hasMath": true,
+"words": 342,
+"links": []
+},
+{
+"id": "pub-ca600a24",
+"library": "pub",
+"folder": "数学基础",
+"path": "pub-02-02_幂级数与傅里叶级数.md",
+"title": "幂级数与傅里叶级数",
+"tags": [
+"幂级数",
+"收敛半径",
+"傅里叶级数"
+],
+"updated": "2026-11-30",
+"summary": "幂级数 Σaₙxⁿ 的收敛域是以 0 为中心的区间（ x <R 绝对收敛）；R=lim aₙ/aₙ₊₁ 。傅里叶级数把周期函数分解为正弦余弦之和，奇函数只含正弦项、偶函数只含余弦项。",
+"plain": "幂级数是\"无穷多项式\"：先算收敛半径圈定地盘，端点单独审问；傅里叶级数是\"函数的频谱分析\"——奇偶对称直接砍掉一半系数。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>收敛半径：$R=\\lim|a_n/a_{n+1}|$（Σxⁿ/n：R=1；Σxⁿ/n!：R=∞） 和函数：$\\sum x^n=1/(1-x)$（|x|&lt;1） 傅里叶：$a_n=\\frac{1}{\\pi}\\int f\\cos nx\\,dx$，间断点收敛于左右极限平均值</p>",
+"pitfalls": [
+"收敛半径与收敛域混（端点要单独判断）。",
+"e^x 展开写成 Σxⁿ/n（应为 n!）。",
+"奇函数展开含余弦项（只含正弦）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>收敛半径与展开式（m207–m210）是固定小题；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pub-2c2d2530\">数项级数判别法</button> 是其基础。</p>"
+}
+],
+"hasMath": true,
+"words": 410,
+"links": [
+{
+"t": "数项级数判别法",
+"id": "pub-2c2d2530"
+}
+]
+},
+{
+"id": "pub-22ac726e",
+"library": "pub",
+"folder": "数学基础",
+"path": "pub-02-03_一阶微分方程.md",
+"title": "一阶微分方程",
+"tags": [
+"微分方程",
+"可分离变量",
+"一阶线性"
+],
+"updated": "2026-11-30",
+"summary": "可分离变量：dy/y=f(x)dx 两边积分；一阶线性 y'+P(x)y=Q(x)：通解 y=e^(−∫P)(∫Q·e^(∫P)dx+C)。",
+"plain": "一阶方程两板斧：能分家的先分家（可分离），不能分家的套公式（积分因子 e^(∫P) 一乘就凑成全微分）。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>可分离：$\\frac{dy}{y}=f(x)dx \\Rightarrow \\ln y=\\int f(x)dx+\\ln C$ 一阶线性：$y=e^{-\\int P\\,dx}\\left[\\int Q\\,e^{\\int P\\,dx}dx+C\\right]$ 齐次 y'+P(x)y=0：y=Ce^(−∫P dx)</p>",
+"pitfalls": [
+"积分因子符号记错（是 e^(+∫P)，解里前面是 e^(−∫P)）。",
+"分离变量丢常数 C。",
+"初值问题忘代入定 C。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>一阶方程是 <button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pub-3152fc86\">二阶常系数线性方程</button> 的入门；<span class=\"wikilink\">可降阶方程</span> 把高阶化为一阶。</p>"
+}
+],
+"hasMath": true,
+"words": 394,
+"links": [
+{
+"t": "二阶常系数线性方程",
+"id": "pub-3152fc86"
+}
+]
+},
+{
+"id": "pub-3152fc86",
+"library": "pub",
+"folder": "数学基础",
+"path": "pub-02-04_二阶常系数线性方程.md",
+"title": "二阶常系数线性方程",
+"tags": [
+"二阶线性",
+"特征方程",
+"通解"
+],
+"updated": "2026-11-30",
+"summary": "y''+py'+qy=0 用特征方程 r²+pr+q=0 求解：两不等实根→两指数；重根→(C₁+C₂x)e^(rx)；复根 α±βi→e^(αx)(C₁cosβx+C₂sinβx)。",
+"plain": "特征方程是\"翻译机\"：微分方程翻译成代数方程，根的形态直接决定通解长相——两指数、指数乘 x、还是带三角的指数。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>两实根 r₁≠r₂：$y=C_1e^{r_1x}+C_2e^{r_2x}$ 重根 r：$y=(C_1+C_2x)e^{rx}$ 复根 α±βi：$y=e^{\\alpha x}(C_1\\cos\\beta x+C_2\\sin\\beta x)$ 特解（待定系数）：右端 e^(kx) 与特征根重复 → 乘 x（重根乘 x²）</p>",
+"pitfalls": [
+"重根忘乘 x。",
+"复根公式 α、β 位置搞错。",
+"特解设定不考虑与特征根重复（y =axe^x 而不是 ae^x）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>特征方程三种根（m226–m230）是固定题型；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pub-22ac726e\">一阶微分方程</button> 与 <span class=\"wikilink\">可降阶方程</span> 是前导。</p>"
+}
+],
+"hasMath": true,
+"words": 435,
+"links": [
+{
+"t": "一阶微分方程",
+"id": "pub-22ac726e"
+}
+]
+},
+{
+"id": "pub-4c2b74db",
+"library": "pub",
+"folder": "数学基础",
+"path": "pub-03-01_行列式与逆矩阵.md",
+"title": "行列式与逆矩阵",
+"tags": [
+"行列式",
+"逆矩阵",
+"矩阵运算"
+],
+"updated": "2026-11-30",
+"summary": "行列式 A 是方阵的标量属性（换行变号、一行零则零、三角阵=对角元积）；A 可逆 ⟺ A ≠0，二阶逆矩阵\"主换副变除以行列式\"。",
+"plain": "行列式是矩阵的\"体检指标\"：不为零就健康（可逆）；逆矩阵是\"还原键\"——乘回去得单位阵，二阶求逆有口诀。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>二阶：$|A|=ad-bc$；$A^{-1}=\\frac{1}{|A|}\\begin{pmatrix}d&-b\\\\-c&a\\end{pmatrix}$ 性质：换两行变号；一行全零则 |A|=0；两行成比例则 |A|=0 (AB)⁻¹=B⁻¹A⁻¹（穿脱原则）</p>",
+"pitfalls": [
+"(AB)⁻¹=A⁻¹B⁻¹（顺序要反）。",
+"逆矩阵公式忘除 A 。",
+"kA =k A （应为 kⁿ A ，n 为阶数）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>行列式与逆矩阵（m301–m308）是线代计算的基本功；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pub-d1050518\">向量组与线性方程组</button> 用秩串起来。</p>"
+}
+],
+"hasMath": true,
+"words": 375,
+"links": [
+{
+"t": "向量组与线性方程组",
+"id": "pub-d1050518"
+}
+]
+},
+{
+"id": "pub-d1050518",
+"library": "pub",
+"folder": "数学基础",
+"path": "pub-03-02_向量组与线性方程组.md",
+"title": "向量组与线性方程组",
+"tags": [
+"线性相关",
+"秩",
+"线性方程组"
+],
+"updated": "2026-11-30",
+"summary": "向量组线性无关 ⟺ 只有零组合为零（成比例即相关）；秩=极大无关组个数；Ax=0 只有零解 ⟺ R(A)=n；Ax=b 有解 ⟺ R(A)=R(A b)。",
+"plain": "线性相关是\"有向量在混日子\"（能被其他向量表示）；秩是\"真正干活的向量数\"；方程组有没有解，看系数矩阵和增广矩阵的秩是否一致。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>n 个 n 维向量无关 ⟺ 行列式≠0 齐次：R(A)=n 只有零解；R(A)&lt;n 有非零解，基础解系含 n−R(A) 个 非齐次通解：齐次通解+非齐次特解</p>",
+"pitfalls": [
+"秩与行列式混淆（方阵才谈行列式，秩普遍适用）。",
+"有解判据用 A ≠0（只适用于方阵克拉默情形）。",
+"基础解系个数写成 R(A)（应为 n−R(A)）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>相关性判断与方程组解结构（m309–m316）是线代核心；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pub-a890a422\">特征值与特征向量</button> 是进一步应用。</p>"
+}
+],
+"hasMath": false,
+"words": 372,
+"links": [
+{
+"t": "特征值与特征向量",
+"id": "pub-a890a422"
+}
+]
+},
+{
+"id": "pub-a890a422",
+"library": "pub",
+"folder": "数学基础",
+"path": "pub-03-03_特征值与特征向量.md",
+"title": "特征值与特征向量",
+"tags": [
+"特征值",
+"特征向量",
+"对角化"
+],
+"updated": "2026-11-30",
+"summary": "特征值 λ 满足 λE−A =0（特征方程）；性质：Σλ=tr(A)、Πλ= A ；A 可对角化 ⟺ 有 n 个线性无关特征向量（实对称必可）。",
+"plain": "特征向量是矩阵作用下的\"不变方向\"（只被拉伸 λ 倍）；特征值之和=对角元之和、之积=行列式——算完用这两条自检。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>特征方程：$|\\lambda E-A|=0$ 性质：$\\sum\\lambda_i=tr(A)$，$\\prod\\lambda_i=|A|$ 例：A=|2 1;1 2|：(λ−2)²−1=0 → λ=1,3（1+3=4=tr ✓，1×3=3=|A| ✓）</p>",
+"pitfalls": [
+"特征值与特征向量顺序写反（先解 λ 再求向量）。",
+"重根时直接判不可对角化（要看无关特征向量个数）。",
+"迹与行列式性质记反（和=迹、积=行列式）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>特征值计算（m317–m320）是固定小题；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pub-4c2b74db\">行列式与逆矩阵</button> 是其计算基础。</p>"
+}
+],
+"hasMath": true,
+"words": 388,
+"links": [
+{
+"t": "行列式与逆矩阵",
+"id": "pub-4c2b74db"
+}
+]
+},
+{
+"id": "pub-d61730f5",
+"library": "pub",
+"folder": "数学基础",
+"path": "pub-03-04_随机事件与概率.md",
+"title": "随机事件与概率",
+"tags": [
+"概率",
+"条件概率",
+"独立性"
+],
+"updated": "2026-11-30",
+"summary": "概率 0≤P≤1；古典概型 P=有利样本点/总样本点；条件概率 P(A B)=P(AB)/P(B)；独立 ⟺ P(AB)=P(A)P(B)；全概率 P(A)=ΣP(Bᵢ)P(A Bᵢ)。",
+"plain": "古典概型是\"数格子\"（骰子偶数 3/6）；条件概率是\"缩小样本空间\"（已知 B 发生后 A 的概率）；独立就是\"互不打扰\"（联合=乘积）。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>$P(A|B)=\\dfrac{P(AB)}{P(B)}$；独立：$P(AB)=P(A)P(B)$ 全概率：$P(A)=\\sum P(B_i)P(A|B_i)$（Bᵢ 完备互斥） 加法：P(A∪B)=P(A)+P(B)−P(AB)</p>",
+"pitfalls": [
+"独立与互斥混淆（互斥 P(AB)=0，独立是乘积关系，两回事）。",
+"条件概率分母用 P(A)（应为 P(B)）。",
+"全概率与贝叶斯混用（贝叶斯是求 P(Bᵢ A)）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>概率三公式（m322–m325）是概率统计的入口；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pub-c655282f\">随机变量与常见分布</button> 是下一步。</p>"
+}
+],
+"hasMath": true,
+"words": 424,
+"links": [
+{
+"t": "随机变量与常见分布",
+"id": "pub-c655282f"
+}
+]
+},
+{
+"id": "pub-c655282f",
+"library": "pub",
+"folder": "数学基础",
+"path": "pub-03-05_随机变量与常见分布.md",
+"title": "随机变量与常见分布",
+"tags": [
+"分布函数",
+"正态分布",
+"二项分布",
+"泊松分布"
+],
+"updated": "2026-11-30",
+"summary": "分布函数 F(x)=P(X≤x)（单调不减、F(−∞)=0、F(+∞)=1）；密度 f≥0 且总积分=1；正态标准化 (X−μ)/σ N(0,1)；二项 B(n,p)、泊松 λᵏe^(−λ)/k!。",
+"plain": "分布函数是\"累计概率表\"（右连续、只升不降）；正态查表先标准化（减均值除标准差）；二项管\" n 次试验成功几次\"，泊松管\"稀有事件来几次\"。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>标准化：$P(X<x)=\\Phi\\left(\\dfrac{x-\\mu}{\\sigma}\\right)$ 二项：$P(X=k)=C_n^k p^k(1-p)^{n-k}$ 泊松：$P(X=k)=\\dfrac{\\lambda^k e^{-\\lambda}}{k!}$</p>",
+"pitfalls": [
+"密度当概率（密度可以大于 1，概率是面积）。",
+"标准化时 σ 与 σ² 混（除标准差 σ）。",
+"分布函数性质记不全（单调不减、0→1、右连续）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>常见分布（m327–m330）是固定小题；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pub-1eb9750c\">期望方差与统计</button> 描述分布的数字特征。</p>"
+}
+],
+"hasMath": true,
+"words": 438,
+"links": [
+{
+"t": "期望方差与统计",
+"id": "pub-1eb9750c"
+}
+]
+},
+{
+"id": "pub-1eb9750c",
+"library": "pub",
+"folder": "数学基础",
+"path": "pub-03-06_期望方差与统计.md",
+"title": "期望方差与统计",
+"tags": [
+"期望",
+"方差",
+"协方差",
+"抽样分布"
+],
+"updated": "2026-11-30",
+"summary": "期望 E(aX+b)=aEX+b（线性）；方差 D(X)=E(X²)−(EX)²，D(aX)=a²D(X)；独立则 Cov=0；样本均值 X̄ N(μ,σ²/n)，是 μ 的无偏估计。",
+"plain": "期望是\"平均水平\"（线性运算直通），方差是\"波动程度\"（常数提出平方）；样本均值是\"更稳的估计\"——n 越大方差越小（σ²/n）。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>$D(X)=E(X^2)-(EX)^2$；$E(aX+b)=aE(X)+b$；$D(aX)=a^2D(X)$ 独立 ⟹ Cov(X,Y)=E(XY)−EX·EY=0 $\\bar X\\sim N(\\mu,\\sigma^2/n)$（标准误 σ/√n）</p>",
+"pitfalls": [
+"D(aX)=aD(X)（应为 a²D(X)）。",
+"E(X²) 与 (EX)² 混（方差公式核心区别）。",
+"独立与 Cov=0 互推（独立⟹Cov=0，反之不然）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>期望方差计算（m331–m335）与抽样分布（m338–m340）是概率统计固定考点。</p>"
+}
+],
+"hasMath": true,
+"words": 427,
+"links": []
+},
+{
+"id": "pub-e81b7e71",
+"library": "pub",
+"folder": "物理基础",
+"path": "pub-04-01_理想气体与能量均分.md",
+"title": "理想气体与能量均分",
+"tags": [
+"理想气体",
+"状态方程",
+"能量均分",
+"内能"
+],
+"updated": "2026-11-30",
+"summary": "理想气体状态方程 PV=nRT；温度是分子平均平动动能的量度（ε=3kT/2）；内能按自由度均分：E=(i/2)nRT=(i/2)PV。",
+"plain": "温度是\"分子跑多快\"的度量；能量均分是\"每个自由度分一份（kT/2）\"——单原子 3 份、双原子 5 份、多原子 6 份。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>PV=nRT；$\\bar\\varepsilon_t=\\frac{3}{2}kT$ 内能：$E=\\frac{i}{2}nRT=\\frac{i}{2}PV$（i：单 3、双 5、多 6） 等值过程：等温 PV=C、等压 V/T=C、等容 P/T=C</p>",
+"pitfalls": [
+"内能公式用错自由度（双原子是 5 不是 3）。",
+"温度用摄氏代入（必须用开尔文）。",
+"内能与过程有关（理想气体内能只与温度有关）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p><button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pub-49f87fb8\">热力学第一定律</button> 以状态方程与内能公式为输入；等值过程计算是热学第一题。</p>"
+}
+],
+"hasMath": true,
+"words": 380,
+"links": [
+{
+"t": "热力学第一定律",
+"id": "pub-49f87fb8"
+}
+]
+},
+{
+"id": "pub-49f87fb8",
+"library": "pub",
+"folder": "物理基础",
+"path": "pub-04-02_热力学第一定律.md",
+"title": "热力学第一定律",
+"tags": [
+"热力学第一定律",
+"等值过程",
+"卡诺循环"
+],
+"updated": "2026-11-30",
+"summary": "Q=ΔE+A：吸热一部分增加内能、一部分对外做功；等容 A=0 则 Q=ΔE；等温 ΔE=0 则 Q=A=nRT ln(V₂/V₁)；卡诺效率 η=1−T₂/T₁。",
+"plain": "热一律是能量守恒的热学版：热量进来，要么存起来（内能）、要么花出去（做功）——等容全存、等温全花。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>$Q=\\Delta E+A$；等容：$Q=\\Delta E$；等温：$Q=A=nRT\\ln\\frac{V_2}{V_1}$ 卡诺：$\\eta=1-\\dfrac{T_2}{T_1}$（T 用开尔文！）</p>",
+"pitfalls": [
+"A 的正负约定混乱（A 为气体对外做功取正）。",
+"卡诺效率用摄氏温度（必须开尔文）。",
+"内能变化与热量混为一谈（内能是状态量、功热是过程量）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>等值过程计算（w106–w109）是热学主力；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pub-733391ae\">热力学第二定律</button> 给出方向限制。</p>"
+}
+],
+"hasMath": true,
+"words": 362,
+"links": [
+{
+"t": "热力学第二定律",
+"id": "pub-733391ae"
+}
+]
+},
+{
+"id": "pub-733391ae",
+"library": "pub",
+"folder": "物理基础",
+"path": "pub-04-03_热力学第二定律.md",
+"title": "热力学第二定律",
+"tags": [
+"热力学第二定律",
+"熵增",
+"永动机"
+],
+"updated": "2026-11-30",
+"summary": "开尔文表述：不可能从单一热源吸热全部变功而无其他影响（第二类永动机不可能）；克劳修斯表述：热量不能自发从低温传向高温；实质是熵增原理。",
+"plain": "热与功的交换是\"单行道\"：功变热随便（摩擦生热），热变功必须有温差还得留余量——自然界一切热过程都有方向。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>开尔文：单热源热机不可能；克劳修斯：热不自发低温→高温 熵增原理：孤立系统 ΔS≥0（可逆=，不可逆&gt;）</p>",
+"pitfalls": [
+"第二定律违反能量守恒（不违反，是方向性限制）。",
+"\"热不能完全变功\"漏掉\"不产生其他影响\"的条件。",
+"熵增只适用于孤立系统（开放系统可局部减熵）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>第二定律判断题（w110–w112）抓\"方向性\"与\"其他影响\"两个关键词。</p>"
+}
+],
+"hasMath": false,
+"words": 313,
+"links": []
+},
+{
+"id": "pub-925c70d8",
+"library": "pub",
+"folder": "物理基础",
+"path": "pub-04-04_波动方程与波速.md",
+"title": "波动方程与波速",
+"tags": [
+"机械波",
+"波速",
+"波长",
+"相位差"
+],
+"updated": "2026-11-30",
+"summary": "机械波=波源+弹性介质；波速 u=λf（u 由介质决定、f 由波源决定）；相位差 Δφ=2πΔx/λ（一波长对应 2π）。",
+"plain": "波是\"能量的接力赛\"：介质质点只在原地振动，波形与能量向前跑；换介质时频率不变、速度与波长跟着变。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>$u=\\lambda f$；$\\Delta\\varphi=\\dfrac{2\\pi\\Delta x}{\\lambda}$ 波动方程：$y=A\\cos[\\omega(t-\\frac{x}{u})+\\varphi]$</p>",
+"pitfalls": [
+"质点随波动向前移动（只在平衡位置振动）。",
+"波速由波源决定（由介质决定）。",
+"相位差与波程差关系记错（差一个波长=差 2π）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>u=λf 与 Δφ 计算（w114–w116）是送分题；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pub-ee549bc6\">波的干涉与驻波</button> 是波的叠加。</p>"
+}
+],
+"hasMath": true,
+"words": 345,
+"links": [
+{
+"t": "波的干涉与驻波",
+"id": "pub-ee549bc6"
+}
+]
+},
+{
+"id": "pub-ee549bc6",
+"library": "pub",
+"folder": "物理基础",
+"path": "pub-04-05_波的干涉与驻波.md",
+"title": "波的干涉与驻波",
+"tags": [
+"干涉",
+"驻波",
+"多普勒"
+],
+"updated": "2026-11-30",
+"summary": "相干条件：同频率、同振动方向、相位差恒定；Δφ=2kπ 加强、(2k+1)π 减弱；驻波相邻波节间距 λ/2；多普勒：靠近频率变高。",
+"plain": "干涉是\"两列波的合唱\"：同相叠加唱得响（加强），反相抵消唱不出（减弱）；驻波是两列反向波的定格画面——波节不动、波腹最欢。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>加强：Δφ=2kπ；减弱：Δφ=(2k+1)π 驻波：波节间距 λ/2、波节-波腹间距 λ/4 多普勒：靠近→f 变高、远离→f 变低</p>",
+"pitfalls": [
+"相干条件漏掉\"同振动方向\"。",
+"波节间距写成 λ（是 λ/2）。",
+"多普勒效应频率变化方向记反。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>干涉加强与驻波参数（w117–w120）是波动学固定考点；光的干涉（<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pub-a005034b\">光的干涉</button>）同源。</p>"
+}
+],
+"hasMath": false,
+"words": 315,
+"links": [
+{
+"t": "光的干涉",
+"id": "pub-a005034b"
+}
+]
+},
+{
+"id": "pub-a005034b",
+"library": "pub",
+"folder": "物理基础",
+"path": "pub-04-06_光的干涉.md",
+"title": "光的干涉",
+"tags": [
+"双缝干涉",
+"薄膜干涉",
+"劈尖"
+],
+"updated": "2026-11-30",
+"summary": "杨氏双缝：条纹间距 Δy=λD/d，明纹 δ=±kλ、暗纹 δ=±(2k+1)λ/2；增透膜最小厚度 λ/(4n)；劈尖相邻明纹厚度差 λ/2。",
+"plain": "双缝是\"两束光的赛跑\"：路程差整数个波长就同相加强（明纹）、差半波长就反相抵消（暗纹）；条纹间距公式 Δy=λD/d 直接套。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>双缝：$\\Delta y=\\dfrac{\\lambda D}{d}$；明纹 $\\delta=\\pm k\\lambda$ 增透膜：$e=\\dfrac{\\lambda}{4n}$；劈尖厚度差 $\\lambda/2$</p>",
+"pitfalls": [
+"明纹条件写成 (2k+1)λ/2（那是暗纹）。",
+"Δy 公式中 d 与 D 位置搞反。",
+"增透膜厚度忘除 n（膜内波长变短）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>双缝条纹间距（w122）是光学第一计算题；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pub-705ec2d4\">光的衍射与偏振</button> 接续。</p>"
+}
+],
+"hasMath": true,
+"words": 355,
+"links": [
+{
+"t": "光的衍射与偏振",
+"id": "pub-705ec2d4"
+}
+]
+},
+{
+"id": "pub-705ec2d4",
+"library": "pub",
+"folder": "物理基础",
+"path": "pub-04-07_光的衍射与偏振.md",
+"title": "光的衍射与偏振",
+"tags": [
+"单缝衍射",
+"光栅",
+"马吕斯定律"
+],
+"updated": "2026-11-30",
+"summary": "单缝衍射中央明纹宽度是其他两倍；光栅方程 d·sinφ=±kλ（主极大）；马吕斯定律 I=I₀cos²θ（偏振证明光是横波）。",
+"plain": "衍射是\"光绕弯\"：缝越窄弯得越开，中央亮斑最宽最亮；光栅是\"多缝齐奏\"主极大又细又亮；偏振片是\"光的筛子\"——只让某个振动方向通过。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>光栅：$(a+b)\\sin\\varphi=\\pm k\\lambda$ 马吕斯：$I=I_0\\cos^2\\theta$（自然光过首片先减半） 单缝：中央明纹半角宽 $\\lambda/a$</p>",
+"pitfalls": [
+"光栅方程与单缝暗纹公式混（d·sinφ=kλ vs a·sinφ=kλ）。",
+"自然光过偏振片忘先减半。",
+"纵波横波与偏振关系记反（只有横波有偏振）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>光栅方程与马吕斯（w128–w130）是固定小题；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pub-a005034b\">光的干涉</button> 与本卡合称光学三现象。</p>"
+}
+],
+"hasMath": true,
+"words": 361,
+"links": [
+{
+"t": "光的干涉",
+"id": "pub-a005034b"
+}
+]
+},
+{
+"id": "pub-3d6fe0f6",
+"library": "pub",
+"folder": "化学基础",
+"path": "pub-05-01_量子数与电子排布.md",
+"title": "量子数与电子排布",
+"tags": [
+"量子数",
+"电子排布",
+"周期律"
+],
+"updated": "2026-11-30",
+"summary": "四量子数：n（层）、l（亚层 0 n−1）、m（轨道）、ms（自旋±1/2）；排布三原则：能量最低、泡利不相容（每轨道 2 电子）、洪特规则（先分占自旋平行）。",
+"plain": "量子数是电子的\"地址\"：n 是几号楼、l 是几单元、m 是几号房、ms 是住左边还是右边；排布规则是\"先住低层、每房最多两人、同房先分床\"。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>l 取值：0~n−1（n=2 → l=0,1） Cl（17 号）：1s²2s²2p⁶3s²3p⁵（价电子 3s²3p⁵） 周期律：同周期左→右半径减小、金属性减弱</p>",
+"pitfalls": [
+"l 取值范围写成 0 n（应为 0 n−1）。",
+"洪特规则与泡利原理混淆。",
+"价电子与核外电子总数混。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>电子排布式（h104）是固定小题；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pub-0491889f\">化学键与晶体类型</button> 由价电子决定。</p>"
+}
+],
+"hasMath": false,
+"words": 347,
+"links": [
+{
+"t": "化学键与晶体类型",
+"id": "pub-0491889f"
+}
+]
+},
+{
+"id": "pub-0491889f",
+"library": "pub",
+"folder": "化学基础",
+"path": "pub-05-02_化学键与晶体类型.md",
+"title": "化学键与晶体类型",
+"tags": [
+"化学键",
+"晶体",
+"离子键",
+"共价键"
+],
+"updated": "2026-11-30",
+"summary": "离子键（电子得失，如 NaCl）、共价键（共用电子对，如 H₂）、金属键（自由电子海）；晶体四类：原子晶体（金刚石，最硬）、离子晶体（NaCl）、分子晶体（CO₂）、金属晶体（Cu）。",
+"plain": "化学键是原子间的\"连接方式\"：离子键是\"给出去\"（得失电子），共价键是\"合伙用\"（共享电子对）；晶体类型决定熔点硬度——原子晶体靠共价键成网，最硬。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>四类晶体熔点：原子 &gt; 离子 &gt; 金属（多数） &gt; 分子 典型：金刚石（原子）、NaCl（离子）、干冰（分子）、Cu（金属）</p>",
+"pitfalls": [
+"金刚石当分子晶体（是原子晶体）。",
+"共价键与离子键形成方式混。",
+"分子晶体熔点高于离子晶体（远低）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>键型与晶体判断（h106、h107）是识记送分题；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pub-3d6fe0f6\">量子数与电子排布</button> 是微观基础。</p>"
+}
+],
+"hasMath": false,
+"words": 344,
+"links": [
+{
+"t": "量子数与电子排布",
+"id": "pub-3d6fe0f6"
+}
+]
+},
+{
+"id": "pub-b6083568",
+"library": "pub",
+"folder": "化学基础",
+"path": "pub-05-03_pH与缓冲溶液.md",
+"title": "pH 与缓冲溶液",
+"tags": [
+"pH",
+"缓冲溶液",
+"酸碱平衡"
+],
+"updated": "2026-11-30",
+"summary": "pH=−lg[H⁺]（pH+pOH=14）；缓冲溶液由弱酸+共轭碱（HAc+NaAc）组成，能抵抗少量酸碱保持 pH 稳定。",
+"plain": "pH 是酸度的\"对数标尺\"：差 1 个单位浓度差 10 倍；缓冲溶液像\"酸碱的减震器\"——弱酸和其盐搭档，来的酸被盐挡、来的碱被酸挡。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>pH=−lg[H⁺]；pH+pOH=14（25℃） [H⁺]=10⁻³ → pH=3、pOH=11</p>",
+"pitfalls": [
+"pH 与浓度直接当线性关系（是对数关系）。",
+"pH+pOH=14 忘记 25℃ 条件。",
+"缓冲对由强酸强碱组成（必须弱酸/弱碱+共轭盐）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>pH 计算（h111、h112）是送分题；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pub-eefd3bfe\">化学平衡与勒夏特列</button> 是平衡移动的原理。</p>"
+}
+],
+"hasMath": false,
+"words": 319,
+"links": [
+{
+"t": "化学平衡与勒夏特列",
+"id": "pub-eefd3bfe"
+}
+]
+},
+{
+"id": "pub-eefd3bfe",
+"library": "pub",
+"folder": "化学基础",
+"path": "pub-05-04_化学平衡与勒夏特列.md",
+"title": "化学平衡与勒夏特列",
+"tags": [
+"化学平衡",
+"平衡常数",
+"勒夏特列"
+],
+"updated": "2026-11-30",
+"summary": "平衡常数 K 只与温度有关（与浓度、催化剂无关）；勒夏特列原理：改变条件，平衡向减弱该改变的方向移动；催化剂只加速到达平衡、不改变平衡位置。",
+"plain": "平衡是\"拔河僵持\"：K 是绳子上的刻度（温度定），加反应物就把平衡往产物拉；催化剂只是让双方都快跑，不影响谁赢。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>K=f(T)（与浓度、压力、催化剂无关） 移动方向：增浓度→正向；升温→吸热方向；加压→气体分子数少方向</p>",
+"pitfalls": [
+"催化剂使平衡移动（只缩短时间）。",
+"K 随浓度变化（只随温度变）。",
+"升温向放热方向移动（应向吸热方向）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>平衡移动判断（h115–h117）是固定题型；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pub-b6083568\">pH 与缓冲溶液</button> 是酸碱平衡的应用。</p>"
+}
+],
+"hasMath": false,
+"words": 305,
+"links": [
+{
+"t": "pH 与缓冲溶液",
+"id": "pub-b6083568"
+}
+]
+},
+{
+"id": "pub-76d60b03",
+"library": "pub",
+"folder": "化学基础",
+"path": "pub-05-05_电极电势与电解.md",
+"title": "电极电势与电解",
+"tags": [
+"氧化还原",
+"原电池",
+"电极电势",
+"电解"
+],
+"updated": "2026-11-30",
+"summary": "原电池：负极氧化失电子、正极还原得电子，电子经外电路负→正；电极电势 E 越大氧化型氧化性越强；电解池：阳极氧化、阴极还原。",
+"plain": "原电池是\"化学能变电能\"（自发），电解池是\"电能变化学能\"（强迫）——口诀\"负氧正还\"（原电池）、\"阳氧阴还\"（电解池）。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>氧化数计算：KMnO₄ 中 Mn=+7（K+1、O−2 配平） E 越大 → 氧化型氧化性越强、还原型还原性越弱</p>",
+"pitfalls": [
+"电子流向与电流方向混（电子负→正、电流正→负）。",
+"原电池与电解池电极名称混（负正 vs 阴阳）。",
+"E 小氧化性强（应为 E 大）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>电化学判断（h119–h121）是固定考点；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pub-eefd3bfe\">化学平衡与勒夏特列</button> 是化学反应方向的另一视角。</p>"
+}
+],
+"hasMath": false,
+"words": 322,
+"links": [
+{
+"t": "化学平衡与勒夏特列",
+"id": "pub-eefd3bfe"
+}
+]
+},
+{
+"id": "pub-c20c79f8",
+"library": "pub",
+"folder": "化学基础",
+"path": "pub-05-06_官能团与有机反应.md",
+"title": "官能团与有机反应",
+"tags": [
+"官能团",
+"有机反应",
+"加成",
+"取代"
+],
+"updated": "2026-11-30",
+"summary": "官能团决定性质：−OH 羟基（醇）、−CHO 醛基、−COOH 羧基、−NH₂ 氨基；烯烃特征加成（使溴水褪色）、烷烃特征取代（光照氯代）；甲烷正四面体、苯平面六边形。",
+"plain": "官能团是有机物的\"性格标签\"：看到 −OH 想到醇、看到 −COOH 想到酸；\"烯加烷取\"——双键爱加成、单键爱取代。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>加成：CH₂=CH₂+Br₂→CH₂BrCH₂Br（褪色） 取代：CH₄+Cl₂→(光照)CH₃Cl+HCl 构型：CH₄ 正四面体（109°28′）、苯平面六边形</p>",
+"pitfalls": [
+"羟基与羧基混（−OH vs −COOH）。",
+"加成与取代反应记反（烯加烷取）。",
+"苯当普通烯烃（苯环特殊稳定性，不易加成）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>官能团识别与反应类型（h122–h124）是有机化学固定送分题。</p>"
+}
+],
+"hasMath": false,
+"words": 351,
+"links": []
+},
+{
+"id": "pub-ee862ec1",
+"library": "pub",
+"folder": "理论力学",
+"path": "pub-06-01_受力分析与力矩力偶.md",
+"title": "受力分析与力矩力偶",
+"tags": [
+"受力分析",
+"力矩",
+"力偶",
+"约束"
+],
+"updated": "2026-11-30",
+"summary": "受力分析先画受力图（主动力+约束反力）；力矩 M=Fd 是转动效应（与矩心有关）；力偶是等值反向不共线两力，力偶矩 M=Fd 与矩心无关。",
+"plain": "受力图是解题的\"地图\"：约束类型决定反力方向（铰链两分量、辊轴一垂直接触面）；力矩让物体\"转\"，力偶是纯转动（没有合力）。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>力矩：$M_O(F)=\\pm Fd$（逆时针为正） 力偶矩：$M=\\pm Fd$（与矩心无关，可任意搬移） 投影：$F_x=F\\cos\\alpha$、$F_y=F\\sin\\alpha$</p>",
+"pitfalls": [
+"投影与分力混淆（投影是代数量、分力是矢量）。",
+"力偶矩与力矩混（力偶矩与矩心无关）。",
+"约束反力方向画反（铰链用两正交分量表示）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p><button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pub-97a7b32a\">平面力系平衡方程</button> 建立在正确受力分析之上；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pub-fefffcf5\">重心与摩擦角</button> 是特殊平衡问题。</p>"
+}
+],
+"hasMath": true,
+"words": 348,
+"links": [
+{
+"t": "平面力系平衡方程",
+"id": "pub-97a7b32a"
+},
+{
+"t": "重心与摩擦角",
+"id": "pub-fefffcf5"
+}
+]
+},
+{
+"id": "pub-97a7b32a",
+"library": "pub",
+"folder": "理论力学",
+"path": "pub-06-02_平面力系平衡方程.md",
+"title": "平面力系平衡方程",
+"tags": [
+"平衡方程",
+"简支梁",
+"悬臂梁",
+"桁架"
+],
+"updated": "2026-11-30",
+"summary": "平面一般力系 3 个独立平衡方程：ΣFx=0、ΣFy=0、ΣM=0；汇交力系 2 个、力偶系 1 个；简支梁对称载荷反力各半，悬臂梁固定端\"两反力+一反力矩\"。",
+"plain": "平衡方程是\"三个账本\"：x 方向力要平、y 方向力要平、转矩也要平——三个方程解三个未知数，够了就是静定。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>$\\sum F_x=0$、$\\sum F_y=0$、$\\sum M_O=0$ 简支梁中点力 P：$R_A=R_B=P/2$；悬臂梁端部力 P：$R=P$、$M=PL$</p>",
+"pitfalls": [
+"矩心乱选（选未知力交点可消元）。",
+"悬臂梁漏掉反力矩。",
+"桁架节点法不按\"每节点两方程\"逐个求解。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>平衡方程计算（l105–l109）是静力学主力；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pub-ee862ec1\">受力分析与力矩力偶</button> 是前提。</p>"
+}
+],
+"hasMath": true,
+"words": 323,
+"links": [
+{
+"t": "受力分析与力矩力偶",
+"id": "pub-ee862ec1"
+}
+]
+},
+{
+"id": "pub-fefffcf5",
+"library": "pub",
+"folder": "理论力学",
+"path": "pub-06-03_重心与摩擦角.md",
+"title": "重心与摩擦角",
+"tags": [
+"重心",
+"形心",
+"摩擦角",
+"自锁"
+],
+"updated": "2026-11-30",
+"summary": "均质物体重心=形心（几何中心），组合体用面积加权 x c=ΣAᵢxᵢ/ΣAᵢ；摩擦角 tanφ=f，主动力合力在摩擦角内即自锁（无论力多大都不滑动）。",
+"plain": "重心是物体的\"质量平衡点\"（规则物体在几何中心）；摩擦角是\"滑动的警戒线\"——合外力在锥角内，摩擦力总能兜住，这就是自锁。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>形心：$x_c=\\dfrac{\\sum A_i x_i}{\\sum A_i}$ 摩擦角：$\\tan\\varphi=f$；自锁条件：主动力合力作用线在摩擦角内</p>",
+"pitfalls": [
+"形心公式忘加权（直接平均）。",
+"摩擦角与摩擦系数关系记错（tanφ=f 不是 sin）。",
+"自锁理解反（自锁是\"推不动\"，不是\"容易动\"）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>形心与摩擦角（l111、l112）是静力学小计算；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pub-97a7b32a\">平面力系平衡方程</button> 是通用工具。</p>"
+}
+],
+"hasMath": true,
+"words": 350,
+"links": [
+{
+"t": "平面力系平衡方程",
+"id": "pub-97a7b32a"
+}
+]
+},
+{
+"id": "pub-da3c0855",
+"library": "pub",
+"folder": "理论力学",
+"path": "pub-06-04_运动学.md",
+"title": "运动学（点与刚体）",
+"tags": [
+"点的运动",
+"圆周运动",
+"定轴转动",
+"转动惯量"
+],
+"updated": "2026-11-30",
+"summary": "速度 v=dr/dt、加速度 a=dv/dt；匀速圆周运动向心加速度 a=v²/R；刚体定轴转动：各点同角速度、v=ωr；转动惯量：圆盘 mR²/2、圆环 mR²、细杆 mL²/12。",
+"plain": "运动学只问\"怎么动\"不问\"为什么动\"：速度是位置的变化率、加速度是速度的变化率；转动与平动公式一一对应（θ↔x、ω↔v、α↔a）。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>$a_n=\\dfrac{v^2}{R}$（向心）；$v=\\omega r$；$\\omega=\\omega_0+\\alpha t$ $J_{盘}=\\frac{1}{2}mR^2$、$J_{环}=mR^2$、$J_{杆}=\\frac{1}{12}mL^2$</p>",
+"pitfalls": [
+"匀速圆周运动当成无加速度（速度方向在变，有向心加速度）。",
+"角量与线量公式混用（v=ωr 的 r 是到转轴距离）。",
+"转动惯量公式记错（圆盘 1/2、圆环 1、细杆 1/12）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>圆周运动与定轴转动计算（l114–l119）是运动学主力；<span class=\"wikilink\">动力学基本定理</span> 回答\"为什么这样动\"。</p>"
+}
+],
+"hasMath": true,
+"words": 441,
+"links": []
+},
+{
+"id": "pub-7d9e476c",
+"library": "pub",
+"folder": "理论力学",
+"path": "pub-06-05_动力学基本定理.md",
+"title": "动力学基本定理（动量/动量矩/动能）",
+"tags": [
+"动量",
+"动量矩",
+"动能定理"
+],
+"updated": "2026-11-30",
+"summary": "动量 p=mv（定理 Ft=Δp）；动量矩定理 M=Jα（转动版 F=ma）；动能 Ek=mv²/2，动能定理 W=ΔEk；只有重力做功时机械能守恒。",
+"plain": "三大定理三把钥匙：动量管\"冲量推多久\"、动量矩管\"转起来多快\"、动能管\"做了多少功\"——平动用动量、转动用动量矩、能量问题用动能定理。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>动量定理：$Ft=\\Delta p=m(v-v_0)$ 动量矩定理：$M=J\\alpha$ 动能定理：$W=\\frac{1}{2}mv^2-\\frac{1}{2}mv_0^2$；守恒：$mgh=\\frac{1}{2}mv^2$</p>",
+"pitfalls": [
+"动量与动能混用（矢量 vs 标量）。",
+"动能定理中功的正负（合外力功=动能增量）。",
+"机械能守恒条件（只有保守力做功）记错。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>三定理计算（l121–l127）是动力学主力；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pub-62b8b08c\">达朗贝尔与虚位移</button> 提供另一视角。</p>"
+}
+],
+"hasMath": true,
+"words": 390,
+"links": [
+{
+"t": "达朗贝尔与虚位移",
+"id": "pub-62b8b08c"
+}
+]
+},
+{
+"id": "pub-62b8b08c",
+"library": "pub",
+"folder": "理论力学",
+"path": "pub-06-06_达朗贝尔与虚位移.md",
+"title": "达朗贝尔与虚位移",
+"tags": [
+"达朗贝尔",
+"动静法",
+"虚位移",
+"虚功"
+],
+"updated": "2026-11-30",
+"summary": "达朗贝尔原理（动静法）：加惯性力 F =−ma 后，动力学问题可用静力学平衡方程求解；虚位移原理：理想约束下主动力虚功之和 ΣFᵢ·δrᵢ=0 即平衡。",
+"plain": "动静法给动力学\"化妆成静力学\"：加个反向 ma 的惯性力，就能用平衡方程解题；虚位移是\"假想挪一步看功\"——主动力虚功为零就是平衡。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>惯性力：$F^*=-ma$（大小 ma、方向与加速度相反） 达朗贝尔：$\\sum F + F^* = 0$ 虚功方程：$\\sum F_i \\cdot \\delta r_i = 0$</p>",
+"pitfalls": [
+"惯性力方向与加速度同向（应相反）。",
+"惯性力当成真实力（是假想力）。",
+"虚位移原理用于求约束力（理想约束反力虚功为零，消去约束力求主动力关系）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>动静法与虚功（l129、l130）是动力学的高级工具；<span class=\"wikilink\">动力学基本定理</span> 是基础。</p>"
+}
+],
+"hasMath": true,
+"words": 368,
+"links": []
+},
+{
+"id": "pub-ef3e397d",
+"library": "pub",
+"folder": "材料力学",
+"path": "pub-07-01_轴向拉压与胡克定律.md",
+"title": "轴向拉压与胡克定律",
+"tags": [
+"轴向拉压",
+"应力",
+"胡克定律",
+"强度条件"
+],
+"updated": "2026-11-30",
+"summary": "轴向应力 σ=F/A（均匀分布）；胡克定律 Δl=Fl/(EA)（EA 抗拉刚度）；线应变 ε=Δl/l；强度条件 σ≤[σ]。",
+"plain": "拉压杆件两件事：应力够不够安全（σ=F/A 别超许用）、变形大不大（Δl=Fl/EA，越细越长越能伸）——EA 是杆件的\"抗拉体格\"。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>$\\sigma=\\frac{F}{A}$；$\\Delta l=\\frac{Fl}{EA}$；$\\varepsilon=\\frac{\\Delta l}{l}$ 强度条件：$\\sigma \\le [\\sigma]=\\sigma_s/n$</p>",
+"pitfalls": [
+"单位换算错（mm²→m²、MPa=N/mm²）。",
+"应力与应变混（应力 F/A、应变 Δl/l）。",
+"[σ] 与安全系数关系记错（[σ]=σ s/n）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>应力应变计算（c102–c105）是材料力学开门题；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pub-8ac66846\">剪切与扭转</button> 是另两种基本变形。</p>"
+}
+],
+"hasMath": true,
+"words": 389,
+"links": [
+{
+"t": "剪切与扭转",
+"id": "pub-8ac66846"
+}
+]
+},
+{
+"id": "pub-8ac66846",
+"library": "pub",
+"folder": "材料力学",
+"path": "pub-07-02_剪切与扭转.md",
+"title": "剪切与扭转",
+"tags": [
+"剪切",
+"挤压",
+"扭转",
+"切应力"
+],
+"updated": "2026-11-30",
+"summary": "剪切实用计算 τ=F/A s、挤压 σ bs=F/(d·t)；圆轴扭转切应力沿半径线性分布（外缘最大 τmax=T/Wp，Wp=πd³/16），刚度条件 θ=T/(GIp)≤[θ]。",
+"plain": "剪切是\"剪刀口\"（铆钉被剪断），挤压是\"局部压溃\"（孔边承压）；扭转切应力像\"拧毛巾\"——越靠外拧得越狠（线性分布，外缘最大）。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>剪切：$\\tau=\\frac{F}{A_s}$；挤压：$\\sigma_{bs}=\\frac{F}{d\\cdot t}$ 扭转：$\\tau_{max}=\\frac{T}{W_p}$（$W_p=\\frac{\\pi d^3}{16}$） 扭矩估算：$T=9550\\frac{P}{n}$（N·m，P kW、n rpm）</p>",
+"pitfalls": [
+"扭转切应力当均匀分布（线性分布）。",
+"Wp 与 W（抗弯）混（πd³/16 vs πd³/32）。",
+"双剪与单剪不分（双剪 τ=F/(2A)）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>剪切挤压（c106、c107）与扭转（c109–c111）是固定计算；<span class=\"wikilink\">剪力弯矩图</span> 进入弯曲。</p>"
+}
+],
+"hasMath": true,
+"words": 448,
+"links": []
+},
+{
+"id": "pub-e4f80063",
+"library": "pub",
+"folder": "材料力学",
+"path": "pub-07-03_剪力弯矩图.md",
+"title": "剪力与弯矩图",
+"tags": [
+"剪力图",
+"弯矩图",
+"简支梁"
+],
+"updated": "2026-11-30",
+"summary": "微分关系：q 定剪力斜率、剪力定弯矩斜率；无载荷段剪力水平、弯矩斜线；集中力处剪力突变、弯矩尖点；均布载荷段剪力斜线、弯矩抛物线。",
+"plain": "画图口诀\"力定剪、剪定弯\"：集中力让剪力跳台阶、弯矩出尖点；均布载荷让剪力变斜坡、弯矩变抛物线——简支梁中点集中力 Mmax=PL/4。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>简支梁中点集中力：$M_{max}=\\frac{PL}{4}$、$Q=\\pm\\frac{P}{2}$ 简支梁均布载荷：$M_{max}=\\frac{qL^2}{8}$（跨中） 微分关系：$\\frac{dQ}{dx}=-q$、$\\frac{dM}{dx}=Q$</p>",
+"pitfalls": [
+"突变与尖点位置记反（集中力→剪力突变、弯矩尖点；集中力偶→弯矩突变）。",
+"均布载荷段弯矩画成斜线（应为抛物线）。",
+"支座反力算错导致全图皆错。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>剪力弯矩图（c112–c115）年年考；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pub-df4bb3ba\">弯曲正应力</button> 用弯矩算应力。</p>"
+}
+],
+"hasMath": true,
+"words": 386,
+"links": [
+{
+"t": "弯曲正应力",
+"id": "pub-df4bb3ba"
+}
+]
+},
+{
+"id": "pub-df4bb3ba",
+"library": "pub",
+"folder": "材料力学",
+"path": "pub-07-04_弯曲正应力.md",
+"title": "弯曲正应力",
+"tags": [
+"弯曲应力",
+"抗弯截面系数",
+"强度"
+],
+"updated": "2026-11-30",
+"summary": "弯曲正应力沿高度线性分布（中性轴为零、上下边缘最大）：σ=My/Iz，最大 σmax=M/W；矩形截面 W=bh²/6；强度条件 σmax≤[σ]。",
+"plain": "弯曲时梁像\"被掰弯的尺子\"：上半截压、下半截拉（或反之），中性轴是\"不折不压的分界线\"；上下边缘应力最大，所以好钢要用在\"边缘\"（工字钢）。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>$\\sigma=\\frac{My}{I_z}$；$\\sigma_{max}=\\frac{M}{W}$ 矩形：$W=\\frac{bh^2}{6}$；圆形：$W=\\frac{\\pi d^3}{32}$ 强度：$\\sigma_{max}\\le[\\sigma]$</p>",
+"pitfalls": [
+"W 与 Wp 混（抗弯 πd³/32、抗扭 πd³/16）。",
+"中性轴位置找错（过形心）。",
+"应力分布当均匀（线性分布）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>弯曲应力计算（c117、c118）是材料力学核心；<span class=\"wikilink\">剪力弯矩图</span> 提供 M。</p>"
+}
+],
+"hasMath": true,
+"words": 387,
+"links": []
+},
+{
+"id": "pub-8e1c00f8",
+"library": "pub",
+"folder": "材料力学",
+"path": "pub-07-05_应力圆与强度理论.md",
+"title": "应力圆与强度理论",
+"tags": [
+"应力状态",
+"应力圆",
+"主应力",
+"强度理论"
+],
+"updated": "2026-11-30",
+"summary": "平面应力状态主应力 σ₁,₃=(σx+σy)/2±√[((σx−σy)/2)²+τ²]，τmax=(σ₁−σ₃)/2；脆性材料用第一理论（σ₁）、塑性材料用第三（√(σ²+4τ²)）或第四（√(σ²+3τ²)）理论。",
+"plain": "应力圆是\"应力的地图\"：圆心定平均、半径定极值，主应力就是圆与横轴的两交点；强度理论按材料选——脆性怕拉（第一）、塑性怕剪（第三第四）。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>主应力：$\\sigma_{1,3}=\\frac{\\sigma_x+\\sigma_y}{2}\\pm\\sqrt{(\\frac{\\sigma_x-\\sigma_y}{2})^2+\\tau^2}$ 第三理论：$\\sigma_{r3}=\\sqrt{\\sigma^2+4\\tau^2}$；第四：$\\sigma_{r4}=\\sqrt{\\sigma^2+3\\tau^2}$</p>",
+"pitfalls": [
+"应力圆半径公式记错（含 τ² 项）。",
+"强度理论适用材料记反（第一脆性、第三四塑性）。",
+"主应力排序错（σ₁≥σ₂≥σ₃）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>应力圆计算（c121、c122）与理论选用（c123–c125）是固定考点；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pub-2d4b90a7\">组合变形与压杆稳定</button> 是应用。</p>"
+}
+],
+"hasMath": true,
+"words": 494,
+"links": [
+{
+"t": "组合变形与压杆稳定",
+"id": "pub-2d4b90a7"
+}
+]
+},
+{
+"id": "pub-2d4b90a7",
+"library": "pub",
+"folder": "材料力学",
+"path": "pub-07-06_组合变形与压杆稳定.md",
+"title": "组合变形与压杆稳定",
+"tags": [
+"组合变形",
+"偏心拉伸",
+"压杆稳定",
+"欧拉公式"
+],
+"updated": "2026-11-30",
+"summary": "组合变形用叠加：拉弯 σ=F/A±M/W、偏心拉伸把力平移到形心加力偶 M=Fe、弯扭按 σr3=√(σ²+4τ²)；压杆欧拉临界力 Pcr=π²EI/(μl)²。",
+"plain": "组合变形就是\"几种简单变形一起算再相加\"；压杆稳定是\"压弯的筷子\"——细长杆轴向压力到临界值会突然侧弯（失稳），与强度破坏是两回事。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>拉弯：$\\sigma=\\frac{F}{A}\\pm\\frac{M}{W}$ 偏心拉伸：$\\sigma=\\frac{F}{A}\\pm\\frac{Fe}{W}$ 欧拉：$P_{cr}=\\frac{\\pi^2EI}{(\\mu l)^2}$（μ：铰支 1、一端固定一端自由 2、两端固定 0.5）</p>",
+"pitfalls": [
+"叠加时正负号搞错（同号加异号减）。",
+"欧拉公式长度系数 μ 记错。",
+"失稳与强度破坏混淆（细长杆先看稳定）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>组合变形（c126–c128）与欧拉公式（c130）是材料力学收官考点。</p>"
+}
+],
+"hasMath": true,
+"words": 409,
+"links": []
+},
+{
+"id": "pub-6fc9e6d1",
+"library": "pub",
+"folder": "流体力学",
+"path": "pub-08-01_流体静力学.md",
+"title": "流体静力学",
+"tags": [
+"静压强",
+"静水总压力",
+"表压"
+],
+"updated": "2026-11-30",
+"summary": "静水压强 p=ρgh 随深度线性增加，各向同性、垂直指向作用面；平板静水总压力 F=p c·A（形心压强×面积）；表压与绝对压强关系 p 绝=p 大气+p 表。",
+"plain": "水越深压强越大（10m 深约 98kPa，一个大气压）；平板受力不用积分——\"形心压强×面积\"一口算；压力表读的是表压（比大气压高出的部分）。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>$p=\\rho gh$；$F=p_c\\cdot A$（$p_c$ 为形心压强） $p_{绝}=p_{大气}+p_{表}$；表压为负即真空度</p>",
+"pitfalls": [
+"静压强与作用面方位有关（各向同性）。",
+"总压力用表面压强（应用形心压强）。",
+"表压与绝对压强混（工程仪表多为表压）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>静水压强与总压力（f102、f103）是静力学主力；<span class=\"wikilink\">伯努利方程</span> 进入流体动力学。</p>"
+}
+],
+"hasMath": true,
+"words": 339,
+"links": []
+},
+{
+"id": "pub-8dda263b",
+"library": "pub",
+"folder": "流体力学",
+"path": "pub-08-02_伯努利方程.md",
+"title": "连续性方程与伯努利方程",
+"tags": [
+"连续性方程",
+"伯努利方程",
+"文丘里"
+],
+"updated": "2026-11-30",
+"summary": "连续性方程 v₁A₁=v₂A₂（流量守恒，截面小流速大）；伯努利方程 z+p/(ρg)+v²/(2g)=常量（位置水头+压力水头+流速水头守恒）。",
+"plain": "连续性方程是\"水流不堆积\"：细管流得快；伯努利方程是\"能量不变\"：速度快的地方压力小（文丘里喉部压强最低）——飞机升力、喷雾器都靠它。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>$v_1A_1=v_2A_2$ $z+\\dfrac{p}{\\rho g}+\\dfrac{v^2}{2g}=C$ 孔口出流：$v=\\sqrt{2gh}$（托里拆利）</p>",
+"pitfalls": [
+"流速大压强大（实际压强小）。",
+"伯努利方程用于黏性流体实际流动（理想流体+缓变流适用）。",
+"三项水头单位混（都是米水柱）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>v₁A₁=v₂A₂ 与文丘里（f106–f109）是动力学主力；<span class=\"wikilink\">流动阻力</span> 修正实际流体。</p>"
+}
+],
+"hasMath": true,
+"words": 355,
+"links": []
+},
+{
+"id": "pub-13eccd74",
+"library": "pub",
+"folder": "流体力学",
+"path": "pub-08-03_流动阻力.md",
+"title": "流动阻力与水头损失",
+"tags": [
+"雷诺数",
+"沿程损失",
+"局部损失"
+],
+"updated": "2026-11-30",
+"summary": "雷诺数 Re=vd/ν 判流态（<2000 层流、大则湍流）；沿程损失 hf=λ(L/d)(v²/2g)（达西公式）；局部损失 hj=ζ(v²/2g)。",
+"plain": "雷诺数是\"流动风格的裁判\"：Re 小流体乖乖分层走（层流），Re 大就翻滚乱窜（湍流）；损失分两种——管道全程的\"摩擦费\"（沿程）和阀门弯头的\"过路费\"（局部）。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>$Re=\\dfrac{vd}{\\nu}$（圆管临界约 2000~2300） $hf=\\lambda\\dfrac{L}{d}\\cdot\\dfrac{v^2}{2g}$；$hj=\\zeta\\dfrac{v^2}{2g}$</p>",
+"pitfalls": [
+"层流湍流判据记错（Re<2000 层流）。",
+"沿程损失与流速一次方成正比（平方！）。",
+"局部损失漏加（总损失=沿程+局部之和）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>雷诺数与两类损失（f110–f113）是流体力学计算主力；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pub-7b8a973c\">孔口管嘴与相似原理</button> 是工程应用。</p>"
+}
+],
+"hasMath": true,
+"words": 401,
+"links": [
+{
+"t": "孔口管嘴与相似原理",
+"id": "pub-7b8a973c"
+}
+]
+},
+{
+"id": "pub-7b8a973c",
+"library": "pub",
+"folder": "流体力学",
+"path": "pub-08-04_孔口管嘴与相似原理.md",
+"title": "孔口管嘴与相似原理",
+"tags": [
+"孔口",
+"管嘴",
+"明渠",
+"相似准则"
+],
+"updated": "2026-11-30",
+"summary": "孔口出流 Q=μA√(2gh)（μ≈0.62）；圆柱形外管嘴 μ≈0.82（内收缩断面负压抽吸，流量更大）；明渠均匀流 J=i 用谢才公式 v=C√(RJ)；相似准则：黏性力主导用雷诺准则、重力主导用弗劳德准则。",
+"plain": "孔口是\"墙上的小洞\"（μ=0.62），管嘴是\"洞上接短管\"（μ=0.82，负压抽吸更猛）；明渠靠底坡流，谢才公式 v=C√(RJ)；模型实验要\"相似\"——管流比 Re、明渠比 Fr。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>孔口：$Q=\\mu A\\sqrt{2gh}$（μ≈0.62）；管嘴：μ≈0.82 谢才：$v=C\\sqrt{RJ}$（J=i 底坡） 相似：雷诺准则（Re 等）、弗劳德准则（Fr 等）</p>",
+"pitfalls": [
+"管嘴流量系数比孔口小（实际更大）。",
+"明渠均匀流底坡与水面坡度不等（相等 J=i）。",
+"相似准则乱选（看主导力）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>孔口管嘴（f114、f115）与相似准则（f118）是固定小题；<span class=\"wikilink\">流动阻力</span> 是阻力计算基础。</p>"
+}
+],
+"hasMath": true,
+"words": 420,
+"links": []
+},
+{
+"id": "pub-a5e23b6f",
+"library": "pub",
+"folder": "电工电子",
+"path": "pub-09-01_电磁感应与楞次定律.md",
+"title": "电磁感应与楞次定律",
+"tags": [
+"电磁感应",
+"楞次定律",
+"右手螺旋",
+"磁通"
+],
+"updated": "2026-11-30",
+"summary": "磁通 Φ=BS；感应电动势 E=BLv（切割磁感线）；楞次定律：感应电流的效果总是阻碍引起感应的磁通变化（增反减同）；右手螺旋定则判断电流磁场方向。",
+"plain": "电磁感应是\"磁生电\"：导体切磁感线就发电（E=BLv）；楞次定律是\"感应的反抗精神\"——磁通要增它就反抗增、要减它就反抗减。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>磁通：$\\Phi=BS$；动生电动势：$E=BLv$ 楞次定律：增反减同（感应效果阻碍磁通变化） 右手螺旋：拇指电流、四指磁感线（直导线）</p>",
+"pitfalls": [
+"感应电动势与磁通量混（E 与磁通 变化率 成正比，与磁通大小无关）。",
+"楞次定律\"阻碍\"理解成\"阻止\"（是阻碍不是阻止）。",
+"右手螺旋与左手定则混（右手定磁场、左手定受力）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>电磁感应（e104–e106）是电机变压器的基础；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pub-83a336ca\">变压器与异步电动机</button> 是其工程应用。</p>"
+}
+],
+"hasMath": true,
+"words": 363,
+"links": [
+{
+"t": "变压器与异步电动机",
+"id": "pub-83a336ca"
+}
+]
+},
+{
+"id": "pub-610235a1",
+"library": "pub",
+"folder": "电工电子",
+"path": "pub-09-02_直流与交流电路基础.md",
+"title": "直流与交流电路基础",
+"tags": [
+"欧姆定律",
+"串并联",
+"有效值",
+"功率因数"
+],
+"updated": "2026-11-30",
+"summary": "欧姆定律 I=U/R；串联分压（与电阻成正比）、并联分流（积除和）；正弦量有效值=最大值/√2；功率因数 cosφ=P/S；理想电感电容不耗有功（P=0）。",
+"plain": "直流三板斧：欧姆定律、串联分压、并联积除和；交流记住两个\"√2\"（有效值=最大值/√2）和\"电感电容只交换不消耗\"——功率因数是有功占视在的比例。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>$I=\\frac{U}{R}$；$P=UI$；$W=Pt$（1kWh=1 度） 有效值：$U=\\frac{U_m}{\\sqrt{2}}$（311V→220V） $\\cos\\varphi=\\frac{P}{S}$；理想 L/C：P=0</p>",
+"pitfalls": [
+"有效值与最大值混（311 vs 220）。",
+"理想电感电容算有功（P=0，只有无功）。",
+"串联并联公式记反（串联和、并联积除和）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>直流计算（e108–e112）与交流概念（e113–e118）是公共基础电工的送分区；<span class=\"wikilink\">三相电路与安全用电</span> 接续。</p>"
+}
+],
+"hasMath": true,
+"words": 411,
+"links": []
+},
+{
+"id": "pub-ad7b9792",
+"library": "pub",
+"folder": "电工电子",
+"path": "pub-09-03_三相电路.md",
+"title": "三相电路",
+"tags": [
+"三相电路",
+"线电压",
+"相电压",
+"三相功率"
+],
+"updated": "2026-11-30",
+"summary": "低压三相四线制：线电压 380V、相电压 220V（UL=√3Up）；Y 接 IL=Ip、Δ 接 IL=√3Ip；三相功率 P=√3·UL·IL·cosφ。",
+"plain": "三相是\"三班倒供电\"：380V 是相间（线电压）、220V 是相对中线（相电压）；功率公式统一 √3·UL·IL·cosφ——√3 一丢全错。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>$U_L=\\sqrt{3}U_p$（380V/220V） Y 接：$I_L=I_p$；Δ 接：$I_L=\\sqrt{3}I_p$ $P=\\sqrt{3}U_LI_L\\cos\\varphi$（与接法无关）</p>",
+"pitfalls": [
+"线电压相电压混（380 是线、220 是相）。",
+"功率公式漏 √3。",
+"Y 接 Δ 接的 √3 位置记反（Y 在电压、Δ 在电流）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>三相计算（e119–e121）是固定考点；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pub-83a336ca\">变压器与异步电动机</button> 是三相设备。</p>"
+}
+],
+"hasMath": true,
+"words": 373,
+"links": [
+{
+"t": "变压器与异步电动机",
+"id": "pub-83a336ca"
+}
+]
+},
+{
+"id": "pub-83a336ca",
+"library": "pub",
+"folder": "电工电子",
+"path": "pub-09-04_变压器与异步电动机.md",
+"title": "变压器与异步电动机",
+"tags": [
+"变压器",
+"变比",
+"异步电动机",
+"转差率"
+],
+"updated": "2026-11-30",
+"summary": "变压器靠电磁感应变换交流电压：U1/U2=N1/N2、I1/I2=N2/N1（容量 kVA）；异步电动机三相对称电流产生旋转磁场，转子\"慢半拍\"：转差率 s=(n0−n)/n0，同步转速 n0=60f/p。",
+"plain": "变压器是\"电压翻译官\"：电压按匝数比、电流反着比；异步电机靠\"转速差\"吃饭——转子必须比磁场慢（s≈0.04）才有感应电流，完全同步反而无力。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>$\\frac{U_1}{U_2}=\\frac{N_1}{N_2}$；$\\frac{I_1}{I_2}=\\frac{N_2}{N_1}$；$S=U_{2N}I_{2N}$（kVA） $n_0=\\frac{60f}{p}$（4 极 1500、2 极 3000、6 极 1000） $s=\\frac{n_0-n}{n_0}$；直接起动电流 4~7 倍额定</p>",
+"pitfalls": [
+"变压器用于直流（只能交流）。",
+"电流变换与电压变换同向（电流反比）。",
+"转差率算成 n/n0（应为 (n0−n)/n0）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>变比与转差率（e123–e129）是固定计算；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pub-ad7b9792\">三相电路</button> 是电机供电基础。</p>"
+}
+],
+"hasMath": true,
+"words": 468,
+"links": [
+{
+"t": "三相电路",
+"id": "pub-ad7b9792"
+}
+]
+},
+{
+"id": "pub-8bcac687",
+"library": "pub",
+"folder": "电工电子",
+"path": "pub-09-05_安全用电.md",
+"title": "安全用电",
+"tags": [
+"安全用电",
+"接地保护",
+"接零保护",
+"触电"
+],
+"updated": "2026-11-30",
+"summary": "触电分单相/两相/跨步电压触电；保护接地（外壳接地，IT/TT 系统）与保护接零（外壳接零线，TN 系统）是两大防护措施；安全电压一般 36V 以下。",
+"plain": "接地保护是\"给漏电流修条低阻路\"（外壳接地，电流走地不走人）；接零保护是\"让故障变短路\"（外壳接零，一漏就跳闸）——TT 用接地、TN 用接零。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>安全电压：≤36V（潮湿环境 12V 甚至 6V） TN 系统：外壳接零线（PE）；TT 系统：外壳独立接地 单相触电：人站地碰火线（220V 危险）</p>",
+"pitfalls": [
+"接地与接零混用（同一系统不能混）。",
+"安全电压当绝对安全（潮湿环境要更低）。",
+"跨步电压不当回事（接地故障点周围 0.8m 步距危险）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>安全用电（e130 相关）是常识判断题；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pub-ad7b9792\">三相电路</button> 的 TN/TT 系统在 Gpd-4 深化。</p>"
+}
+],
+"hasMath": false,
+"words": 364,
+"links": [
+{
+"t": "三相电路",
+"id": "pub-ad7b9792"
+}
+]
+},
+{
+"id": "pub-a82095fb",
+"library": "pub",
+"folder": "计算机基础",
+"path": "pub-10-01_计算机硬件组成.md",
+"title": "计算机硬件组成",
+"tags": [
+"硬件",
+"CPU",
+"存储器",
+"性能指标"
+],
+"updated": "2026-11-30",
+"summary": "冯·诺依曼五大件：运算器+控制器（=CPU）+存储器+输入+输出；存储层次：寄存器 缓存 内存 外存（速度递减、容量递增）；性能指标：主频、字长、内存、运算速度。",
+"plain": "CPU 是\"大脑\"（运算+控制），存储器是\"记忆\"（越快越小越贵）——五大件协同：输入→存储→运算→输出，控制器全程指挥。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>1KB=1024B、1MB=1024KB、1GB=1024MB 存储层次：寄存器 → 高速缓存 → 内存 → 外存</p>",
+"pitfalls": [
+"CPU 含内存（内存独立，CPU 只含运算器+控制器）。",
+"1KB=1000B（应为 1024B）。",
+"主频与字长混（主频=速度、字长=一次处理位数）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>硬件组成（j101–j105）是纯识记送分题；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pub-493f324b\">数制与编码</button> 是信息的表示方式。</p>"
+}
+],
+"hasMath": false,
+"words": 344,
+"links": [
+{
+"t": "数制与编码",
+"id": "pub-493f324b"
+}
+]
+},
+{
+"id": "pub-493f324b",
+"library": "pub",
+"folder": "计算机基础",
+"path": "pub-10-02_数制与编码.md",
+"title": "数制与编码",
+"tags": [
+"数制转换",
+"ASCII",
+"数据单位"
+],
+"updated": "2026-11-30",
+"summary": "数制转换按权展开（(1011)₂=11、(3F)₁₆=63）；数据单位：bit 最小、Byte 基本（1B=8bit）；ASCII 码 'A'=65、'a'=97（大小写差 32）；一个汉字占 2 字节。",
+"plain": "数制转换是\"翻译\"：二进制按权加、十进制除 2 取余；ASCII 是字符的\"身份证号\"——大小写差 32（a 比 A 大 32）。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>二进制→十进制：按权展开求和 十进制→二进制：除 2 取余（倒序排列） ASCII：'A'=65、'a'=97、'0'=48；汉字 2 字节</p>",
+"pitfalls": [
+"数制转换方向搞反；",
+"ASCII 大小写差值记错（32）；",
+"汉字当 1 字节（2 字节）；",
+"1KB=1000B（1024B）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>数制转换（j107–j109）与编码（j110、j111）是固定小题；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pub-a82095fb\">计算机硬件组成</button> 是硬件基础。</p>"
+}
+],
+"hasMath": false,
+"words": 379,
+"links": [
+{
+"t": "计算机硬件组成",
+"id": "pub-a82095fb"
+}
+]
+},
+{
+"id": "pub-0804caa9",
+"library": "pub",
+"folder": "计算机基础",
+"path": "pub-10-03_软件操作系统与网络.md",
+"title": "软件、操作系统与网络",
+"tags": [
+"操作系统",
+"软件分类",
+"IP地址",
+"TCP/IP"
+],
+"updated": "2026-11-30",
+"summary": "软件分系统软件（OS、编译程序）与应用软件；OS 四大管理（处理机、存储、设备、文件），是用户与硬件的接口；IP 分 A/B/C 类（192.168 为 C 类私有），TCP 在传输层、IP 在网络层，DNS 解析域名。",
+"plain": "操作系统是\"大管家\"：管 CPU、管内存、管设备、管文件，用户通过它使唤硬件；IP 地址是\"门牌号\"（192 开头是 C 类），DNS 是\"114 查号台\"（域名→IP）。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>IP 分类：A 类 1–126、B 类 128–191、C 类 192–223 TCP/IP：TCP（传输层）、IP（网络层）；DNS=域名解析</p>",
+"pitfalls": [
+"OS 当应用软件（是系统软件）。",
+"IP 分类记错（看第一段数字）。",
+"TCP 与 IP 层次颠倒（TCP 传输层、IP 网络层）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>软件分类与网络（j112–j118）是识记送分题；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pub-493f324b\">数制与编码</button> 是信息表示基础。</p>"
+}
+],
+"hasMath": false,
+"words": 407,
+"links": [
+{
+"t": "数制与编码",
+"id": "pub-493f324b"
+}
+]
+},
+{
+"id": "pub-29c17f3b",
+"library": "pub",
+"folder": "信号与信息",
+"path": "pub-11-01_信号分类与频谱.md",
+"title": "信号分类与频谱",
+"tags": [
+"信号分类",
+"模拟数字",
+"频谱",
+"带宽"
+],
+"updated": "2026-11-30",
+"summary": "模拟信号时间幅值都连续、数字信号都离散；周期信号 f(t)=f(t+T)（f=1/T）；周期信号频谱离散（基波+各次谐波），非周期连续；带宽=有效频率范围。",
+"plain": "模拟是\"连绵的曲线\"（麦克风），数字是\"台阶\"（0/1）；周期信号频谱是\"一根根谱线\"（基频整数倍），谐波次数越高频率越高。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>f=1/T（T=0.02s → f=50Hz） 谐波频率=n×基频；带宽=最高−最低有效频率</p>",
+"pitfalls": [
+"模拟与数字判据混（看时间幅值是否连续）。",
+"周期信号频谱当连续（离散谱线）。",
+"谐波频率乱算（基频整数倍）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>信号分类与频谱（s101–s107）是信号部分基础；<span class=\"wikilink\">采样定理与A/D转换</span> 是数字化的关键。</p>"
+}
+],
+"hasMath": false,
+"words": 316,
+"links": []
+},
+{
+"id": "pub-fcef43e2",
+"library": "pub",
+"folder": "信号与信息",
+"path": "pub-11-02_滤波器与调制.md",
+"title": "滤波器与调制",
+"tags": [
+"滤波器",
+"RC低通",
+"调制"
+],
+"updated": "2026-11-30",
+"summary": "滤波器四类：低通、高通、带通、带阻；RC 低通利用电容\"通高频阻低频\"（容抗随频率减小）旁路高频、保留低频。",
+"plain": "滤波器是\"频率的筛子\"：低通放低音过高音、高通放高音过低音；RC 低通靠电容\"高频抄近道（旁路到地）、低频走正道（输出）\"。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>低通：容抗 XC=1/(ωC) 随频率增大而减小 → 高频被旁路 四类：低通/高通/带通/带阻</p>",
+"pitfalls": [
+"低通高通作用记反；",
+"容抗与频率关系记错（XC 随 f 增大而减小）；",
+"滤波器与放大器混（滤波器选频率、放大器增幅度）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>滤波器（s108、s109）是信号处理基础；<span class=\"wikilink\">采样定理与A/D转换</span> 进入数字化。</p>"
+}
+],
+"hasMath": false,
+"words": 293,
+"links": []
+},
+{
+"id": "pub-70145d58",
+"library": "pub",
+"folder": "信号与信息",
+"path": "pub-11-03_采样定理与AD转换.md",
+"title": "采样定理与 A/D 转换",
+"tags": [
+"采样定理",
+"奈奎斯特",
+"A/D转换",
+"分辨率"
+],
+"updated": "2026-11-30",
+"summary": "奈奎斯特采样定理：fs≥2fmax（采样频率大于信号最高频率 2 倍才能无失真恢复，否则混叠）；n 位 A/D 分辨率=1/2ⁿ（8 位=1/256）。",
+"plain": "采样定理是\"拍照要不糊\"：快门（采样）必须比变化快一倍——fmax=1kHz 至少 2kHz 采样；A/D 位数是\"刻度粗细\"：8 位分 256 格，位数越多越精确。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>采样定理：$f_s \\ge 2f_{max}$（混叠则无法恢复） A/D 分辨率：$1/2^n$（8 位→1/256、12 位→1/4096）</p>",
+"pitfalls": [
+"采样频率等于信号频率即可（必须 2 倍以上）。",
+"混叠可恢复（不可恢复，必须满足采样定理）。",
+"分辨率与位数关系记错（1/2ⁿ）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>采样定理与 A/D（s110–s112）是信号部分固定考点；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pub-29c17f3b\">信号分类与频谱</button> 是前置。</p>"
+}
+],
+"hasMath": true,
+"words": 369,
+"links": [
+{
+"t": "信号分类与频谱",
+"id": "pub-29c17f3b"
+}
+]
+},
+{
+"id": "pub-405b3087",
+"library": "pub",
+"folder": "工程经济",
+"path": "pub-12-01_资金时间价值.md",
+"title": "资金时间价值",
+"tags": [
+"单利复利",
+"现值终值",
+"年金"
+],
+"updated": "2026-11-30",
+"summary": "资金随时间增值：单利 I=P·i·n（只对本金）、复利 F=P(1+i)ⁿ（利滚利）；现值 P=F/(1+i)ⁿ（折现）；年金终值 F=A[(1+i)ⁿ−1]/i。",
+"plain": "今天的钱比明天值钱（能下蛋）：单利是\"只给本金下蛋\"，复利是\"蛋也下蛋\"；终值现值是一对逆运算——F=P(1+i)ⁿ 与 P=F/(1+i)ⁿ。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>单利：$I=P\\cdot i\\cdot n$；复利：$F=P(1+i)^n$ 现值：$P=\\frac{F}{(1+i)^n}$；年金终值：$F=A\\cdot\\frac{(1+i)^n-1}{i}$</p>",
+"pitfalls": [
+"单利复利混用（长期必须复利）。",
+"现值终值方向搞反（折现是除以 (1+i)ⁿ）。",
+"年金系数记错（[(1+i)ⁿ−1]/i 是终值系数）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>单利复利与终值现值（ej103–ej107）是工程经济第一计算；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pub-49a3c5fd\">财务评价指标</button> 是其应用。</p>"
+}
+],
+"hasMath": true,
+"words": 387,
+"links": [
+{
+"t": "财务评价指标",
+"id": "pub-49a3c5fd"
+}
+]
+},
+{
+"id": "pub-49a3c5fd",
+"library": "pub",
+"folder": "工程经济",
+"path": "pub-12-02_财务评价指标.md",
+"title": "财务评价指标",
+"tags": [
+"投资回收期",
+"NPV",
+"IRR",
+"盈亏平衡"
+],
+"updated": "2026-11-30",
+"summary": "静态投资回收期=投资/年净收益；净现值 NPV=各年净现金流折现之和（ 0 可行）；内部收益率 IRR 是使 NPV=0 的折现率（≥基准收益率可行）；盈亏平衡产量 BEP=固定成本/(单价−单位可变成本)。",
+"plain": "回收期是\"几年回本\"（粗略）；NPV 是\"赚头折到今天有多少\"（ 0 就干）；IRR 是\"项目自带的收益率\"（比银行基准高就干）；盈亏平衡是\"卖多少本才够本\"。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>回收期：$T=\\frac{投资}{年净收益}$ $NPV=\\sum(CI-CO)_t(1+i)^{-t}$；IRR：NPV=0 的折现率 $BEP(Q)=\\frac{固定成本}{单价-单位可变成本}$</p>",
+"pitfalls": [
+"回收期考虑时间价值（静态不考虑，动态才考虑）。",
+"NPV 0 与 IRR 基准的关系记错（常规现金流等价）。",
+"盈亏平衡公式分母用单价（应为单价−单位可变成本）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>NPV 计算（ej113）与盈亏平衡（ej114）是固定考点；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pub-f457724a\">价值工程</button> 是另一评价视角。</p>"
+}
+],
+"hasMath": true,
+"words": 433,
+"links": [
+{
+"t": "价值工程",
+"id": "pub-f457724a"
+}
+]
+},
+{
+"id": "pub-f457724a",
+"library": "pub",
+"folder": "工程经济",
+"path": "pub-12-03_价值工程.md",
+"title": "价值工程",
+"tags": [
+"价值工程",
+"功能成本",
+"价值系数"
+],
+"updated": "2026-11-30",
+"summary": "价值 V=功能 F/成本 C；提高价值五途径：功能↑成本↓（最优）、功能↑成本不变、功能不变成本↓、功能大↑成本小↑、功能小↓成本大↓。",
+"plain": "价值工程是\"性价比的学问\"：V=F/C 越大越值——最好的方案是\"功能更好还更便宜\"（F↑C↓），最忌\"功能降了成本还涨\"。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>$V=\\frac{F}{C}$（价值系数） 分析对象：V 明显小于 1（成本偏高）的部分优先改进</p>",
+"pitfalls": [
+"V=F/C 与 C/F 记反；",
+"提高价值只有降价一条路（五条途径）；",
+"价值工程就是降成本（是功能与成本的匹配）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>价值系数计算（ej118）是送分题；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pub-49a3c5fd\">财务评价指标</button> 是项目层面的评价。</p>"
+}
+],
+"hasMath": true,
+"words": 296,
+"links": [
+{
+"t": "财务评价指标",
+"id": "pub-49a3c5fd"
+}
+]
+},
+{
+"id": "pub-67f2147a",
+"library": "pub",
+"folder": "法律法规",
+"path": "pub-13-01_建筑法与招投标法.md",
+"title": "建筑法与招标投标法",
+"tags": [
+"施工许可",
+"资质",
+"招标投标",
+"开标中标"
+],
+"updated": "2026-11-30",
+"summary": "开工前建设单位申请施工许可证；从业单位须有相应资质（不得越级/挂靠）；招标分公开与邀请两种；开标在投标截止同一时间；中标按综合评价标准或经评审最低投标价（不是简单价低者得）。",
+"plain": "建筑法管\"谁能干\"（资质）与\"何时能干\"（施工许可证）；招投标法管\"怎么选\"——公开邀请两方式，开标与截止同时，中标看综合不是只看价。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>施工许可证：建设单位申请、开工前取得 招标方式：公开招标（无限竞争）、邀请招标（≥3 个特定对象） 中标条件：综合评价最优 或 经评审的最低投标价</p>",
+"pitfalls": [
+"施工许可证由施工单位申请（建设单位申请）。",
+"中标=报价最低（综合评估法不是）。",
+"开标在截止后（同一时间）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>许可资质与招投标程序（fa101–fa107）是法规主力考点；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pub-383f072a\">合同法与知识产权</button> 接续。</p>"
+}
+],
+"hasMath": false,
+"words": 358,
+"links": [
+{
+"t": "合同法与知识产权",
+"id": "pub-383f072a"
+}
+]
+},
+{
+"id": "pub-383f072a",
+"library": "pub",
+"folder": "法律法规",
+"path": "pub-13-02_合同法与知识产权.md",
+"title": "合同法与知识产权",
+"tags": [
+"合同订立",
+"违约责任",
+"专利",
+"著作权"
+],
+"updated": "2026-11-30",
+"summary": "合同订立=要约+承诺；违约责任（民事）：继续履行、补救措施、赔偿损失、违约金；无效合同=违反强制性规定（区别于可撤销）；发明专利 20 年、实用新型 10 年、著作权作者终生+死后 50 年。",
+"plain": "合同是\"要约+承诺\"两步成交；违约赔的是民事（不是刑事）；专利分三档（发明 20/实用新型 10/外观 15）；著作权保护到作者死后 50 年。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>专利：发明 20 年、实用新型 10 年、外观设计 15 年（均自申请日） 著作权：自然人作品 = 作者终生 + 死后 50 年 无效合同：违反法律、行政法规强制性规定</p>",
+"pitfalls": [
+"无效合同与可撤销合同混（显失公平/重大误解是可撤销）。",
+"违约责任与刑事责任混（违约是民事）。",
+"专利保护期记错（发明 20 不是 10）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>合同订立与保护期（fa108–fa112）是固定识记点；<span class=\"wikilink\">建筑法与招投标法</span> 是行业法。</p>"
+}
+],
+"hasMath": false,
+"words": 396,
+"links": []
+},
+{
+"id": "pub-7cd4086a",
+"library": "pub",
+"folder": "法律法规",
+"path": "pub-13-03_安全生产与执业制度.md",
+"title": "安全生产与执业制度",
+"tags": [
+"安全生产",
+"注册工程师",
+"执业资格"
+],
+"updated": "2026-11-30",
+"summary": "安全生产法确立\"安全第一、预防为主\"方针与生产经营单位主体责任；注册电气工程师实行执业资格注册制度：考试合格+注册后方能以注册名义执业（设计文件须注册工程师签字盖章）。",
+"plain": "安全生产是\"企业主体、预防为主\"；注册工程师是\"持证上岗\"——考过还要注册，设计图纸要注册师签字才有效，这就是这本证书的价值所在。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>安全生产方针：安全第一、预防为主、综合治理 执业流程：考试合格 → 注册 → 执业（签字盖章权）</p>",
+"pitfalls": [
+"考试合格即可执业（还需注册）。",
+"安全生产只是安全部门的事（全员全岗位责任制）。",
+"注册证书终身有效（需定期延续注册）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>执业制度（fa 相关）是行业常识；本卡与 <span class=\"wikilink\">建筑法与招投标法</span> 合为法规收尾。</p>"
+}
+],
+"hasMath": false,
+"words": 327,
+"links": []
+},
+{
+"id": "pro-9c5fe7c5",
+"library": "pro",
+"folder": "电路",
+"path": "pro-01-01_电路模型与参考方向.md",
+"title": "电路模型与参考方向",
+"tags": [
+"电路",
+"参考方向",
+"关联参考方向"
+],
+"updated": "2026-11-30",
+"summary": "电路分析的对象是\"理想元件组成的电路模型\"；电压、电流的参考方向是人为假定的正方向，计算结果的正负号表示真实方向与假定方向是否一致。",
+"plain": "先随便假设一个电流方向再列方程，算出来是正的说明猜对了，是负的说明实际方向相反——参考方向就是\"先猜后验\"的规则，本身没有对错。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>关联参考方向（电流从电压\"+\"端流入）：$p = ui$，$p>0$ 吸收功率，$p<0$ 发出功率。 非关联参考方向：$p = ui$，$p>0$ 发出功率，$p<0$ 吸收功率。</p>",
+"pitfalls": [
+"把\"参考方向\"当成实际方向：参考方向是假设，正负号才是答案。",
+"判断功率时忘记先确认是否关联参考方向，直接用 p=ui 下结论。",
+"电压源、电流源的电压电流同样可以设参考方向，不存在\"电源方向不能假设\"的说法。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<h4>为什么要先学参考方向</h4>\n<p>注电基础考试电路部分几乎每道计算题的第一步都是\"定参考方向、写 $p=ui$ 判功率\"。方向搞错，后面全错。</p>\n<h4>三个基本量</h4>\n<ul><li>电流 $i$：单位时间通过截面的电荷，$i = dq/dt$，单位 A。</li><li>电压 $u$：两点间单位电荷的电势能差，单位 V；<strong>电位</strong>是某点相对参考点（接地点）的电压。</li><li>功率 $p$：单位时间吸收的电能，单位 W；$p>0$（关联方向下）为负载性质，$p<0$ 为电源性质。</li></ul>\n<h4>关联 vs 非关联</h4>\n<ul><li>关联参考方向：电流从电压正极流入元件（\"顺着走\"），常用于负载。</li><li>非关联参考方向：电流从电压正极流出，常用于电源放电状态。</li></ul>\n<p><span class=\"wikilink\">基尔霍夫定律</span> 的方程列写、<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pro-f2749948\">电功率与功率平衡</button> 的判断都建立在参考方向之上。</p>"
+}
+],
+"hasMath": true,
+"words": 650,
+"links": [
+{
+"t": "电功率与功率平衡",
+"id": "pro-f2749948"
+}
+]
+},
+{
+"id": "pro-9f74818a",
+"library": "pro",
+"folder": "电路",
+"path": "pro-01-02_基尔霍夫定律.md",
+"title": "基尔霍夫定律（KCL / KVL）",
+"tags": [
+"电路",
+"KCL",
+"KVL"
+],
+"updated": "2026-11-30",
+"summary": "KCL：任一节点流入电流之和等于流出电流之和（电荷守恒）；KVL：任一回路各段电压代数和为零（能量守恒）。",
+"plain": "KCL 管节点：电流像水流，汇合处分毫不差；KVL 管回路：绕一圈回到原点，电压升多少就降多少，电位是单值的。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>KCL：$\\sum i_{入} = \\sum i_{出}$（对任意节点或封闭面） KVL：$\\sum u = 0$（沿回路绕行一周，升取正、降取负）</p>",
+"pitfalls": [
+"KCL 不仅能用于节点，也能推广到\"封闭面\"（广义节点），真题常考。",
+"KVL 与回路路径无关，但必须沿同一绕行方向取号，中途换方向必错。",
+"含电流源的支路电流已知，列 KCL 时直接代入，不要再设未知量。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<h4>两个定律的分工</h4>\n<ul><li>KCL 是\"电流的账\"：节点处电荷不能堆积，流进多少流出多少。</li><li>KVL 是\"电压的账\"：电场是保守场，绕回路一周电势回到原值。</li></ul>\n<h4>真题怎么考</h4>\n<ul><li>直接计算：给节点几条支路电流求未知电流（注意流入/流出符号）。</li><li>作为 <button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pro-7fd2d488\">节点电压法</button>（KCL 的系统化）与 <span class=\"wikilink\">回路电流法</span>（KVL 的系统化）的理论根基。</li><li>判断题：KCL/KVL 与元件性质无关，只与电路结构（拓扑）有关——线性、非线性电路都适用。</li></ul>\n<h4>广义节点</h4>\n<p>把一块电路用封闭面包围，穿进穿出封闭面的电流同样满足 KCL。求\"局部大网络对外总电流\"时特别好用。</p>"
+}
+],
+"hasMath": true,
+"words": 576,
+"links": [
+{
+"t": "节点电压法",
+"id": "pro-7fd2d488"
+}
+]
+},
+{
+"id": "pro-f2749948",
+"library": "pro",
+"folder": "电路",
+"path": "pro-01-03_电功率与功率平衡.md",
+"title": "电功率与功率平衡",
+"tags": [
+"电路",
+"功率",
+"功率平衡"
+],
+"updated": "2026-11-30",
+"summary": "功率 p=ui 表示元件吸收或发出电能的快慢；整个电路中所有元件发出功率之和等于吸收功率之和（功率平衡）。",
+"plain": "电源发的电不会凭空消失：一部分被电阻变成热，一部分被储能元件存起来，发多少用多少，账目永远平衡——这也是验算答案的杀手锏。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>关联参考方向：$p = ui$，$p>0$ 吸收，$p<0$ 发出。 电阻功率：$p = i^2 R = u^2/R$（永远 ≥ 0，电阻只耗能）。 功率平衡：$\\sum p_{发出} = \\sum p_{吸收}$。</p>",
+"pitfalls": [
+"p=ui 的正负判断必须先看参考方向是否关联，直接套公式最容易丢分。",
+"功率不能用 叠加定理 叠加：i=i 1+i 2 时 i^2R \\neq i 1^2R + i 2^2R。",
+"额定功率是\"长期安全工作上限\"，不是实际功率；实际功率由实际电压电流决定。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<h4>三步判功率</h4>\n<ol><li>标出该元件电压、电流的参考方向；</li><li>关联用 $p=ui$、非关联加负号（或反过来记结论）；</li><li>$p>0$ 吸收（负载），$p<0$ 发出（电源）。</li></ol>\n<h4>功率平衡验算法</h4>\n<p>算出全电路各元件功率后求代数和，应为零。真题里\"求某电源发出功率\"的题，可用其余元件吸收功率之和反推，快速验算。</p>\n<h4>额定值问题</h4>\n<p>\"220V 100W\"灯泡的电阻 $R = U^2/P = 484\\,\\Omega$ 是不变的（认为不变），接 110V 时实际功率只有 25W——额定值题就考这一个公式变形。</p>"
+}
+],
+"hasMath": true,
+"words": 609,
+"links": [
+{
+"t": "叠加定理",
+"id": "pro-4193c3de"
+}
+]
+},
+{
+"id": "pro-6d198929",
+"library": "pro",
+"folder": "电路",
+"path": "pro-01-04_电阻串并联与分压分流.md",
+"title": "电阻串并联与分压分流",
+"tags": [
+"电路",
+"串联",
+"并联",
+"分压",
+"分流"
+],
+"updated": "2026-11-30",
+"summary": "串联电阻电流相同、电压按阻值正比分压；并联电阻电压相同、电流按阻值反比分流；等效电阻分别为求和与\"积除和\"。",
+"plain": "串联像一串糖葫芦，电流只有一条路，电阻大的分到电压多；并联像并排的水管，电压都一样，电阻小的抢的水（电流）多。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>串联：$R = R_1 + R_2$，分压 $u_1 = u\\cdot\\dfrac{R_1}{R_1+R_2}$ 并联：$R = \\dfrac{R_1 R_2}{R_1+R_2}$，分流 $i_1 = i\\cdot\\dfrac{R_2}{R_1+R_2}$ 并联电导直接相加：$G = G_1 + G_2$</p>",
+"pitfalls": [
+"分流公式分子是\"对方\"的电阻：求 R 1 支路电流乘的是 R 2/(R 1+R 2)，记反必错。",
+"两个以上电阻并联不能用\"积除和\"，要逐个并或先加电导。",
+"混联电路先看清哪些节点实际是同一个点（导线等电位），再判断串并联关系。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<h4>判断串并联的口诀</h4>\n<ul><li>串联：两元件之间的节点<strong>没有其他分支</strong>（电流被迫相同）。</li><li>并联：两元件<strong>首尾分别接在同一对节点上</strong>（电压被迫相同）。</li><li>有分支又共节点的是混联，从远离电源端逐步化简。</li></ul>\n<h4>速算技巧</h4>\n<ul><li>两电阻并联：积除和；n 个相同电阻 R 并联：R/n。</li><li>求总电流先算等效电阻，再用分流公式分配到支路。</li></ul>\n<h4>真题位置</h4>\n<p>等效电阻计算是 <button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pro-f66f934f\">戴维南定理</button> 求内阻的基本功，也是下午场电路题出现频率最高的计算动作。</p>"
+}
+],
+"hasMath": true,
+"words": 596,
+"links": [
+{
+"t": "戴维南定理",
+"id": "pro-f66f934f"
+}
+]
+},
+{
+"id": "pro-e2afeba9",
+"library": "pro",
+"folder": "电路",
+"path": "pro-01-05_Y-Δ等效变换.md",
+"title": "Y-Δ 等效变换（星三角变换）",
+"tags": [
+"电路",
+"Y-Δ变换",
+"星三角"
+],
+"updated": "2026-11-30",
+"summary": "星形(Y)接法的三个电阻可与三角形(Δ)接法的三个电阻对外等效互换，变换前后任意两端子间的伏安关系不变。",
+"plain": "三个电阻手拉手围成圈（Δ）和三个电阻共用一个中心点（Y），从外面三个端子看进去可以一模一样——对付电桥、三相负载化简的拆迁工具。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>Y → Δ：$R_{ab} = R_a + R_b + \\dfrac{R_a R_b}{R_c}$（邻边积除以\"对边\"，三边轮换取） Δ → Y：$R_a = \\dfrac{R_{ab} R_{ca}}{R_{ab}+R_{bc}+R_{ca}}$（夹边积除以三边和） 对称特例：Y 每臂 R ↔ Δ 每边 3R。</p>",
+"pitfalls": [
+"两套公式方向记反：Y→Δ 是\"邻边积/对边\"，Δ→Y 是\"夹边积/总和\"。",
+"只有\"三端对外\"才能变换，内部节点被引线引出时不能变。",
+"变换后对应端子位置不能接错（a、b、c 端子要一一对号入座）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<h4>什么时候用</h4>\n<ul><li>电桥电路不平衡、无法直接串并联化简时，把其中一个 Y 或 Δ 变换掉，立刻变成串并联。</li><li>三相对称负载分析（见 <button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pro-6d198929\">电阻串并联与分压分流</button> 的扩展）。</li></ul>\n<h4>记忆锚点</h4>\n<ul><li>对称情形最好记：Δ 电阻是 Y 的 3 倍（\"三角大、星形小\"）。</li><li>非对称时先写分母：Δ→Y 的分母永远是三边之和。</li></ul>\n<h4>真题考法</h4>\n<p>给一个不平衡电桥或混合网络，要求等效电阻；先 Y-Δ 变换再串并联，是下午场 2 分题的标准动作。</p>"
+}
+],
+"hasMath": true,
+"words": 603,
+"links": [
+{
+"t": "电阻串并联与分压分流",
+"id": "pro-6d198929"
+}
+]
+},
+{
+"id": "pro-8f9f9441",
+"library": "pro",
+"folder": "电路",
+"path": "pro-01-06_实际电源模型与等效互换.md",
+"title": "实际电源两种模型与等效互换",
+"tags": [
+"电路",
+"电压源",
+"电流源",
+"等效互换"
+],
+"updated": "2026-11-30",
+"summary": "实际电源可表示为\"理想电压源串内阻\"或\"理想电流源并内阻\"，两者对外等效，互换关系为 I S = U S / R，内阻不变。",
+"plain": "同一个电池，既可以看成\"一个恒压源带点内阻\"，也可以看成\"一个恒流源并在内阻上\"——两种画法对外电路完全等效，化简电路时哪种顺手用哪种。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>电压源模型：$u = U_S - iR$（外特性） 电流源模型：$i = I_S - u/R$ 互换：$I_S = U_S/R$，$R$ 不变；方向：电流源箭头指向电压源正极一端。</p>",
+"pitfalls": [
+"理想电压源（R=0）与理想电流源（R=∞）之间 不能 互换。",
+"电流源方向与电压源极性要对应：箭头指向原电压源的\"+\"端。",
+"等效互换只对外部电路成立，电源内部功率并不等效（真题判断题常考）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<h4>理想电源的\"怪脾气\"</h4>\n<ul><li>理想电压源：端电压恒定，输出电流由外电路决定（短路电流无穷大，危险）。</li><li>理想电流源：输出电流恒定，端电压由外电路决定（开路电压无穷大）。</li><li>电压源与电流源<strong>串联</strong>，对外等效为该电流源；电压源与电流源<strong>并联</strong>，对外等效为该电压源。</li></ul>\n<h4>化简电路的标准动作</h4>\n<ol><li>电压源串电阻 ↔ 电流源并电阻，来回互换；</li><li>同向电流源并联相加、同极性电压源串联相加；</li><li>逐步合并，直到只剩一个源和一个电阻——这就是 <button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pro-f66f934f\">戴维南定理</button> 的\"电源变换法\"路线。</li></ol>\n<h4>与受控源的关系</h4>\n<p><span class=\"wikilink\">受控源</span> 也能参与等效互换，但控制量所在支路不能消去，否则控制关系丢失。</p>"
+}
+],
+"hasMath": true,
+"words": 613,
+"links": [
+{
+"t": "戴维南定理",
+"id": "pro-f66f934f"
+}
+]
+},
+{
+"id": "pro-7fd2d488",
+"library": "pro",
+"folder": "电路",
+"path": "pro-01-07_节点电压法.md",
+"title": "节点电压法",
+"tags": [
+"电路",
+"节点电压法",
+"KCL"
+],
+"updated": "2026-11-30",
+"summary": "以各独立节点对参考点的电位（节点电压）为未知量，对每个独立节点列 KCL 方程的系统分析方法。",
+"plain": "选好\"地\"之后，每个节点只有一个电位未知数；对每个节点写一句\"流进=流出\"，n 1 个方程解 n 1 个电位，支路电流全部由电位差再算出来。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>节点方程通式：$G_{ii} u_i - \\sum G_{ij} u_j = \\sum i_{S入}$ 自电导 $G_{ii}$：与该节点相连的所有电导之和（恒为正） 互电导 $G_{ij}$：两节点间公共电导（恒为负） 代入电压源串电阻支路：该支路等效为电流源 $U_S/R$ 注入。</p>",
+"pitfalls": [
+"自电导、互电导符号记错：自电导加、互电导减，互电导不写正号。",
+"电压源直接接在节点与地之间时，该节点电压已知，不用再列方程。",
+"电流源串联电阻的支路，电阻不影响对外电流（先化简再列方程）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<h4>解题五步法</h4>\n<ol><li>选参考节点（接地，电位为 0），标出其余节点 a、b、c…</li><li>把电压源串电阻支路等效为电流源并电阻；</li><li>对每个独立节点列\"自电导×本节点 − 互电导×邻节点 = 流入电流代数和\"；</li><li>解方程组得各节点电压；</li><li>由节点电压差求各支路电流、功率。</li></ol>\n<h4>两节点特例：弥尔曼公式</h4>\n<p>$$U_a = \\frac{\\sum U_{Sk}/R_k + \\sum I_{Sk}}{\\sum 1/R_k}$$ 分子是\"各支路电流源等效注入之和\"，分母是\"各支路电导之和\"。两节点电路口算神器。</p>\n<h4>什么时候优先用</h4>\n<p>节点数少、并联支路多、含电流源多的电路。与 <span class=\"wikilink\">回路电流法</span> 互补：方程数分别为 (n−1) 与 (b−n+1)，谁少用谁。</p>"
+}
+],
+"hasMath": true,
+"words": 633,
+"links": []
+},
+{
+"id": "pro-01f568d0",
+"library": "pro",
+"folder": "电路",
+"path": "pro-01-08_回路电流法.md",
+"title": "回路电流法（网孔法）",
+"tags": [
+"电路",
+"回路电流法",
+"网孔",
+"KVL"
+],
+"updated": "2026-11-30",
+"summary": "以一组独立回路（平面电路常取网孔）的假想环流为未知量，对每个回路列 KVL 方程的系统分析方法。",
+"plain": "假想每个\"窗口\"里有一股绕圈流动的电流，支路电流就是相邻两股环流的差；每个窗口写一句\"电压升降代数和为零\"，解出环流即解出全电路。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>回路方程通式：$R_{ii} i_i - \\sum R_{ij} i_j = \\sum u_{S升}$ 自电阻 $R_{ii}$：本回路所有电阻之和（恒为正） 互电阻 $R_{ij}$：相邻回路公共电阻（环流方向相反时为负） 独立回路数：$l = b - (n-1)$（b 支路数，n 节点数）</p>",
+"pitfalls": [
+"相邻网孔电流在公共支路上方向相反，互阻项是减号，符号最容易错。",
+"含无伴电流源（纯电流源支路）时，该支路环流已被电流源锁定，少列一个方程。",
+"网孔法只适用于平面电路；非平面电路要自选独立回路。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<h4>解题五步法</h4>\n<ol><li>数支路 b、节点 n，确定独立回路数 l = b−(n−1)；</li><li>选网孔并统一取顺时针环流方向；</li><li>每回路列\"自阻×本环流 − 互阻×邻环流 = 回路电压源升之和\"；</li><li>解方程组得各环流；</li><li>支路电流 = 相关环流的代数和。</li></ol>\n<h4>与节点电压法怎么选</h4>\n<ul><li>回路少、串联结构、电压源多 → 回路法；</li><li>节点少、并联结构、电流源多 → <button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pro-7fd2d488\">节点电压法</button>。</li><li>考试给 2~3 个网孔的小电路，两种方法都要会在 3 分钟内解完。</li></ul>\n<h4>真题考法</h4>\n<p>两网孔电路求某支路电流：列两个二元方程即可，计算量小，是下午场性价比最高的题型之一。</p>"
+}
+],
+"hasMath": true,
+"words": 643,
+"links": [
+{
+"t": "节点电压法",
+"id": "pro-7fd2d488"
+}
+]
+},
+{
+"id": "pro-4193c3de",
+"library": "pro",
+"folder": "电路",
+"path": "pro-01-09_叠加定理.md",
+"title": "叠加定理",
+"tags": [
+"电路",
+"叠加定理",
+"线性电路"
+],
+"updated": "2026-11-30",
+"summary": "线性电路中多个独立源共同作用产生的电压或电流，等于各独立源单独作用时产生响应的代数和。",
+"plain": "几个电源一起干活的效果 = 每个电源单独干活效果的叠加。每次只留一个源，其余\"电压源短路、电流源开路\"，算完再相加。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>$i = i^{(1)} + i^{(2)} + \\cdots + i^{(n)}$（各分量方向相同取正、相反取负） 不作用的电源处理：理想电压源 → 短路（$U_S=0$）；理想电流源 → 开路（$I_S=0$）。</p>",
+"pitfalls": [
+"功率不能叠加 ：p = i^2R \\neq (i 1+i 2)^2 R 拆开后的和，必须先叠加电流再算功率。",
+"叠加的是\"响应\"不是\"元件\"，电阻、受控源每次都要保留在电路里。",
+"受控源不能像独立源那样\"置零\"，它每次都留在电路中随控制量变化。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<h4>使用步骤</h4>\n<ol><li>画出\"每个独立源单独作用\"的分电路；</li><li>各分电路分别求同一支路的响应分量（注意标方向）；</li><li>按方向求代数和得总响应；</li><li>需要功率时，用总电压/总电流计算。</li></ol>\n<h4>什么时候想到它</h4>\n<ul><li>电路含多个独立源且结构对称、单独作用时特别好算；</li><li>判断题高频考点：\"叠加定理适用于线性电路的电压电流，不适用于功率，也不适用于非线性电路\"。</li></ul>\n<h4>齐次性（同源定理）</h4>\n<p>线性电路只有一个激励时，响应与激励成正比：激励扩大 k 倍，所有响应同步扩大 k 倍。常与叠加定理合考。</p>\n<p><button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pro-f66f934f\">戴维南定理</button> 求开路电压时，复杂网络也常借助叠加定理分步计算。</p>"
+}
+],
+"hasMath": true,
+"words": 617,
+"links": [
+{
+"t": "戴维南定理",
+"id": "pro-f66f934f"
+}
+]
+},
+{
+"id": "pro-f66f934f",
+"library": "pro",
+"folder": "电路",
+"path": "pro-01-10_戴维南定理.md",
+"title": "戴维南定理",
+"tags": [
+"电路",
+"戴维南定理",
+"等效电源"
+],
+"updated": "2026-11-30",
+"summary": "任何线性有源二端网络，对外都可等效为一个理想电压源（开路电压 U {oc}）串联一个电阻（等效内阻 R {eq}）。",
+"plain": "再复杂的黑盒子电路，只要两个端子对外，就可以打包成\"一节电池串一个电阻\"：电池电压 = 开口时的端电压，电阻 = 盒内电源全关掉后从端口看进去的电阻。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>开路电压 $U_{oc}$：端口断开时的端电压 等效内阻 $R_{eq}$：独立源置零（电压源短路、电流源开路）后从端口看入的电阻 含受控源时：$R_{eq} = U_{oc}/I_{sc}$（开路电压 ÷ 短路电流）或外加电源法 负载电流：$I = \\dfrac{U_{oc}}{R_{eq} + R_L}$</p>",
+"pitfalls": [
+"R {eq} 是\"从端口看进去\"的电阻，与负载 R L 无关，求时先拿掉 R L。",
+"含受控源的网络不能简单置零受控源求串并联，要用 U {oc}/I {sc} 或外加电源法。",
+"开路电压的极性就是等效电压源的极性，方向标反全题皆输。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<h4>三步求戴维南等效</h4>\n<ol><li><strong>断开</strong>负载，求端口开路电压 $U_{oc}$（可用 <button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pro-7fd2d488\">节点电压法</button>、<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pro-4193c3de\">叠加定理</button>）；</li><li><strong>置零</strong>独立源，求端口等效电阻 $R_{eq}$（含受控源改用 $U_{oc}/I_{sc}$）；</li><li><strong>接上</strong>负载，用全电路欧姆定律求电流。</li></ol>\n<h4>为什么它是\"第一定理\"</h4>\n<ul><li>求某一条支路的电流/电压：把其余部分打包成戴维南，一次到位；</li><li><button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pro-3f844d65\">诺顿定理与最大功率传输</button> 是它的对偶与直接应用；</li><li>专业考试供配电的短路计算，本质也是\"求系统戴维南等值\"。</li></ul>\n<h4>真题考法</h4>\n<p>下午场常客：给一个小网络，求戴维南等效参数或接负载后的电流；开卷的专业考试里，它是短路电流、电压偏差计算的理论根。</p>"
+}
+],
+"hasMath": true,
+"words": 703,
+"links": [
+{
+"t": "叠加定理",
+"id": "pro-4193c3de"
+},
+{
+"t": "节点电压法",
+"id": "pro-7fd2d488"
+},
+{
+"t": "诺顿定理与最大功率传输",
+"id": "pro-3f844d65"
+}
+]
+},
+{
+"id": "pro-3f844d65",
+"library": "pro",
+"folder": "电路",
+"path": "pro-01-11_诺顿定理与最大功率传输.md",
+"title": "诺顿定理与最大功率传输",
+"tags": [
+"电路",
+"诺顿定理",
+"最大功率传输"
+],
+"updated": "2026-11-30",
+"summary": "诺顿定理：线性有源二端网络可等效为理想电流源（短路电流 I {sc}）并联等效电阻 R {eq}；最大功率传输：当 R L = R {eq} 时负载获得最大功率 P {max} = U {oc}^2/(4R {eq})。",
+"plain": "戴维南是\"电池串电阻\"，诺顿是\"恒流源并电阻\"，同一盒子的两种包装；负载电阻调到和内阻一样大时\"运力全被吃满\"，得到最大功率，但此时一半功率耗在内阻上，效率只有 50%。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>诺顿等效：$I_{sc}$（端口短路电流）并 $R_{eq}$ 关系：$U_{oc} = I_{sc} R_{eq}$ 最大功率条件：$R_L = R_{eq}$（匹配） $P_{max} = \\dfrac{U_{oc}^2}{4 R_{eq}} = \\dfrac{I_{sc}^2 R_{eq}}{4}$，效率 $\\eta = 50\\%$</p>",
+"pitfalls": [
+"\"最大功率\"不等于\"最大效率\"：电力系统追求效率与电压质量，绝不运行在匹配点（判断题高频）。",
+"P {max} 公式分母是 4R {eq}，不是 2R {eq}。",
+"求 I {sc} 时端口必须真的短接，注意此时电路结构改变，不能直接沿用开路时的电流。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<h4>戴维南 ↔ 诺顿</h4>\n<p>同一网络的两种等效：$U_{oc}$、$I_{sc}$、$R_{eq}$ 三个量知二求一。已知开路电压和短路电流，$R_{eq} = U_{oc}/I_{sc}$——含受控源网络的标配做法。</p>\n<h4>最大功率传输的考法</h4>\n<ol><li>先戴维南等效出 $U_{oc}$、$R_{eq}$；</li><li>匹配条件 $R_L = R_{eq}$，代入 $P_{max} = U_{oc}^2/(4R_{eq})$；</li><li>判断题常配\"效率 50%\"\"电力系统不按此运行\"两个选项。</li></ol>\n<h4>工程视角</h4>\n<p>电子电路（小信号、弱功率）讲究匹配抓最大功率；电力系统（大功率）讲究效率与电压稳定，宁可失配也要轻载运行——这也是 <span class=\"wikilink\">电路定理</span> 里最有工程味道的一条。</p>"
+}
+],
+"hasMath": true,
+"words": 813,
+"links": []
+},
+{
+"id": "pro-d7ad7777",
+"library": "pro",
+"folder": "电路",
+"path": "pro-01-12_受控源.md",
+"title": "受控源（依赖源）",
+"tags": [
+"电路",
+"受控源",
+"外加电源法"
+],
+"updated": "2026-11-30",
+"summary": "受控源的输出电压或电流受电路中另一处的电压或电流控制，分 VCVS、VCCS、CCVS、CCCS 四种，是晶体管、放大器等器件的电路模型。",
+"plain": "普通电源自己说了算，受控源是\"看别人脸色行事\"的电源：它的输出大小由电路里某个电压或电流按比例决定——三极管放大器的灵魂就是它。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>四种受控源： VCVS：$u_2 = \\mu u_1$（电压控电压） VCCS：$i_2 = g u_1$（电压控电流） CCVS：$u_2 = r i_1$（电流控电压） CCCS：$i_2 = \\beta i_1$（电流控电流）</p>",
+"pitfalls": [
+"受控源 不是独立源 ：列方程时保留，不能\"置零\"消去。",
+"用 叠加定理 时受控源每个分电路都要保留。",
+"求含受控源网络的等效电阻：独立源置零后受控源仍在，必须外加电源法或 U {oc}/I {sc}，不能直接串并联。",
+"控制量所在支路在等效变换时不能消去（控制关系会丢）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<h4>分析方法上的三个\"不一样\"</h4>\n<ol><li>列 <button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pro-7fd2d488\">节点电压法</button>/<span class=\"wikilink\">回路电流法</span> 方程时，受控源先当独立源写入，再补一个\"控制量用节点电压/回路电流表示\"的辅助方程；</li><li>求等效电阻：端口加测试电压 $u$、求流入电流 $i$，$R_{eq} = u/i$（外加电源法）；</li><li>功率判断：受控源既可发出也可吸收功率，按 $p=ui$ 正常判断。</li></ol>\n<h4>为什么要学它</h4>\n<p>模电的三极管小信号模型、运放电路分析全部建立在受控源上；基础考试下午场电路题中出现受控源，就是考\"外加电源法求 $R_{eq}$\"这一个动作。</p>"
+}
+],
+"hasMath": true,
+"words": 641,
+"links": [
+{
+"t": "叠加定理",
+"id": "pro-4193c3de"
+},
+{
+"t": "节点电压法",
+"id": "pro-7fd2d488"
+}
+]
+},
+{
+"id": "pro-42c13358",
+"library": "pro",
+"folder": "电路",
+"path": "pro-02-01_正弦量三要素与有效值.md",
+"title": "正弦量三要素与有效值",
+"tags": [
+"正弦交流",
+"有效值",
+"三要素"
+],
+"updated": "2026-11-30",
+"summary": "正弦量由幅值（有效值）、频率（角频率）、初相位三要素唯一确定；有效值是与正弦量热效应相同的直流量，正弦量 I=I m/\\sqrt{2}。",
+"plain": "三要素就是正弦量的\"身份证\"：多高（幅值）、多快（频率）、从哪出发（初相）；有效值是\"等效发热\"的折算值——220V 市电指的就是有效值，其最大值其实是 311V。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>$i = I_m \\sin(\\omega t + \\varphi)$；$\\omega = 2\\pi f$，$T = 1/f$ 正弦量：$I = \\dfrac{I_m}{\\sqrt{2}}$，$U = \\dfrac{U_m}{\\sqrt{2}}$（只有正弦量才有 ÷√2 关系）</p>",
+"pitfalls": [
+"把最大值当有效值（311V vs 220V），读题先分清给的是哪个。",
+"÷√2 只对正弦量成立，方波、三角波的有效值要用定义另算（见 有效值与平均值）。",
+"初相与计时起点有关，相位差与计时起点无关。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<h4>三要素速查</h4>\n<ul><li>幅值 $I_m$：最大值；有效值 $I$：计算与铭牌都用它。</li><li>频率 $f$：我国工频 50Hz，$\\omega = 314$ rad/s。</li><li>初相 $\\varphi$：t=0 时的相位，决定波形\"起点\"。</li></ul>\n<h4>真题位置</h4>\n<p>三要素换算（给表达式求有效值/频率）是下午场送分题，见 Pro-2 题库 c201–c204。<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pro-e85fd3a1\">相量法与相量图</button> 是三要素的向量化身。</p>"
+}
+],
+"hasMath": true,
+"words": 579,
+"links": [
+{
+"t": "相量法与相量图",
+"id": "pro-e85fd3a1"
+}
+]
+},
+{
+"id": "pro-e85fd3a1",
+"library": "pro",
+"folder": "电路",
+"path": "pro-02-02_相量法与相量图.md",
+"title": "相量法与相量图",
+"tags": [
+"相量",
+"相量图",
+"复数"
+],
+"updated": "2026-11-30",
+"summary": "相量法用复数（模=有效值、辐角=初相）代表同频率正弦量，把微分方程运算变成复数代数运算；相量图是相量的几何表达，直观显示大小与相位关系。",
+"plain": "正弦量加减乘除太痛苦，把它打包成复数\"冻结\"起来算，算完再翻译回正弦量——相量就是正弦量的\"压缩包\"。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>$u = \\sqrt{2}U\\sin(\\omega t+\\varphi) \\leftrightarrow \\dot{U} = U\\angle\\varphi = a+jb$ 旋转因子：$e^{j\\omega t}$（分析时略去，同频率前提） 阻抗：$\\dot{U} = \\dot{I} Z$（欧姆定律相量形式）</p>",
+"pitfalls": [
+"只有同频率 正弦量才能用相量加减；不同频率各算各的（见 谐波分析法）。",
+"相量 ≠ 瞬时值：相量是数学代表，\\dot{U} 不能等于 u(t)。",
+"模与辐角一个取有效值一个取最大值混用，结果差 √2。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<h4>相量运算三件套</h4>\n<ol><li>加减：用直角坐标（实部虚部分别加减）；</li><li>乘除：用极坐标（模相乘除、角相加减）；</li><li>转换：$a+jb = \\sqrt{a^2+b^2}\\angle\\arctan(b/a)$。</li></ol>\n<h4>相量图判读</h4>\n<ul><li>逆时针为超前方向：两相量夹角 = 初相之差；</li><li>几何关系能口算就别硬算复数（如 3-4-5 阻抗三角形）。</li></ul>\n<h4>真题位置</h4>\n<p>相量图求相位差（c206–c208）年年有；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pro-cd9744ee\">阻抗、导纳与阻抗三角形</button> 是相量法的第一个应用。</p>"
+}
+],
+"hasMath": true,
+"words": 608,
+"links": [
+{
+"t": "谐波分析法",
+"id": "pro-39c6c725"
+},
+{
+"t": "阻抗、导纳与阻抗三角形",
+"id": "pro-cd9744ee"
+}
+]
+},
+{
+"id": "pro-2c4d506b",
+"library": "pro",
+"folder": "电路",
+"path": "pro-02-03_RLC的相量模型.md",
+"title": "R/L/C 的相量模型",
+"tags": [
+"电阻",
+"电感",
+"电容",
+"相量模型"
+],
+"updated": "2026-11-30",
+"summary": "电阻电压电流同相（\\dot{U}=R\\dot{I}）；电感电压超前电流 90°（\\dot{U}=j\\omega L\\dot{I}）；电容电流超前电压 90°（\\dot{U}= j\\frac{1}{\\omega C}\\dot{I}）。",
+"plain": "电阻最老实（同相）；电感\"慢性子\"——电流变化跟不上电压（压超流 90°）；电容\"急性子\"——电压还没起来电流先到了（流超压 90°）。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>电阻：$\\dot{U} = R\\dot{I}$ 电感：$\\dot{U} = jX_L\\dot{I}$，$X_L = \\omega L$（感抗随频率增大） 电容：$\\dot{U} = -jX_C\\dot{I}$，$X_C = \\dfrac{1}{\\omega C}$（容抗随频率减小）</p>",
+"pitfalls": [
+"电感是 +j、电容是 −j，符号写反全题皆输。",
+"直流稳态：电感短路（XL=0）、电容开路（XC=∞）——与直觉相反的要记牢。",
+"X L、X C 是实数（欧姆），j 已经包含在模型里，别再给电抗加 j。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<h4>频率视角</h4>\n<ul><li>电感：通低频、阻高频（f→0 短路，f→∞ 开路）；</li><li>电容：通高频、阻低频（f→0 开路，f→∞ 短路）；</li><li>这一性质是 <button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pro-4056cf15\">串联谐振与并联谐振</button> 与滤波器的物理基础。</li></ul>\n<h4>与直流电路的对偶</h4>\n<p>把 R 换成 Z、电阻串并联规则照搬，就是 <button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pro-cd9744ee\">阻抗、导纳与阻抗三角形</button>——Pro-1 的所有方法在交流照常使用。</p>"
+}
+],
+"hasMath": true,
+"words": 599,
+"links": [
+{
+"t": "串联谐振与并联谐振",
+"id": "pro-4056cf15"
+},
+{
+"t": "阻抗、导纳与阻抗三角形",
+"id": "pro-cd9744ee"
+}
+]
+},
+{
+"id": "pro-cd9744ee",
+"library": "pro",
+"folder": "电路",
+"path": "pro-02-04_阻抗导纳与阻抗三角形.md",
+"title": "阻抗、导纳与阻抗三角形",
+"tags": [
+"阻抗",
+"导纳",
+"阻抗三角形"
+],
+"updated": "2026-11-30",
+"summary": "阻抗 Z=R+jX 是电阻与电抗的复数和，模 Z 与辐角 φ 构成阻抗三角形；导纳 Y=1/Z=G+jB 是其倒数。",
+"plain": "阻抗三角形就是 3 4 5 直角三角形：电阻一条边、电抗一条边、阻抗是斜边；会画这个三角形，交流计算就完成了一半。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>$Z = R + j(X_L - X_C) = |Z|\\angle\\varphi$ $|Z| = \\sqrt{R^2 + (X_L-X_C)^2}$，$\\varphi = \\arctan\\dfrac{X_L-X_C}{R}$ 性质：X&gt;0 感性（φ&gt;0）、X&lt;0 容性（φ&lt;0）、X=0 阻性 导纳：$Y = G + jB$，$|Y| = 1/|Z|$</p>",
+"pitfalls": [
+"电抗部分 X L X C 是代数和，不是相加（c214 陷阱）。",
+"阻抗角 φ 同时就是电压超前电流的相位角（关联方向下）。",
+"并联用导纳相加更方便：Y = Y 1 + Y 2。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<h4>使用流程</h4>\n<ol><li>各元件写成 R、jXL、−jXC；</li><li>串并联规则同直流（Z 代 R）；</li><li>由 φ 符号判断性质、由 |Z| 求电流。</li></ol>\n<h4>记忆锚点</h4>\n<ul><li>3-4-5 三角形在真题中出现率极高（R=3、X=4、Z=5）；</li><li><button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pro-f5a5a9d4\">正弦电路的功率</button> 的功率三角形与此相似三角形（S-P-Q）。</li></ul>"
+}
+],
+"hasMath": true,
+"words": 534,
+"links": [
+{
+"t": "正弦电路的功率",
+"id": "pro-f5a5a9d4"
+}
+]
+},
+{
+"id": "pro-f5a5a9d4",
+"library": "pro",
+"folder": "电路",
+"path": "pro-02-05_正弦电路的功率.md",
+"title": "正弦电路的功率",
+"tags": [
+"有功功率",
+"无功功率",
+"视在功率",
+"功率因数"
+],
+"updated": "2026-11-30",
+"summary": "有功功率 P=UIcosφ 是实际做功部分；无功功率 Q=UIsinφ 是能量交换规模；视在功率 S=UI 是设备容量；三者构成功率三角形 S=\\sqrt{P^2+Q^2}。",
+"plain": "视在功率是\"账单总额\"，有功是\"真正花掉的钱\"，无功是\"押金\"——功率因数 cosφ 就是钱花得值不值的比例。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>$P = UI\\cos\\varphi$（W）　$Q = UI\\sin\\varphi$（var）　$S = UI$（VA） $S = \\sqrt{P^2+Q^2}$，$\\cos\\varphi = P/S$ 复功率：$\\tilde{S} = \\dot{U}\\dot{I}^* = P+jQ$ 电阻耗 P，电感电容只交换 Q（理想 L、C 有功为零）</p>",
+"pitfalls": [
+"P、Q、S 单位不同（W/var/VA），答题单位写错扣分。",
+"cosφ = P/S 不是 Q/S；sinφ 用于 Q。",
+"功率不能叠加（同直流结论），总功率用总电压总电流算。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<h4>功率三角形与阻抗三角形</h4>\n<p>阻抗三角形（R-X-Z）×I² 得功率三角形（P-Q-S），×I 得电压三角形——三个相似三角形是交流计算的\"一体三面\"。</p>\n<h4>真题位置</h4>\n<p>给两个量求第三个（c220–c223）是送分题；<span class=\"wikilink\">功率因数提高</span> 是 P/Q/S 关系的工程应用。</p>"
+}
+],
+"hasMath": true,
+"words": 546,
+"links": []
+},
+{
+"id": "pro-43c794b7",
+"library": "pro",
+"folder": "电路",
+"path": "pro-02-06_功率因数提高.md",
+"title": "功率因数提高（并联补偿）",
+"tags": [
+"功率因数",
+"无功补偿",
+"并联电容"
+],
+"updated": "2026-11-30",
+"summary": "在感性负载两端并联电容器补偿无功，使电源侧功率因数提高、线路电流下降，而负载本身工作状态不变。",
+"plain": "负载要的无功改由身边的电容\"就地供应\"，不再千里迢迢从电源取——线路轻松了（电流小、损耗低），负载毫无察觉。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>补偿容量：$Q_C = P(\\tan\\varphi_1 - \\tan\\varphi_2)$ 电容值：$C = \\dfrac{Q_C}{\\omega U^2}$ 补偿后电流：$I = \\dfrac{P}{U\\cos\\varphi_2}$</p>",
+"pitfalls": [
+"并联电容 不改变 负载的电压、电流与功率因数（判断题高频错误项）。",
+"tanφ 与 cosφ 的对应要查准：cosφ=0.6→tanφ=1.333；cosφ=0.8→tanφ=0.75。",
+"过补偿（容性）同样使功率因数下降，补偿目标一般为 0.9–0.95 滞后。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<h4>计算三步</h4>\n<ol><li>由 cosφ1、cosφ2 求 tanφ1、tanφ2；</li><li>$Q_C = P(\\tan\\varphi_1-\\tan\\varphi_2)$；</li><li>需要电容值时 $C = Q_C/(\\omega U^2)$。</li></ol>\n<h4>工程意义</h4>\n<p>供电部门对功率因数有考核（一般 ≥0.9），<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pro-f5a5a9d4\">正弦电路的功率</button> 的无功就地平衡也是 <span class=\"wikilink\">电能质量四大指标</span> 与供配电 Gpd-7 的核心计算。</p>"
+}
+],
+"hasMath": true,
+"words": 559,
+"links": [
+{
+"t": "正弦电路的功率",
+"id": "pro-f5a5a9d4"
+}
+]
+},
+{
+"id": "pro-4056cf15",
+"library": "pro",
+"folder": "电路",
+"path": "pro-02-07_串联谐振与并联谐振.md",
+"title": "串联谐振与并联谐振",
+"tags": [
+"谐振",
+"品质因数",
+"串联谐振",
+"并联谐振"
+],
+"updated": "2026-11-30",
+"summary": "串联谐振：XL=XC 时阻抗最小（=R）、电流最大，L/C 电压可达电源 Q 倍（电压谐振）；并联谐振：阻抗最大、电流最小，支路电流可达总电流 Q 倍（电流谐振）。",
+"plain": "谐振是电感电容\"唱对台戏\"：储能一去一回完全合拍，对外呈现最极端的特性——串联时畅通无阻（电流最大），并联时坚不可摧（阻抗最大）。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>谐振频率：$f_0 = \\dfrac{1}{2\\pi\\sqrt{LC}}$ 品质因数：$Q = \\dfrac{\\omega_0 L}{R} = \\dfrac{1}{\\omega_0 C R} = \\dfrac{1}{R}\\sqrt{\\dfrac{L}{C}}$ 串联谐振：$U_L = U_C = Q \\cdot U$；通频带 $\\Delta f = f_0/Q$</p>",
+"pitfalls": [
+"串联谐振阻抗 最小 、并联谐振阻抗 最大 ，方向记反。",
+"Q 用 \\omega 0=2\\pi f 0 算，别用 f0 直接乘（差 2π 倍）。",
+"电力系统要避免谐振（过电压/过电流危害），电子电路利用谐振（选频）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<h4>串联 vs 并联对偶表</h4>\n<div class='tablewrap'><table><thead><tr><th></th><th>串联谐振</th><th>并联谐振</th></tr></thead><tbody><tr><td>条件</td><td>XL=XC</td><td>XL≈XC（高Q）</td></tr><tr><td>阻抗</td><td>最小=R</td><td>最大</td></tr><tr><td>电流</td><td>最大</td><td>最小（总）</td></tr><tr><td>特征量</td><td>UL=UC=QU</td><td>IL=IC=QI</td></tr></tbody></table></div>\n<h4>真题位置</h4>\n<p>f0、Q、UL=QU 三个计算是固定考点（c230–c232）；<span class=\"wikilink\">R/L/C 的相量模型</span> 的频率特性是谐振的物理基础。</p>"
+}
+],
+"hasMath": true,
+"words": 610,
+"links": []
+},
+{
+"id": "pro-a5b3e5a2",
+"library": "pro",
+"folder": "电路",
+"path": "pro-02-08_互感与理想变压器.md",
+"title": "互感与理想变压器",
+"tags": [
+"互感",
+"理想变压器",
+"阻抗变换"
+],
+"updated": "2026-11-30",
+"summary": "互感是两线圈通过磁耦合传递能量（M、同名端、耦合系数 k≤1）；理想变压器是 k=1、无损耗的极限模型，变比 n=N1/N2 实现电压、电流、阻抗变换。",
+"plain": "变压器是\"电力翻译官\"：电压按匝数比翻译、电流反着翻译、阻抗按平方翻译——三个变换记一套，输电（升压）配电（降压）全靠它。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>电压：$\\dfrac{U_1}{U_2} = \\dfrac{N_1}{N_2} = n$ 电流：$\\dfrac{I_1}{I_2} = \\dfrac{N_2}{N_1} = \\dfrac{1}{n}$ 阻抗：$Z_{in} = n^2 Z_L$ 耦合系数：$k = \\dfrac{M}{\\sqrt{L_1 L_2}} \\le 1$</p>",
+"pitfalls": [
+"电流变换与电压变换方向相反（I1/I2=1/n），记混。",
+"阻抗变换是 n² 不是 n。",
+"理想变压器不耗能、不储能，只传输与变换；实际变压器有损耗与励磁电流（见 变压器等值电路）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<h4>同名端</h4>\n<p>电流从同名端流入产生的磁通互相加强；含互感电路列方程时，互感电压符号由同名端与电流方向共同决定。</p>\n<h4>真题位置</h4>\n<p>变比计算（c234–c236）是送分题；阻抗变换用于匹配（最大功率传输的延伸）；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pro-3d05614e\">对称三相电路</button> 中的三相变压器是 Pro-7 的内容。</p>"
+}
+],
+"hasMath": true,
+"words": 541,
+"links": [
+{
+"t": "变压器等值电路",
+"id": "pro-247ba019"
+},
+{
+"t": "对称三相电路",
+"id": "pro-3d05614e"
+}
+]
+},
+{
+"id": "pro-3d05614e",
+"library": "pro",
+"folder": "电路",
+"path": "pro-02-09_对称三相电路.md",
+"title": "对称三相电路",
+"tags": [
+"三相电路",
+"Y接",
+"Δ接",
+"线电压",
+"相电压"
+],
+"updated": "2026-11-30",
+"summary": "对称三相电源（等幅、同频、互差 120°）向对称负载供电的系统；Y 接时线电压=√3 相电压，Δ 接时线电流=√3 相电流，对称时可取一相计算。",
+"plain": "三相是\"三班倒\"的供电方式：三个电源轮流峰值，合力恒定；Y 接像\"三星拱月\"（有公共点），Δ 接像\"三角形接力\"——记住 √3 出现在哪，计算就不会错。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>Y 接：$U_L = \\sqrt{3}U_p$，$I_L = I_p$ Δ 接：$U_L = U_p$，$I_L = \\sqrt{3}I_p$ 一相计算法：取 A 相（$U_p = U_L/\\sqrt{3}$）按单相算，其余两相推迟 120°、240°</p>",
+"pitfalls": [
+"√3 的位置：Y 接在线电压、Δ 接在线电流，记反全盘错。",
+"对称计算用 相电压 220V（380/√3），不是 380V。",
+"同一负载 Δ 接线电流是 Y 接的 3 倍（Y Δ 降压起动原理）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<h4>解题固定套路</h4>\n<ol><li>判接法（Y/Δ）；</li><li>Y：Up=UL/√3，Ip=Up/|Z|=IL；Δ：Up=UL，Ip=Up/|Z|，IL=√3Ip；</li><li>需要相位时画一相相量图。</li></ol>\n<h4>中线的作用</h4>\n<p>三相四线制中线强制中性点等电位，不对称负载也能获得对称相电压；中线严禁装熔断器（见 c239、c250）。</p>\n<h4>真题位置</h4>\n<p>线相关系与一相计算（c240–c245）年年考；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pro-3516543b\">三相功率与测量</button> 是其延伸。</p>"
+}
+],
+"hasMath": true,
+"words": 584,
+"links": [
+{
+"t": "三相功率与测量",
+"id": "pro-3516543b"
+}
+]
+},
+{
+"id": "pro-3516543b",
+"library": "pro",
+"folder": "电路",
+"path": "pro-02-10_三相功率与测量.md",
+"title": "三相功率与测量",
+"tags": [
+"三相功率",
+"两表法",
+"功率测量"
+],
+"updated": "2026-11-30",
+"summary": "对称三相功率 P=√3·UL·IL·cosφ（与接法无关）；三相三线制可用两表法测量，总功率等于两表读数之代数和。",
+"plain": "不管 Y 还是 Δ，对称三相的功率公式统一用线电压线电流——√3 已经替你处理了接法差异；两表法用两块表就能称出三相总功率。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>$P = \\sqrt{3}U_L I_L \\cos\\varphi = 3U_p I_p \\cos\\varphi$ $Q = \\sqrt{3}U_L I_L \\sin\\varphi$，$S = \\sqrt{3}U_L I_L$ 两表法：$P = W_1 + W_2$（读数可为负，代数相加）</p>",
+"pitfalls": [
+"用线量公式时漏乘 √3（得 1/√3 的错误结果）。",
+"公式中 cosφ 是 相 功率因数（负载阻抗角），与接法无关。",
+"两表法只适用于三相 三线 制；三相四线不对称要用三表法。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<h4>由功率反求电流</h4>\n<p>$I_L = P/(\\sqrt{3}U_L\\cos\\varphi)$——电机铭牌电流估算、导线截面选择的起点（c247）。</p>\n<h4>两表法读数与功率因数</h4>\n<p>W1=W2 时 cosφ=1；W1=2W2 时 cosφ=0.866；一表为零时 cosφ=0.5——对称系统可由两表读数比反推功率因数。</p>\n<h4>真题位置</h4>\n<p>P/Q 计算与两表法（c246–c248）是固定考点；与 <button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pro-3d05614e\">对称三相电路</button> 的线相关系配合使用。</p>"
+}
+],
+"hasMath": true,
+"words": 575,
+"links": [
+{
+"t": "对称三相电路",
+"id": "pro-3d05614e"
+}
+]
+},
+{
+"id": "pro-2198010e",
+"library": "pro",
+"folder": "电路",
+"path": "pro-03-01_换路定则与初始值.md",
+"title": "换路定则与初始值",
+"tags": [
+"动态电路",
+"换路定则",
+"初始值"
+],
+"updated": "2026-11-30",
+"summary": "换路瞬间电容电压与电感电流不能跃变：uC(0+)=uC(0−)、iL(0+)=iL(0−)；其余量（iC、uL、电阻电压）可以跃变。",
+"plain": "储能元件是\"慢性子\"：电容电压像水位、电感电流像水流，都不能瞬间改变；但它们的\"劲头\"（电流、电压）可以在换路一瞬间跳变。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>uC(0+) = uC(0−)，iL(0+) = iL(0−) 初始值三步：换路前稳态 → 求 uC(0−)/iL(0−) → 换路后画 0⁺ 等效电路（电容=电压源、电感=电流源）</p>",
+"pitfalls": [
+"以为所有量都不能跃变——iC、uL 恰恰可以跃变。",
+"0⁺ 等效电路：电容代电压源（值为 uC(0+)）、电感代电流源（值为 iL(0+)），别代反。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>换路定则是 <button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pro-d859b55d\">一阶电路三要素法</button> 的第一步；求 uC(0−) 用换路前稳态（电容开路、电感短路）。</p>"
+}
+],
+"hasMath": false,
+"words": 373,
+"links": [
+{
+"t": "一阶电路三要素法",
+"id": "pro-d859b55d"
+}
+]
+},
+{
+"id": "pro-d859b55d",
+"library": "pro",
+"folder": "电路",
+"path": "pro-03-02_一阶电路三要素法.md",
+"title": "一阶电路三要素法",
+"tags": [
+"三要素法",
+"一阶电路",
+"全响应"
+],
+"updated": "2026-11-30",
+"summary": "任何一阶电路的响应由初始值、稳态值、时间常数唯一确定：f(t)=f(∞)+[f(0+)−f(∞)]e^(−t/τ)。",
+"plain": "三要素就像\"起点、终点、速度\"：知道从哪出发、到哪去、多快到达，整条指数曲线就定了。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>$$f(t)=f(\\infty)+[f(0^+)-f(\\infty)]e^{-t/\\tau}$$ τ=RC（RC 电路）或 τ=L/R（RL 电路）；τ 的 R 是\"除源后从储能元件看入的等效电阻\"</p>",
+"pitfalls": [
+"f(∞) 与 f(0+) 位置写反（稳态在外、差值在指数项）。",
+"τ 直接用电路里某个电阻，忘记先除源求等效电阻。",
+"充电形式 (1−e^(−t/τ)) 与放电形式 e^(−t/τ) 混用。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>每年必考 1 题。充电到 63.2% 用 1τ、95% 用 3τ、视为充满用 5τ；放电到 36.8% 用 1τ。见 <span class=\"wikilink\">时间常数</span>。</p>"
+}
+],
+"hasMath": true,
+"words": 341,
+"links": []
+},
+{
+"id": "pro-ec426c63",
+"library": "pro",
+"folder": "电路",
+"path": "pro-03-03_时间常数.md",
+"title": "时间常数 τ",
+"tags": [
+"时间常数",
+"RC",
+"RL"
+],
+"updated": "2026-11-30",
+"summary": "τ 是衡量一阶电路过渡过程快慢的指标：RC 电路 τ=RC，RL 电路 τ=L/R，单位为秒；τ 越大响应越慢。",
+"plain": "τ 是电路的\"反应速度表\"：τ 小反应快（快闪），τ 大拖拖拉拉；经过 1 个 τ 变化 63.2%，3τ 基本到位，5τ 彻底结束。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>RC：$\\tau = RC$；RL：$\\tau = L/R$ 含源网络：R 取\"除源后从 C（或 L）两端看入的戴维南等效电阻\"</p>",
+"pitfalls": [
+"单位换算：kΩ×μF=10⁻³s、MΩ×μF=1s，数量级最易错。",
+"RL 的 τ 与 R 成反比（电阻越大衰减越快），与 RC 相反。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>τ 决定 <button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pro-d859b55d\">一阶电路三要素法</button> 的指数项；多级 RC、含开关多次动作的题，每段都要重新求 τ。</p>"
+}
+],
+"hasMath": true,
+"words": 327,
+"links": [
+{
+"t": "一阶电路三要素法",
+"id": "pro-d859b55d"
+}
+]
+},
+{
+"id": "pro-d0f6b3ae",
+"library": "pro",
+"folder": "电路",
+"path": "pro-03-04_二阶电路阻尼状态.md",
+"title": "二阶电路阻尼状态",
+"tags": [
+"二阶电路",
+"阻尼",
+"振荡"
+],
+"updated": "2026-11-30",
+"summary": "RLC 二阶电路按 R 与 2√(L/C) 的关系分三种状态：R 2√(L/C) 过阻尼（缓慢返回）、R= 临界阻尼（最快无振荡）、R< 欠阻尼（衰减振荡）。",
+"plain": "阻尼就是\"刹车力度\"：刹车太猛（过阻尼）慢吞吞，刚好（临界）最快停稳，不足（欠阻尼）来回晃——仪表和断路器都调成临界。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>临界电阻（特性阻抗）：$R_0 = 2\\sqrt{L/C}$ 欠阻尼：包络 e^(−αt)，α=R/2L，振荡角频率 $\\omega_d=\\sqrt{\\omega_0^2-\\alpha^2}$</p>",
+"pitfalls": [
+"判据是 R 与 2√(L/C) 比，不是与 √(L/C) 比（差 2 倍）。",
+"欠阻尼是\"衰减\"振荡；只有 R=0 才等幅振荡。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>基础考试只考状态判断与临界电阻计算（c315–c318），不要求解二阶微分方程。</p>"
+}
+],
+"hasMath": true,
+"words": 367,
+"links": []
+},
+{
+"id": "pro-156ede76",
+"library": "pro",
+"folder": "电路",
+"path": "pro-03-05_非正弦周期量与有效值.md",
+"title": "非正弦周期量与有效值",
+"tags": [
+"非正弦",
+"有效值",
+"傅里叶"
+],
+"updated": "2026-11-30",
+"summary": "非正弦周期量分解为直流+各次谐波（傅里叶级数）；其有效值等于直流与各次谐波有效值平方和的平方根。",
+"plain": "再奇怪的周期波形也能拆成一堆正弦\"积木\"；算总有效值时各积木按\"平方和开根号\"合成，不能直接相加。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>$f(t)=A_0+\\sum A_{km}\\sin(k\\omega t+\\varphi_k)$ $$I=\\sqrt{I_0^2+I_1^2+I_2^2+\\cdots}$$</p>",
+"pitfalls": [
+"直接相加各分量（应平方和开方）。",
+"波形速记：正弦 Um/√2、方波=Um、三角波 Um/√3、半波整流 Um/2。",
+"半波镜像对称的波形只含奇次谐波。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>与 <button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pro-39c6c725\">谐波分析法</button> 配套：有效值用平方和，功率用各次之和，阻抗分次计算。</p>"
+}
+],
+"hasMath": true,
+"words": 286,
+"links": [
+{
+"t": "谐波分析法",
+"id": "pro-39c6c725"
+}
+]
+},
+{
+"id": "pro-39c6c725",
+"library": "pro",
+"folder": "电路",
+"path": "pro-03-06_谐波分析法.md",
+"title": "谐波分析法",
+"tags": [
+"谐波",
+"分次计算",
+"非正弦电路"
+],
+"updated": "2026-11-30",
+"summary": "非正弦周期电路按\"分次计算、瞬时叠加\"处理：各次谐波分别用相量法计算（各自频率），最后时域相加；平均功率等于各次谐波功率之和。",
+"plain": "一首和弦拆成单音分别弹，再合起来听——每个频率各算各的阻抗和电流，最后在时间轴上叠加。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>感抗随次数增大：$X_{Lk}=k\\omega L$；容抗随次数减小：$X_{Ck}=1/(k\\omega C)$ 功率：$P=P_0+P_1+P_2+\\cdots$（不同频率功率可叠加） 有效值：$I=\\sqrt{\\sum I_k^2}$（见 <button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pro-156ede76\">非正弦周期量与有效值</button>）</p>",
+"pitfalls": [
+"不同频率的相量直接相加（必须分次）。",
+"各次谐波用同一个阻抗（阻抗随频率变）。",
+"直流分量作用时：电感短路、电容开路。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>固定三步：分解 → 分次相量计算（直流单独算）→ 叠加求有效值/功率。真题见 c327–c330。</p>"
+}
+],
+"hasMath": true,
+"words": 369,
+"links": [
+{
+"t": "非正弦周期量与有效值",
+"id": "pro-156ede76"
+}
+]
+},
+{
+"id": "pro-08dff28e",
+"library": "pro",
+"folder": "电磁场",
+"path": "pro-04-01_电场强度与电位.md",
+"title": "电场强度与电位",
+"tags": [
+"电场强度",
+"电位",
+"静电场"
+],
+"updated": "2026-11-30",
+"summary": "电场强度 E 是单位正电荷受的电场力（N/C=V/m，矢量）；电位 φ 是单位正电荷的电势能（V，标量）；E 指向电位降低最快的方向，E=−dφ/dl。",
+"plain": "E 是\"电场的推力\"（矢量，讲方向），电位是\"电的高度\"（标量，讲位置）——水从高处流，正电荷从高电位走向低电位。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>点电荷：$E=\\dfrac{kQ}{r^2}$（k=9×10⁹） 匀强场：$U=Ed$；一般关系：$E=-\\dfrac{d\\varphi}{dl}$</p>",
+"pitfalls": [
+"E 是矢量（叠加按平行四边形），电位是标量（代数相加）。",
+"U=Ed 只适用匀强场。",
+"电位零点任选（通常接地），电位差才有绝对意义。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p><button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pro-6a31cda0\">高斯定理</button> 是求对称电场 E 的快捷工具；E 与 φ 的关系是静电场部分的总纲。</p>"
+}
+],
+"hasMath": true,
+"words": 338,
+"links": [
+{
+"t": "高斯定理",
+"id": "pro-6a31cda0"
+}
+]
+},
+{
+"id": "pro-6a31cda0",
+"library": "pro",
+"folder": "电磁场",
+"path": "pro-04-02_高斯定理.md",
+"title": "高斯定理",
+"tags": [
+"高斯定理",
+"电通量",
+"对称性"
+],
+"updated": "2026-11-30",
+"summary": "穿过任意闭合面的电通量等于面内电荷代数和除以 ε0：∮E·dS=ΣQ/ε0；只有球、柱、面三种高度对称分布才能用它直接求 E。",
+"plain": "数清楚\"包裹\"了多少电荷，就知道穿出去多少电场线——但只有当电场在面上均匀（对称）时，才能把 E 从积分号里提出来。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>$\\oint \\vec{E}\\cdot d\\vec{S} = \\dfrac{\\sum Q}{\\varepsilon_0}$ 球对称：$E=\\dfrac{Q}{4\\pi\\varepsilon_0 r^2}$；无限大平面：$E=\\dfrac{\\sigma}{2\\varepsilon_0}$；无限长柱：$E=\\dfrac{\\lambda}{2\\pi\\varepsilon_0 r}$</p>",
+"pitfalls": [
+"通量与 r 无关（只数电荷），场强才随距离变——两回事。",
+"非对称分布硬套高斯定理（应回到库仑定律积分）。",
+"高斯面上的电荷不计入 ΣQ（只算面内）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>三种对称模型记住结论可直接用；无限大平面\"场强与距离无关\"是最反直觉的考点（c406）。</p>"
+}
+],
+"hasMath": true,
+"words": 449,
+"links": []
+},
+{
+"id": "pro-4e35b694",
+"library": "pro",
+"folder": "电磁场",
+"path": "pro-04-03_镜像法与电容.md",
+"title": "镜像法与电容",
+"tags": [
+"镜像法",
+"电容",
+"部分电容"
+],
+"updated": "2026-11-30",
+"summary": "镜像法用导体边界对称位置的镜像电荷等效感应电荷（点电荷 接地平面配 −Q 像）；电容 C=Q/U 由结构与介质决定，典型公式：平行板 εS/d、同轴 2πεL/ln(b/a)。",
+"plain": "导体表面是\"镜子\"：电荷在镜子里成反像，镜前的问题就变成两个电荷的问题；电容则是导体\"装电\"的本事，个头越大、离得越近、介质越好，装得越多。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>平行板：$C=\\dfrac{\\varepsilon S}{d}$；同轴：$C=\\dfrac{2\\pi\\varepsilon L}{\\ln(b/a)}$ 点电荷-平面作用力：$F=\\dfrac{kQ^2}{(2h)^2}$（像距 2h） 串联电容倒数和、并联电容直接和（与电阻相反）</p>",
+"pitfalls": [
+"镜像求力时距离用 2h（不是 h）。",
+"电容与 Q、U 无关（结构属性），别说\"电压大电容大\"。",
+"多导体系统用部分电容（任意两导体间都有电容）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>同轴电缆电容是真题原型（c411）；镜像法与 <button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pro-6a31cda0\">高斯定理</button> 并称静电场两大解题工具。</p>"
+}
+],
+"hasMath": true,
+"words": 435,
+"links": [
+{
+"t": "高斯定理",
+"id": "pro-6a31cda0"
+}
+]
+},
+{
+"id": "pro-076c76ff",
+"library": "pro",
+"folder": "电磁场",
+"path": "pro-04-04_恒定电场与接地电阻.md",
+"title": "恒定电场与接地电阻",
+"tags": [
+"接地电阻",
+"电流密度",
+"静电比拟"
+],
+"updated": "2026-11-30",
+"summary": "恒定电场中 J=σE，与静电场存在静电比拟（E↔E、σ↔ε、I↔Q）；接地电阻 R=U/I 由土壤电阻率与接地体几何决定，是防雷接地的核心参数。",
+"plain": "电流在大地里\"摊开走\"，接地电阻就是大地对这股电流的\"阻力\"——接地体越大、土越湿（ρ 小），电阻越小。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>半球形：$R=\\dfrac{\\rho}{2\\pi a}$；圆盘：$R=\\dfrac{\\rho}{4a}$；棒形：$R=\\dfrac{\\rho}{2\\pi L}\\ln\\dfrac{4L}{d}$ 冲击接地电阻：$R_i = \\alpha R_g$（α≤1，火花效应）</p>",
+"pitfalls": [
+"接地电阻不是接地体导线的电阻，主要是土壤散流电阻。",
+"防雷计算用冲击接地电阻（比工频值小）。",
+"跨步电压与接地电阻直接相关（Pro 9、Gpd 5 呼应）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>每年必考（c414–c416）；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pro-6a31cda0\">高斯定理</button> 的静电比拟是推导依据，Gpd-5 的接地网设计是工程落地。</p>"
+}
+],
+"hasMath": true,
+"words": 409,
+"links": [
+{
+"t": "高斯定理",
+"id": "pro-6a31cda0"
+}
+]
+},
+{
+"id": "pro-c0fbf0ec",
+"library": "pro",
+"folder": "电磁场",
+"path": "pro-04-05_安培环路定理.md",
+"title": "安培环路定理",
+"tags": [
+"安培环路定理",
+"磁感应强度",
+"磁场"
+],
+"updated": "2026-11-30",
+"summary": "磁场强度沿任意闭合回路的环量等于回路包围的电流代数和：∮H·dl=ΣI——电流是磁场的源；对直导线、螺线管等对称分布可直接求 B。",
+"plain": "电流周围必生磁场，圈住多少电流就积累多少磁压——右手一握，拇指是电流、四指就是磁力线方向。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>$\\oint \\vec{H}\\cdot d\\vec{l} = \\sum I$ 无限长直导线：$B=\\dfrac{\\mu_0 I}{2\\pi r}$ 长直螺线管：$B=\\mu_0 n I$（n 为单位长度匝数）</p>",
+"pitfalls": [
+"电流正负按右手螺旋定则（与回路方向一致为正）。",
+"定理普遍成立，但只有对称分布才能\"提出\" H 直接求解。",
+"B=μH，空气中 μ≈μ0=4π×10⁻⁷。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>直导线、螺线管两个公式覆盖 90% 考题（c418、c419）；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pro-c8a2f23b\">自感与互感</button> 是其应用。</p>"
+}
+],
+"hasMath": true,
+"words": 358,
+"links": [
+{
+"t": "自感与互感",
+"id": "pro-c8a2f23b"
+}
+]
+},
+{
+"id": "pro-c8a2f23b",
+"library": "pro",
+"folder": "电磁场",
+"path": "pro-04-06_自感与互感.md",
+"title": "自感与互感",
+"tags": [
+"自感",
+"互感",
+"磁场能量"
+],
+"updated": "2026-11-30",
+"summary": "自感 L=Ψ/i 是线圈自身磁链与电流之比，互感 M 是两线圈磁耦合程度（M=k√(L1L2)，k≤1）；线性媒质中 L、M 只由结构与位置决定。",
+"plain": "自感是线圈\"抗拒电流变化\"的本性（楞次定律的量化），互感是\"隔壁线圈感应\"的耦合强度——变压器就靠互感吃饭。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>螺线管：$L=\\dfrac{\\mu N^2 A}{l}$；互感电压：$u_M = M\\dfrac{di}{dt}$ 磁场能量：$W=\\dfrac{1}{2}LI^2$；安培力：$F=BIL$</p>",
+"pitfalls": [
+"L、M 与电流无关（线性媒质），别说\"电流大自感大\"。",
+"互感电压正比于电流 变化率 ，直流稳态无互感电压。",
+"磁场能量 W=LI²/2，对偶于电容 CU²/2。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p><button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pro-c0fbf0ec\">安培环路定理</button> 求 B 是算 L 的第一步；互感与同名端在 <button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pro-a5b3e5a2\">互感与理想变压器</button> 中继续深化。</p>"
+}
+],
+"hasMath": true,
+"words": 368,
+"links": [
+{
+"t": "互感与理想变压器",
+"id": "pro-a5b3e5a2"
+},
+{
+"t": "安培环路定理",
+"id": "pro-c0fbf0ec"
+}
+]
+},
+{
+"id": "pro-7b333441",
+"library": "pro",
+"folder": "电磁场",
+"path": "pro-04-07_均匀传输线.md",
+"title": "均匀传输线",
+"tags": [
+"传输线",
+"反射系数",
+"驻波比",
+"匹配"
+],
+"updated": "2026-11-30",
+"summary": "当线路长度与波长可比时，电压电流以波的形式沿线传播（入射+反射）；特性阻抗 Z0=√(L′/C′)，负载 ZL=Z0 时匹配无反射。",
+"plain": "高频下导线不再是\"等电位体\"，信号像水波一样沿线跑：遇到不匹配的路口就反射，全匹配则一路畅通——这就是为什么天线要调匹配。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>反射系数：$\\Gamma=\\dfrac{Z_L-Z_0}{Z_L+Z_0}$（短路 −1、开路 +1、匹配 0） 驻波比：$S=\\dfrac{1+|\\Gamma|}{1-|\\Gamma|}$ λ/4 变换：$Z_{in}=\\dfrac{Z_0^2}{Z_L}$；波速：$v=1/\\sqrt{L'C'}$</p>",
+"pitfalls": [
+"工频 50Hz 波长 6000km，普通电力线路不按传输线算（分布参数在 Pro 7 线路参数中另有含义）。",
+"短路反射系数是 −1（反相），开路 +1，别记反。",
+"λ/4 线阻抗\"颠倒\"（大变小、小变大；短路变开路）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>基础考试考概念+反射系数/驻波比计算（c426–c430）；通信与高频场景是传输线的主场。</p>"
+}
+],
+"hasMath": true,
+"words": 453,
+"links": []
+},
+{
+"id": "pro-19db668c",
+"library": "pro",
+"folder": "模拟电子",
+"path": "pro-05-01_PN结与二极管.md",
+"title": "PN 结与二极管",
+"tags": [
+"PN结",
+"二极管",
+"单向导电"
+],
+"updated": "2026-11-30",
+"summary": "PN 结是 P 型与 N 型半导体交界的耗尽层，具有单向导电性：正偏导通（耗尽层变窄）、反偏截止；二极管导通压降硅管 0.7V、锗管 0.3V。",
+"plain": "PN 结是电流的\"单向阀\"：正向轻轻一推就开（0.7V），反向再怎么推也只漏一丝丝（反向饱和电流，且怕热——温度升 10℃ 翻倍）。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>微变电阻：$r_d \\approx \\dfrac{26\\,\\text{mV}}{I_D(\\text{mA})}$ 导通判断：先断开二极管，比较阳/阴极电位，阳高于阴且超过导通压降则导通</p>",
+"pitfalls": [
+"导通后仍按 0.7V 钳位计算，忘扣导通压降。",
+"反向击穿有两种：齐纳（可逆，稳压管用）与雪崩（过热损坏）。",
+"温度对反向电流影响大、对导通压降影响为负温度系数（约 −2mV/℃）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p><span class=\"wikilink\">稳压管</span> 是反向击穿特性的应用；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pro-00792e9c\">三极管输出特性与三种组态</button> 由两个 PN 结构成。</p>"
+}
+],
+"hasMath": true,
+"words": 390,
+"links": [
+{
+"t": "三极管输出特性与三种组态",
+"id": "pro-00792e9c"
+}
+]
+},
+{
+"id": "pro-136b8b97",
+"library": "pro",
+"folder": "模拟电子",
+"path": "pro-05-02_稳压管.md",
+"title": "稳压管（齐纳二极管）",
+"tags": [
+"稳压管",
+"齐纳二极管",
+"限流电阻"
+],
+"updated": "2026-11-30",
+"summary": "稳压管是工作在反向击穿区的特殊二极管，击穿后电流大范围变化而端电压几乎不变（UZ），必须串联限流电阻使用。",
+"plain": "普通二极管怕击穿，稳压管偏偏\"住在\"击穿区：电流随便变，电压我稳住——靠限流电阻替它挡刀。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>限流电阻：$R = \\dfrac{U_i - U_Z}{I_Z + I_L}$（保证 $I_{Zmin} \\le I_Z \\le I_{Zmax}$） 空载电流：$I_Z = (U_i - U_Z)/R$</p>",
+"pitfalls": [
+"不串限流电阻直接接电源（必烧）。",
+"稳压管是反向使用（正接就是普通二极管 0.7V）。",
+"两只稳压管反串可得双向限幅。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>稳压管电路计算是真题常客（c509、c510）；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pro-cf76cb04\">整流滤波与串联稳压</button> 中的基准电压常由它提供。</p>"
+}
+],
+"hasMath": true,
+"words": 329,
+"links": [
+{
+"t": "整流滤波与串联稳压",
+"id": "pro-cf76cb04"
+}
+]
+},
+{
+"id": "pro-00792e9c",
+"library": "pro",
+"folder": "模拟电子",
+"path": "pro-05-03_三极管输出特性与组态.md",
+"title": "三极管输出特性与三种组态",
+"tags": [
+"三极管",
+"输出特性",
+"共射共集共基"
+],
+"updated": "2026-11-30",
+"summary": "三极管输出特性分三区：截止区（两结反偏）、放大区（射结正偏、集结反偏，IC=βIB）、饱和区（两结正偏）；三种组态：共射（增益高）、共集（射随器，Ri 大 Ro 小）、共基（高频好）。",
+"plain": "三极管是个\"电流阀门\"：基极用小电流遥控集电极大电流（β 倍）；三种接法像三种工作模式——共射是主力放大，共集是缓冲匹配，共基管高频。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>电流关系：$I_E = I_B + I_C$，$I_C = \\beta I_B$ 组态对比：共射 Au 大（反相）；共集 Au≈1（同相，跟随）；共基 Ri 最小</p>",
+"pitfalls": [
+"放大条件记反（射结正偏、集结反偏）。",
+"饱和≠截止：饱和是\"阀门全开失去控制\"（UCE 很小）。",
+"共集电路电压增益≈1 不是 0，仍有电流/功率增益。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p><button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pro-260e7f71\">静态工作点与失真</button> 就是要把 Q 点安放在放大区中央；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pro-692fc636\">微变等效电路</button> 是动态分析工具。</p>"
+}
+],
+"hasMath": true,
+"words": 389,
+"links": [
+{
+"t": "微变等效电路",
+"id": "pro-692fc636"
+},
+{
+"t": "静态工作点与失真",
+"id": "pro-260e7f71"
+}
+]
+},
+{
+"id": "pro-260e7f71",
+"library": "pro",
+"folder": "模拟电子",
+"path": "pro-05-04_静态工作点与失真.md",
+"title": "静态工作点与失真",
+"tags": [
+"静态工作点",
+"失真",
+"偏置电路"
+],
+"updated": "2026-11-30",
+"summary": "静态工作点 Q 是无信号时三极管的直流状态（IB、IC、UCE），由偏置电路设定；Q 点过高→饱和失真（底部削波）、过低→截止失真（顶部削波）。",
+"plain": "Q 点是信号的\"起跑线\"：画在放大区正中间，上下摆动都不越界；跑偏了信号就被\"削头\"或\"砍尾\"。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>固定偏置：$I_B=\\dfrac{U_{CC}-U_{BE}}{R_B}$，$I_C=\\beta I_B$，$U_{CE}=U_{CC}-I_CR_C$ 分压偏置：$V_B=\\dfrac{R_{B2}}{R_{B1}+R_{B2}}U_{CC}$，$I_E=\\dfrac{V_B-U_{BE}}{R_E}$</p>",
+"pitfalls": [
+"共射电路输出与输入反相：饱和失真削的是输出 底部 （负半周）。",
+"分压偏置先算 VB 再算 IE，别从 IB 入手（IB 很小）。",
+"直流分析时电容开路，交流分析时电容短路——两套路别混。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>计算两步走：<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pro-692fc636\">微变等效电路</button> 前先定 Q 点；分压偏置（射极电阻 RE）是最常用的稳定 Q 点方案。</p>"
+}
+],
+"hasMath": true,
+"words": 437,
+"links": [
+{
+"t": "微变等效电路",
+"id": "pro-692fc636"
+}
+]
+},
+{
+"id": "pro-692fc636",
+"library": "pro",
+"folder": "模拟电子",
+"path": "pro-05-05_微变等效电路.md",
+"title": "微变等效电路",
+"tags": [
+"微变等效",
+"rbe",
+"电压放大倍数"
+],
+"updated": "2026-11-30",
+"summary": "低频小信号下三极管 b e 间等效为电阻 rbe、c e 间等效为受控电流源 βIB，据此计算电压增益、输入/输出电阻。",
+"plain": "把小信号世界里的三极管换成\"电阻+电流源\"的简单模型，放大电路就变成普通线性电路，套欧姆定律就能算增益。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>$r_{be} = 200 + (1+\\beta)\\dfrac{26}{I_E(\\text{mA})}$（Ω） 共射：$A_u = -\\dfrac{\\beta R_C}{r_{be}}$（有 RE 未旁路时 $-\\dfrac{\\beta R_C}{r_{be}+(1+\\beta)R_E}$） $R_i = R_B \\parallel r_{be}$，$R_o \\approx R_C$</p>",
+"pitfalls": [
+"rbe 与静态 IE 有关（IE 大 rbe 小），不能取定值。",
+"Au 的负号表示反相，答题要写。",
+"微变等效只适用小信号，大信号会失真。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>固定两步：先 rbe 后 Au（c520–c523）。<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pro-618cf91c\">负反馈四种组态</button> 在更大尺度上改造这些指标。</p>"
+}
+],
+"hasMath": true,
+"words": 441,
+"links": [
+{
+"t": "负反馈四种组态",
+"id": "pro-618cf91c"
+}
+]
+},
+{
+"id": "pro-618cf91c",
+"library": "pro",
+"folder": "模拟电子",
+"path": "pro-05-06_负反馈四种组态.md",
+"title": "负反馈四种组态",
+"tags": [
+"负反馈",
+"组态判断",
+"深度负反馈"
+],
+"updated": "2026-11-30",
+"summary": "按输出取样（电压/电流）与输入比较方式（串联/并联）组合成四种负反馈；深度负反馈下闭环增益 Auf≈1/F，只由反馈网络决定。",
+"plain": "负反馈是\"牺牲增益换性能\"的交易：电压反馈稳住输出电压、电流反馈稳住输出电流、串联反馈抬高输入电阻、并联反馈压低输入电阻。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>闭环增益：$A_f = \\dfrac{A}{1+AF} \\approx \\dfrac{1}{F}$（深度负反馈 AF≫1） 频带展宽：$BW_f = (1+AF)BW$</p>",
+"pitfalls": [
+"组态判断：输出短路法（uO=0 看反馈是否消失）判电压/电流；输入看接点（同点并联、异点串联）。",
+"负反馈降低增益（不是提高），换来稳定性、带宽、失真度改善。",
+"正反馈用于振荡器（比较器滞回），别与负反馈混淆。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>组态判断 + Auf≈1/F 估算是两大固定考法（c529–c533）；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pro-ccd03bd3\">理想运放与虚短虚断</button> 是其极端形式。</p>"
+}
+],
+"hasMath": true,
+"words": 393,
+"links": [
+{
+"t": "理想运放与虚短虚断",
+"id": "pro-ccd03bd3"
+}
+]
+},
+{
+"id": "pro-ccd03bd3",
+"library": "pro",
+"folder": "模拟电子",
+"path": "pro-05-07_理想运放与虚短虚断.md",
+"title": "理想运放与虚短虚断",
+"tags": [
+"运放",
+"虚短",
+"虚断",
+"比例运算"
+],
+"updated": "2026-11-30",
+"summary": "理想运放开环增益与输入电阻无穷大；深度负反馈线性区下两输入端\"虚短\"（u+≈u−）且\"虚断\"（i+≈i−≈0）。",
+"plain": "运放是\" voltage 天平\"：负反馈迫使两端电位相等（虚短），而输入端又几乎不取电流（虚断）——列节点电流方程就解出一切。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>反相比例：$U_o = -\\dfrac{R_F}{R_1}U_i$（u−=0 虚地） 同相比例：$U_o = \\left(1+\\dfrac{R_F}{R_1}\\right)U_i$ 加法：$U_o = -\\left(\\dfrac{R_F}{R_1}U_1 + \\dfrac{R_F}{R_2}U_2\\right)$；积分：$U_o = -\\dfrac{1}{RC}\\int U_i dt$</p>",
+"pitfalls": [
+"虚短不是真短路（两端不接通），虚断不是真断开。",
+"反相电路增益为负（反相），同相增益 ≥1。",
+"比较器中运放 开环 ，不能用虚短（只有虚断近似）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>运放计算是下午场模电第一大户（c535–c538）；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pro-74c20ddb\">电压比较器</button> 是运放的非线性用法。</p>"
+}
+],
+"hasMath": true,
+"words": 450,
+"links": [
+{
+"t": "电压比较器",
+"id": "pro-74c20ddb"
+}
+]
+},
+{
+"id": "pro-74c20ddb",
+"library": "pro",
+"folder": "模拟电子",
+"path": "pro-05-08_电压比较器.md",
+"title": "电压比较器",
+"tags": [
+"比较器",
+"门限",
+"滞回"
+],
+"updated": "2026-11-30",
+"summary": "比较器是开环（或正反馈）工作的运放，比较两输入电压大小：反相端高于同相端输出负饱和，反之输出正饱和；滞回比较器有上下两个门限。",
+"plain": "比较器是模拟世界的裁判：谁大谁小立刻举牌（高/低电平）；滞回比较器像温度计的两档报警，回差之内不反复横跳，抗干扰。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>单门限：阈值 = 参考电压 UREF（UREF=0 为过零比较器） 滞回：回差 $\\Delta U = U_{TH+} - U_{TH-}$</p>",
+"pitfalls": [
+"比较器输出只有两种电平（饱和），不存在线性放大。",
+"反相端输入时，Ui UREF 输出 低 电平（别判反）。",
+"滞回比较器靠正反馈形成双门限，与负反馈线性应用区分。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>阈值判断与回差计算是固定小题（c540、c541）；比较器是模数转换（ADC）的前级。</p>"
+}
+],
+"hasMath": true,
+"words": 340,
+"links": []
+},
+{
+"id": "pro-1ffb346b",
+"library": "pro",
+"folder": "模拟电子",
+"path": "pro-05-09_互补功率放大.md",
+"title": "互补功率放大（OCL/OTL）",
+"tags": [
+"功放",
+"OCL",
+"OTL",
+"交越失真"
+],
+"updated": "2026-11-30",
+"summary": "互补对称功放由 NPN/PNP 两管轮流导通（乙类），OCL 双电源无输出电容、OTL 单电源有输出电容；乙类固有交越失真，甲乙类可消除。",
+"plain": "两管像双人划桨：正半周 NPN 划、负半周 PNP 划，合力推出大电流；交接处容易\"卡壳\"（交越失真），给一点静态偏置（甲乙类）就顺滑了。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>OCL 最大输出功率：$P_{om} = \\dfrac{U_{CC}^2}{2R_L}$ OTL：负载上最大电压为 UCC/2，$P_{om} = \\dfrac{(U_{CC}/2)^2}{2R_L}$ 理想乙类效率：$\\eta_{max} = 78.5\\%$</p>",
+"pitfalls": [
+"OCL 与 OTL 电源形式混淆（双/单电源、有无输出电容）。",
+"最大输出功率忽略饱和压降（理想值）。",
+"交越失真发生在过零附近，不是饱和/截止失真。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>Pom 计算（c544）是固定考点；功放是 <button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pro-cf76cb04\">整流滤波与串联稳压</button> 电源的\"用户\"。</p>"
+}
+],
+"hasMath": true,
+"words": 416,
+"links": [
+{
+"t": "整流滤波与串联稳压",
+"id": "pro-cf76cb04"
+}
+]
+},
+{
+"id": "pro-cf76cb04",
+"library": "pro",
+"folder": "模拟电子",
+"path": "pro-05-10_整流滤波与串联稳压.md",
+"title": "整流滤波与串联稳压",
+"tags": [
+"整流",
+"滤波",
+"稳压",
+"三端稳压器"
+],
+"updated": "2026-11-30",
+"summary": "桥式整流把交流变脉动直流（无滤波 Uo=0.9U2），电容滤波后 Uo≈1.2U2；串联型稳压电路用调整管（线性区可变电阻）+ 取样反馈稳定输出。",
+"plain": "整流是\"掰弯变直\"，滤波是\"削峰填谷\"，稳压是\"自动水龙头\"——输出一波动，调整管立刻调整压降把它拉回来。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>桥式整流：$U_o = 0.9U_2$（无滤波）、$U_o \\approx 1.2U_2$（电容滤波） 滤波电容：$R_LC \\ge (3\\sim5)\\dfrac{T}{2}$ 串联稳压输出：$U_o = U_Z\\dfrac{R_1+R_2}{R_2}$ 三端稳压器：78xx 正压、79xx 负压（如 7812=+12V）</p>",
+"pitfalls": [
+"0.9（无滤波）与 1.2（有滤波）张冠李戴；半波整流是 0.45U2。",
+"调整管工作在线性放大区，不是开关状态。",
+"滤波电容越大越平滑，但整流管冲击电流也越大。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<ol><li>2U2 与 Uo 范围计算是固定考点（c546–c550）；直流电源是电子设备的\"心脏\"。</li></ol>"
+}
+],
+"hasMath": true,
+"words": 441,
+"links": []
+},
+{
+"id": "pro-6b624e21",
+"library": "pro",
+"folder": "数字电子",
+"path": "pro-06-01_数制与BCD码.md",
+"title": "数制与 BCD 码",
+"tags": [
+"数制",
+"BCD码",
+"进制转换"
+],
+"updated": "2026-11-30",
+"summary": "数字系统用二进制（高低电平实现），读写用十六进制缩写；8421BCD 码用四位二进制表示一位十进制（0–9），1010–1111 为非法码。",
+"plain": "二进制是机器的母语（开关通断），十六进制是人的速记（一位顶四位二进制），BCD 码是\"十进制的二进制马甲\"——数码管显示全靠它。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>转换：按权展开（(1011.01)₂=11.25；一位十六进制=四位二进制） 8421BCD：9=1001（8+1）；余 3 码 = 8421BCD+0011</p>",
+"pitfalls": [
+"BCD 码 ≠ 纯二进制（1001 在 BCD 中是 9，纯二进制是 9 但 1010 以上 BCD 非法）。",
+"十六进制 A–F 对应 10–15。",
+"小数转换按权（0.5、0.25、0.125…）逐位加。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>数制转换是数电第一题（c603、c604）；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pro-25bb3cb4\">逻辑代数基本公式</button> 是化简的工具箱。</p>"
+}
+],
+"hasMath": false,
+"words": 389,
+"links": [
+{
+"t": "逻辑代数基本公式",
+"id": "pro-25bb3cb4"
+}
+]
+},
+{
+"id": "pro-25bb3cb4",
+"library": "pro",
+"folder": "数字电子",
+"path": "pro-06-02_逻辑代数基本公式.md",
+"title": "逻辑代数基本公式",
+"tags": [
+"逻辑代数",
+"摩根定律",
+"化简"
+],
+"updated": "2026-11-30",
+"summary": "逻辑代数（布尔代数）研究 0/1 变量的与或非运算；摩根定律 \\overline{AB}=\bar A+\bar B、\\overline{A+B}=\bar A\bar B 是化简与门电路变换的核心。",
+"plain": "摩根定律一句话：\"与非门翻过来就是或，或非门翻过来就是与\"——非号过杠，与或互换。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>基本律：A+0=A、A·1=A、A+$\bar A$=1、A·$\bar A$=0 吸收律：A+AB=A；A+$\bar A$B=A+B 冗余定理：AB+$\bar A$C+BC=AB+$\bar A$C 异或：A⊕B=A$\bar B$+$\bar A$B（不同为 1）；同或为其反函数</p>",
+"pitfalls": [
+"摩根定律中\"与或互换\"漏做（只加非不变号）。",
+"异或与同或记混（异或不同为 1）。",
+"逻辑代数没有减法、除法，平方立方也无意义（A·A=A）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>公式化简（c606、c607）与 <button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pro-c4693246\">卡诺图化简</button> 互为验证；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pro-ff2e3c32\">TTL 与 CMOS 门电路</button> 是公式的物理实现。</p>"
+}
+],
+"hasMath": true,
+"words": 415,
+"links": [
+{
+"t": "TTL 与 CMOS 门电路",
+"id": "pro-ff2e3c32"
+},
+{
+"t": "卡诺图化简",
+"id": "pro-c4693246"
+}
+]
+},
+{
+"id": "pro-c4693246",
+"library": "pro",
+"folder": "数字电子",
+"path": "pro-06-03_卡诺图化简.md",
+"title": "卡诺图化简",
+"tags": [
+"卡诺图",
+"化简",
+"无关项"
+],
+"updated": "2026-11-30",
+"summary": "卡诺图是逻辑函数的方格图表示（相邻格只有一个变量不同），圈 2ⁿ 个相邻的 1（圈大、圈少）即得最简与或式；无关项可当 0 可当 1 灵活取舍。",
+"plain": "卡诺图把\"化简公式\"变成\"圈格子游戏\"：相邻的 1 圈起来，圈越大消掉的变量越多——三变量四格一圈消两个变量。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>圈 2ⁿ 相邻格（1/2/4/8…），每圈合并为一项：保留圈内取值不变的变量 无关项 ×：用得上当 1（圈更大）、用不上当 0</p>",
+"pitfalls": [
+"圈 3、6 个等非 2ⁿ 数（不允许）。",
+"忘记上下、左右是循环相邻的。",
+"每个 1 至少圈一次，但圈可重叠。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>卡诺图是数电第一高频工具（c609–c612）；化简结果用 <button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pro-25bb3cb4\">逻辑代数基本公式</button> 验证。</p>"
+}
+],
+"hasMath": false,
+"words": 316,
+"links": [
+{
+"t": "逻辑代数基本公式",
+"id": "pro-25bb3cb4"
+}
+]
+},
+{
+"id": "pro-ff2e3c32",
+"library": "pro",
+"folder": "数字电子",
+"path": "pro-06-04_TTL与CMOS门电路.md",
+"title": "TTL 与 CMOS 门电路",
+"tags": [
+"TTL",
+"CMOS",
+"噪声容限"
+],
+"updated": "2026-11-30",
+"summary": "TTL（双极型）阈值约 1.4V、驱动强；CMOS（单极型）功耗极低、噪声容限大（约 30% 电源电压）、电源范围宽（3–18V），输入端严禁悬空。",
+"plain": "TTL 是\"老牌大力士\"（速度快驱动强但耗电），CMOS 是\"省电新贵\"（几乎不耗电、抗干扰好）——现代数字芯片基本是 CMOS 的天下。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>TTL 噪声容限 ≈0.4V；CMOS 噪声容限 ≈30%VDD TTL 与非门多余端：接高电平或并联使用；CMOS 多余端：必须接确定电平（不可悬空）</p>",
+"pitfalls": [
+"CMOS 输入悬空（高阻积累静电，误动作甚至击穿）。",
+"TTL 输出直接并联（除 OC 门外不允许，会烧）。",
+"两类门互连要看电平兼容（高电平下限）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>参数与使用规则是判断题常客（c613–c618）；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pro-88f0a0d6\">OC 门与三态门</button> 是总线应用的关键器件。</p>"
+}
+],
+"hasMath": false,
+"words": 377,
+"links": [
+{
+"t": "OC 门与三态门",
+"id": "pro-88f0a0d6"
+}
+]
+},
+{
+"id": "pro-88f0a0d6",
+"library": "pro",
+"folder": "数字电子",
+"path": "pro-06-05_OC门与三态门.md",
+"title": "OC 门与三态门",
+"tags": [
+"OC门",
+"三态门",
+"总线"
+],
+"updated": "2026-11-30",
+"summary": "OC 门输出级集电极开路，外接上拉电阻后多个输出可并联实现\"线与\"；三态门多一个高阻态，使能控制下挂总线，同一时刻只能一个门有效。",
+"plain": "OC 门像\"只能往下拉的拉手\"——大家并联谁拉低总线就低（线与）；三态门像\"可插拔的接头\"——不用时彻底断开（高阻），总线互不打架。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>线与：n 个 OC 门并联，Y=$\\overline{AB}\\cdot\\overline{CD}$（低电平有效） 上拉电阻：兼顾速度与功耗折中选择</p>",
+"pitfalls": [
+"OC 门忘接上拉电阻（永远没有高电平）。",
+"普通门输出直接并联（非 OC 门会烧）。",
+"三态总线上两个门同时使能（总线冲突）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>总线结构是数字系统的骨架；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pro-be15a28c\">组合电路分析与设计</button> 中也会遇到三态缓冲器。</p>"
+}
+],
+"hasMath": true,
+"words": 331,
+"links": [
+{
+"t": "组合电路分析与设计",
+"id": "pro-be15a28c"
+}
+]
+},
+{
+"id": "pro-be15a28c",
+"library": "pro",
+"folder": "数字电子",
+"path": "pro-06-06_组合电路分析与设计.md",
+"title": "组合电路分析与设计",
+"tags": [
+"组合逻辑",
+"分析方法",
+"设计流程"
+],
+"updated": "2026-11-30",
+"summary": "分析：电路图→逻辑式→化简→真值表→功能；设计：需求→真值表→表达式→化简→选器件实现。半加器 C=AB/S=A⊕B，全加器多进位输入 Ci。",
+"plain": "分析是\"看图说话\"（从门电路读到功能），设计是\"按单做菜\"（从真值表做到电路）——同一条流水线的两个方向。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>半加器：S=A⊕B，C=AB 全加器：S=A⊕B⊕Ci，Co=AB+(A⊕B)Ci 与非门万能：两输入并接=非门</p>",
+"pitfalls": [
+"全加器忘加 Ci（与半加器混淆）。",
+"设计时真值表列错（输入组合 2ⁿ 种要列全）。",
+"用与非门实现时不会用摩根定律转换。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>分析设计流程（c622–c627）是固定考法；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pro-f52c4dcc\">译码器与数据选择器</button> 是中规模实现路线。</p>"
+}
+],
+"hasMath": false,
+"words": 316,
+"links": [
+{
+"t": "译码器与数据选择器",
+"id": "pro-f52c4dcc"
+}
+]
+},
+{
+"id": "pro-f52c4dcc",
+"library": "pro",
+"folder": "数字电子",
+"path": "pro-06-07_译码器与数据选择器.md",
+"title": "译码器与数据选择器",
+"tags": [
+"译码器",
+"数据选择器",
+"74138",
+"74151"
+],
+"updated": "2026-11-30",
+"summary": "74138（3 8 译码器，输出低有效）输出全部最小项的反，接与非门实现任意三变量函数；74151（8 选 1 数据选择器）地址端接变量、数据端按真值表接 0/1 直接\"存\"函数。",
+"plain": "译码器是\"最小项发生器\"（每个输出对应一个最小项），数据选择器是\"函数存储器\"（数据端就是真值表的 0/1 列）——都能一行电路实现任意组合函数。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>74138 使能：G1=1、G2A=G2B=0 74138 实现函数：F=Σm(…)→对应输出接与非门 74151 实现函数：地址接 A/B/C，数据端 Di=真值表第 i 行输出</p>",
+"pitfalls": [
+"74138 输出是 低有效 （最小项的反），实现函数要配与非门。",
+"使能端接错（G1 接 0 或 G2 接 1 都不工作）。",
+"数据选择器地址高位低位与变量对应错。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>器件实现函数是近年热点考法（c628–c632）；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pro-be15a28c\">组合电路分析与设计</button> 的小规模路线与之互补。</p>"
+}
+],
+"hasMath": false,
+"words": 414,
+"links": [
+{
+"t": "组合电路分析与设计",
+"id": "pro-be15a28c"
+}
+]
+},
+{
+"id": "pro-e052a80e",
+"library": "pro",
+"folder": "数字电子",
+"path": "pro-06-08_触发器特性方程.md",
+"title": "触发器特性方程",
+"tags": [
+"触发器",
+"RS",
+"JK",
+"D",
+"T"
+],
+"updated": "2026-11-30",
+"summary": "触发器是时序电路的记忆单元：RS 有禁态（R=S=1）、D 跟随（Q(n+1)=D）、JK 全功能（J=K=1 翻转）、T 计数（T=1 翻转）。",
+"plain": "四种触发器四种脾气：RS 是毛坯（有禁忌），D 是乖学生（你说啥我记啥），JK 是全能王（保持/置位/复位/翻转四合一），T 是计数器胚子。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>RS：Q(n+1)=S+$\bar R$Q（约束 RS=0） JK：Q(n+1)=J$\bar Q$+$\bar K$Q D：Q(n+1)=D；T：Q(n+1)=T$\bar Q$+$\bar T$Q 转换：JK→D：J=D、K=$\bar D$；JK→T：J=K=T</p>",
+"pitfalls": [
+"JK 的 J=K=1 是翻转不是禁态（与 RS 不同）。",
+"边沿触发与电平触发混（主从 JK 有\"一次变化\"问题）。",
+"特性方程中 Q 是现态、Q(n+1) 是次态。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>特性方程与转换（c634–c638）是必考；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pro-631e7b76\">计数器（74161 任意进制）</button> 是触发器的集体应用。</p>"
+}
+],
+"hasMath": true,
+"words": 421,
+"links": [
+{
+"t": "计数器（74161 任意进制）",
+"id": "pro-631e7b76"
+}
+]
+},
+{
+"id": "pro-631e7b76",
+"library": "pro",
+"folder": "数字电子",
+"path": "pro-06-09_计数器74161.md",
+"title": "计数器（74161 任意进制）",
+"tags": [
+"计数器",
+"74161",
+"任意进制"
+],
+"updated": "2026-11-30",
+"summary": "74161 是 4 位二进制同步加法计数器（异步清零 CR、同步置数 LD）；反馈清零法在状态 M 译码清零得模 M，反馈置数法从预置值计到 1111 得模 (16−预置值)。",
+"plain": "74161 是\"标准里程表\"：清零法开到 M 就归零重来（有瞬间闪态），置数法从中间某数开始数到 15 再跳回——两种方法拼出任意进制。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>反馈清零（异步）：状态 M 译码接 CR，有效状态 0~M−1 反馈置数（同步）：预置 N、计到 1111，M=16−N 74160 = 十进制版（BCD）</p>",
+"pitfalls": [
+"异步清零有瞬态（状态 M 一闪而过），同步置数无瞬态。",
+"译码状态写错（模 6 清零用 0110 不是 0101）。",
+"置数法 M=16−N 算成 15−N。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>任意进制构成是数电第一高频考点（c645、c646）；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pro-e052a80e\">触发器特性方程</button> 是其内部原理。</p>"
+}
+],
+"hasMath": false,
+"words": 394,
+"links": [
+{
+"t": "触发器特性方程",
+"id": "pro-e052a80e"
+}
+]
+},
+{
+"id": "pro-d896bf6f",
+"library": "pro",
+"folder": "数字电子",
+"path": "pro-06-10_555定时器.md",
+"title": "555 定时器",
+"tags": [
+"555",
+"多谐振荡",
+"单稳态"
+],
+"updated": "2026-11-30",
+"summary": "555 是模拟 数字混合定时芯片：多谐振荡器（无稳态，f=1.43/((R1+2R2)C)）产生方波，单稳态触发器（tw=1.1RC）产生固定宽度脉冲。",
+"plain": "555 是\"电子节拍器\"：两个电阻一个电容就能振荡（频率自己算）；单稳态模式像\"延时继电器\"，触发一下输出固定时长的脉冲。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>多谐振荡：$f=\\dfrac{1.43}{(R_1+2R_2)C}$，占空比 $q=\\dfrac{R_1+R_2}{R_1+2R_2}$ 单稳态：$t_w=1.1RC$</p>",
+"pitfalls": [
+"频率公式分母是 (R1+2R2) 不是 (R1+R2)。",
+"单稳态与多谐振荡的外接元件结构不同（单稳态一个 R 一个 C）。",
+"占空比不能小于 50%（基本结构限制）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>555 计算是固定小题（c649、c650）；它是<span class=\"wikilink\">时序逻辑</span>之外另一类波形发生器。</p>"
+}
+],
+"hasMath": true,
+"words": 370,
+"links": []
+},
+{
+"id": "pro-917eda87",
+"library": "pro",
+"folder": "电气工程基础",
+"path": "pro-07-01_电力系统组成与基本要求.md",
+"title": "电力系统组成与基本要求",
+"tags": [
+"电力系统",
+"电能质量",
+"额定频率"
+],
+"updated": "2026-11-30",
+"summary": "电力系统=发电+变电+输电+配电+用电的整体（含动力部分称动力系统）；运行要求安全、可靠、优质（电压/频率/波形合格）、经济。",
+"plain": "电力系统是一条\"产供销瞬时完成\"的流水线：电发出来必须立刻用掉，所以频率（有功平衡）和电压（无功平衡）是两条生命线。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>我国额定频率 50Hz（偏差 ±0.2Hz）；频率反映有功平衡、电压反映无功平衡</p>",
+"pitfalls": [
+"电能\"可以储存\"（不能大规模储存，瞬时平衡）。",
+"频率与无功、电压与有功的对应关系记反。",
+"动力系统 = 电力系统 + 动力部分（锅炉汽轮机水轮机）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p><button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pro-d3388a6f\">额定电压等级配合</button> 与 <button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pro-8c7daf5f\">中性点运行方式</button> 是系统概念的两大考点；稳定性见 <button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pro-168826f8\">电力系统稳定性</button>。</p>"
+}
+],
+"hasMath": false,
+"words": 314,
+"links": [
+{
+"t": "中性点运行方式",
+"id": "pro-8c7daf5f"
+},
+{
+"t": "电力系统稳定性",
+"id": "pro-168826f8"
+},
+{
+"t": "额定电压等级配合",
+"id": "pro-d3388a6f"
+}
+]
+},
+{
+"id": "pro-d3388a6f",
+"library": "pro",
+"folder": "电气工程基础",
+"path": "pro-07-02_额定电压等级配合.md",
+"title": "额定电压等级配合",
+"tags": [
+"额定电压",
+"电压等级",
+"变压器变比"
+],
+"updated": "2026-11-30",
+"summary": "线路额定电压 UN 为标准等级（0.4/3/6/10/35/110/220/500kV…）；发电机额定电压 1.05UN，升压变压器二次侧 1.1UN（长线路），降压变压器二次侧 1.05UN。",
+"plain": "电压等级是\"台阶\"，设备各站高半级：发电机比线路高 5% 补线路压降，变压器二次再抬一手补自身压降——记住 1.05 与 1.1 两个系数。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>发电机：$U_N × 1.05$；升压变二次：$U_N × 1.1$；降压变二次：$U_N × 1.05$ 例：10kV 系统 → 发电机 10.5kV；10/0.4kV 配电变；升压送 110kV → 10.5/121kV</p>",
+"pitfalls": [
+"变压器一次侧额定=线路额定（1.0UN），二次侧才抬升。",
+"110kV 是线电压（相间），相电压 110/√3=63.5kV。",
+"0.4kV 指线电压（380V 系统），相电压 220V。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>电压配合计算是年年送分题（c706–c708）；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pro-247ba019\">变压器等值电路</button> 的参数都以这些额定值为基准。</p>"
+}
+],
+"hasMath": true,
+"words": 445,
+"links": [
+{
+"t": "变压器等值电路",
+"id": "pro-247ba019"
+}
+]
+},
+{
+"id": "pro-8c7daf5f",
+"library": "pro",
+"folder": "电气工程基础",
+"path": "pro-07-03_中性点运行方式.md",
+"title": "中性点运行方式",
+"tags": [
+"中性点",
+"不接地",
+"消弧线圈",
+"直接接地"
+],
+"updated": "2026-11-30",
+"summary": "中性点三种运行方式：不接地（3–35kV，单相接地可续运 1–2h 但非故障相电压升 √3 倍）、经消弧线圈接地（补偿电容电流）、直接接地（110kV 及以上，大接地电流速跳闸）。",
+"plain": "小电流接地（不接地/消弧线圈）像\"带病坚持工作\"——单相接地不停电但绝缘要按线电压设计；大电流接地（直接接地）像\"果断切除\"——一跳了之但绝缘省钱。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>不接地系统单相接地：非故障相电压→线电压（√3 倍），接地电流=3 倍单相对地电容电流 消弧线圈：过补偿运行，接地电流减小电弧自熄</p>",
+"pitfalls": [
+"不接地系统\"单相接地可长期运行\"（只能 1–2 小时）。",
+"110kV 以上用直接接地是为降低绝缘投资（相电压不升高）。",
+"消弧线圈不能消除接地，只是补偿电流让电弧自熄。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>两种方式对比是判断题重灾区（c709–c712）；单相接地分析在 Pro-8 不对称短路中继续。</p>"
+}
+],
+"hasMath": false,
+"words": 393,
+"links": []
+},
+{
+"id": "pro-45b5e55c",
+"library": "pro",
+"folder": "电气工程基础",
+"path": "pro-07-04_负荷曲线与负荷率.md",
+"title": "负荷曲线与负荷率",
+"tags": [
+"负荷曲线",
+"负荷率",
+"负荷分级"
+],
+"updated": "2026-11-30",
+"summary": "负荷曲线描述负荷随时间变化（日/年）；负荷率=平均负荷/最大负荷（越接近 1 越平稳）；年最大负荷利用小时数 Tmax=年电量/最大负荷。",
+"plain": "负荷曲线是电网的\"心电图\"：峰谷差决定调峰压力，负荷率决定设备吃得饱不饱；Tmax 则告诉你\"满负荷 equivalent 跑了多少小时\"。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>负荷率：$k_f = P_{avg}/P_{max}$ 利用小时数：$T_{max} = W_{年}/P_{max}$ 一级负荷：双独立电源；特别重要负荷加应急电源</p>",
+"pitfalls": [
+"负荷率与利用小时数混用（一个比值、一个时间）。",
+"负荷分级记错：一级双电源、二级双回路、三级无要求。",
+"峰谷差与负荷率的关系：峰谷差大→负荷率低。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>负荷率计算（c715、c716）是送分题；负荷分级在 Gpd-1 供配电中深化。</p>"
+}
+],
+"hasMath": true,
+"words": 362,
+"links": []
+},
+{
+"id": "pro-8891c7fb",
+"library": "pro",
+"folder": "电气工程基础",
+"path": "pro-07-05_输电线路参数.md",
+"title": "输电线路参数",
+"tags": [
+"线路参数",
+"电阻",
+"电抗",
+"电纳"
+],
+"updated": "2026-11-30",
+"summary": "线路四参数：电阻 R（热耗）、电抗 X（磁场，x1≈0.4Ω/km）、电导 G（电晕泄漏）、电纳 B（电场/充电无功），集总为 Π 型等值电路。",
+"plain": "R 是\"发热\"（与截面反比）、X 是\"磁场惯性\"（与几何均距对数相关）、B 是\"电场\"——空载线路靠充电功率 B·U² 会让末端电压升高（费拉梯效应）。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>$R=r_1 L$，$X=x_1 L$（架空 x1≈0.4Ω/km） 充电功率：$Q_C = B·U_N^2$ 分裂导线：减小电抗、防止电晕</p>",
+"pitfalls": [
+"电抗与长度成正比、与截面基本无关（几何均距对数关系）。",
+"充电功率是容性无功（升压），与负荷感性无功方向相反。",
+"110kV 以下线路电纳可忽略（短线路 R、X 为主）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>参数计算（c718–c720）是等值电路的基础；<span class=\"wikilink\">线路 Π 型等值电路</span> 组装四参数。</p>"
+}
+],
+"hasMath": true,
+"words": 368,
+"links": []
+},
+{
+"id": "pro-247ba019",
+"library": "pro",
+"folder": "电气工程基础",
+"path": "pro-07-06_变压器等值电路.md",
+"title": "变压器等值电路",
+"tags": [
+"变压器",
+"等值电路",
+"短路试验",
+"空载试验"
+],
+"updated": "2026-11-30",
+"summary": "变压器 Γ 型等值电路：串联支路 RT+jXT（短路试验：ΔPk→RT、Uk%→XT），励磁支路 GT−jBT（空载试验：ΔP0→GT、I0%→BT）。",
+"plain": "\"短路测铜、空载测铁\"：短路试验时电流额定、电压很低，测的是绕组（铜耗+漏抗）；空载试验电压额定、电流很小，测的是铁芯（铁耗+励磁）。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>$R_T=\\dfrac{ΔP_k}{1000}\\left(\\dfrac{U_N}{S_N}\\right)^2$（Ω，ΔPk kW、SN MVA） $X_T=\\dfrac{U_k\\%·U_N^2}{100·S_N}$；$G_T=\\dfrac{ΔP_0}{1000·U_N^2}$；$B_T=\\dfrac{I_0\\%·S_N}{100·U_N^2}$</p>",
+"pitfalls": [
+"Uk% 与 XT 的关系忘记除 100·SN。",
+"变压器阻抗以电抗为主（XT≫RT）。",
+"三绕组变压器三对短路电压两两折算。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>四参数计算（c722–c725）是固定计算题；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pro-39c89b11\">标么值</button> 换算后参与短路计算（Pro-8）。</p>"
+}
+],
+"hasMath": true,
+"words": 445,
+"links": [
+{
+"t": "标么值",
+"id": "pro-39c89b11"
+}
+]
+},
+{
+"id": "pro-39c89b11",
+"library": "pro",
+"folder": "电气工程基础",
+"path": "pro-07-07_标么值.md",
+"title": "标么值",
+"tags": [
+"标么值",
+"基准值",
+"基准变换"
+],
+"updated": "2026-11-30",
+"summary": "标么值=实际值/基准值（无量纲）；选定 SB、UB 后 IB=SB/(√3UB)、ZB=UB²/SB，不同电压等级参数统一坐标比较。",
+"plain": "标么值是电力系统的\"通用货币\"：110kV 和 10kV 的设备参数换成标么值就能直接相加比较——基准就像汇率，先选好再换算。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>$I_B=\\dfrac{S_B}{\\sqrt{3}U_B}$；$Z_B=\\dfrac{U_B^2}{S_B}$ 基准变换：$X_{*新}=X_{*旧}\\cdot\\dfrac{S_{B新}}{S_{B旧}}\\cdot\\left(\\dfrac{U_{B旧}}{U_{B新}}\\right)^2$</p>",
+"pitfalls": [
+"标么值与百分数混（百分数=标么值×100）。",
+"容量基准变换时方向搞反（与 SB 成正比）。",
+"三相系统中 SB 取三相容量、UB 取线电压。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>基准计算（c727–c730）是短路计算（Pro-8）的前置技能，必须练到口算。</p>"
+}
+],
+"hasMath": true,
+"words": 406,
+"links": []
+},
+{
+"id": "pro-e7c2cca5",
+"library": "pro",
+"folder": "电气工程基础",
+"path": "pro-07-08_电压降落与电压损耗.md",
+"title": "电压降落与电压损耗",
+"tags": [
+"电压降落",
+"电压损耗",
+"潮流"
+],
+"updated": "2026-11-30",
+"summary": "电压降落=首末端电压相量差（纵分量 ΔU=(PR+QX)/U 决定大小、横分量 δU=(PX−QR)/U 决定相角）；电压损耗=(U1−U2)/UN×100%。",
+"plain": "高压网 X≫R，所以电压降 mainly 由无功 Q 决定——\"无功决定电压、有功决定相角\"，这是调压先补无功的理论根据。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>纵分量：$\\Delta U=\\dfrac{PR+QX}{U}$（有名值：P MW、U kV → kV） 功率损耗：$\\Delta S=\\dfrac{P^2+Q^2}{U^2}(R+jX)$ 首端电压：$U_1 \\approx U_2 + \\Delta U$</p>",
+"pitfalls": [
+"电压损耗分母是额定电压 UN（不是实际电压）。",
+"纵分量与横分量公式记混（PR+QX vs PX−QR）。",
+"充电功率使空载长线路末端电压高于首端（费拉梯效应）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>ΔU 与 ΔS 两个公式撑起潮流计算（c732–c738）；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pro-6b0032cc\">潮流计算（辐射网）</button> 是其流程化应用。</p>"
+}
+],
+"hasMath": true,
+"words": 425,
+"links": [
+{
+"t": "潮流计算（辐射网）",
+"id": "pro-6b0032cc"
+}
+]
+},
+{
+"id": "pro-6b0032cc",
+"library": "pro",
+"folder": "电气工程基础",
+"path": "pro-07-09_潮流计算（辐射网）.md",
+"title": "潮流计算（辐射网）",
+"tags": [
+"潮流计算",
+"辐射网",
+"功率分布"
+],
+"updated": "2026-11-30",
+"summary": "辐射网潮流=已知末端功率电压，从末端向首端逐段加功率损耗、算电压降落（或反向），得全网络电压与功率分布。",
+"plain": "潮流计算就是\"算账\"：末端要 10+j5，线路自己还要吃 0.1+j0.2，首端就得多准备 10.1+j5.2——逐段累计就是全网潮流。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>功率损耗：$\\Delta S=\\dfrac{P^2+Q^2}{U^2}(R+jX)$（末端往首端加） 电压降落：$\\Delta U=\\dfrac{PR+QX}{U}$ 变压器损耗：串联阻抗损耗 + 励磁损耗（近似恒定）</p>",
+"pitfalls": [
+"损耗用末端电压还是首端电压算（近似用额定/末端电压即可）。",
+"首端功率 = 末端功率 + 损耗（方向别搞反）。",
+"变压器励磁损耗被遗漏（空载损耗近似恒定）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>潮流推算是下午场计算主力（c737–c742）；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pro-cbbc83eb\">环形网络潮流</button> 是两端供电的扩展。</p>"
+}
+],
+"hasMath": true,
+"words": 376,
+"links": [
+{
+"t": "环形网络潮流",
+"id": "pro-cbbc83eb"
+}
+]
+},
+{
+"id": "pro-168826f8",
+"library": "pro",
+"folder": "电气工程基础",
+"path": "pro-07-10_电力系统稳定性.md",
+"title": "电力系统稳定性",
+"tags": [
+"静态稳定",
+"暂态稳定",
+"功角"
+],
+"updated": "2026-11-30",
+"summary": "静态稳定：小干扰后自动恢复平衡的能力；暂态稳定：大干扰（短路、切机）后保持同步的能力；提高靠提电压、减电抗、快切故障。",
+"plain": "静态稳定像\"不倒翁\"（碰一下能回来），暂态稳定像\"抗揍能力\"（挨一拳还能站住）——快切故障是暂稳第一措施。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>功角特性：$P=\\dfrac{E U}{X}\\sin\\delta$（静稳极限 δ=90°） 措施：提高电压水平、减小电抗（分裂导线/串补）、自动励磁、快速保护+重合闸</p>",
+"pitfalls": [
+"静态/暂态混淆（小干扰 vs 大干扰）。",
+"降低电压能提高稳定性（相反，电压高才稳）。",
+"暂稳与电压稳定、频率稳定混为一谈。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>稳定概念是判断题常客（c747–c750）；功角特性公式是发输变电方向的基础。</p>"
+}
+],
+"hasMath": true,
+"words": 325,
+"links": []
+},
+{
+"id": "pro-cbbc83eb",
+"library": "pro",
+"folder": "电气工程基础",
+"path": "pro-07-11_环形网络潮流.md",
+"title": "环形网络潮流",
+"tags": [
+"环网",
+"功率分布",
+"经济分布"
+],
+"updated": "2026-11-30",
+"summary": "环网（两端供电网络）初步功率按阻抗反比分配（自然分布），网损最小的经济分布按电阻反比分配；均一电网（材料截面相同）两者一致。",
+"plain": "环网像\"双通道供水\"：水自动按管子阻力反比分流（自然分布）；想让总损耗最小得按电阻分配（经济分布）——均一电网不用调，天然最优。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>自然分布：$S_a = S\\cdot\\dfrac{Z_2}{Z_1+Z_2}$（对侧阻抗比例） 经济分布：按 R 反比；均一电网 R/X 相同 → 自然=经济</p>",
+"pitfalls": [
+"环网闭环运行潮流复杂，工程上常\"闭环设计、开环运行\"（选解列点）。",
+"Sa 与对侧阻抗成正比（阻抗小的通道分流大）。",
+"环网优点：可靠性高、电压质量好；缺点：短路电流大、保护复杂。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>环网功率分布（c745、c746）是潮流计算（c737–c742）的两端供电版；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pro-6b0032cc\">潮流计算（辐射网）</button> 是基础。</p>"
+}
+],
+"hasMath": true,
+"words": 377,
+"links": [
+{
+"t": "潮流计算（辐射网）",
+"id": "pro-6b0032cc"
+}
+]
+},
+{
+"id": "pro-e7b05024",
+"library": "pro",
+"folder": "电气工程基础",
+"path": "pro-08-01_无功平衡与电压水平.md",
+"title": "无功功率平衡与电压水平",
+"tags": [
+"无功平衡",
+"电压调整",
+"无功电源"
+],
+"updated": "2026-11-30",
+"summary": "无功功率决定电压水平：无功充足电压正常、不足偏低、过剩偏高；无功应分层分区就地平衡，不宜长距离输送。",
+"plain": "电压是\"无功的晴雨表\"：哪里缺无功哪里电压就塌——就像水压不足要就地建水塔，不能指望从千里外泵水。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>电压降落近似：$\\Delta U \\approx \\dfrac{QX}{U}$（高压网 X≫R） 无功电源：发电机、并联电容器、调相机、SVC/SVG；轻载时线路充电功率也是电源</p>",
+"pitfalls": [
+"无功\"从远方大电网统一调配\"（应就地平衡）。",
+"无功与有功的调节对象混（电压↔无功、频率↔有功）。",
+"无功过剩也坏事（电压偏高、设备绝缘压力）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p><button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pro-da4b2fd7\">电压调整四大措施</button> 都围绕无功做文章；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pro-a22fca88\">并联补偿</button> 是最常用的就地平衡手段。</p>"
+}
+],
+"hasMath": true,
+"words": 328,
+"links": [
+{
+"t": "并联补偿",
+"id": "pro-a22fca88"
+},
+{
+"t": "电压调整四大措施",
+"id": "pro-da4b2fd7"
+}
+]
+},
+{
+"id": "pro-da4b2fd7",
+"library": "pro",
+"folder": "电气工程基础",
+"path": "pro-08-02_电压调整四大措施.md",
+"title": "电压调整四大措施",
+"tags": [
+"调压措施",
+"分接头",
+"逆调压"
+],
+"updated": "2026-11-30",
+"summary": "四大调压措施：发电机调压（励磁）、变压器分接头（变比）、并联补偿（无功）、串联电容（减 X）；逆调压用于电压波动大场合，顺调压用于波动小场合。",
+"plain": "调压四件套：发电机是\"总阀门\"、分接头是\"挡位\"、并联补偿是\"就地补水\"、串联电容是\"抄近道\"——无功不足时只换挡（分接头）是没用的。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>逆调压：大负荷抬压、小负荷降压（波动大线路） 顺调压：大负荷允许偏低、小负荷允许偏高（波动小用户） 串联补偿：X→X−XC，ΔU 立减</p>",
+"pitfalls": [
+"分接头能\"产生\"无功（只改变分布，总量不变）。",
+"逆调压与顺调压场合记反。",
+"串联电容与并联电容的作用机制混（减 X vs 补 Q）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>措施选择是判断题高频（c805–c809）；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pro-7313c050\">变压器分接头调压</button> 与 <button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pro-a22fca88\">并联补偿</button> 各有一张专卡。</p>"
+}
+],
+"hasMath": false,
+"words": 349,
+"links": [
+{
+"t": "变压器分接头调压",
+"id": "pro-7313c050"
+},
+{
+"t": "并联补偿",
+"id": "pro-a22fca88"
+}
+]
+},
+{
+"id": "pro-7313c050",
+"library": "pro",
+"folder": "电气工程基础",
+"path": "pro-08-03_变压器分接头调压.md",
+"title": "变压器分接头调压",
+"tags": [
+"分接头",
+"变比",
+"调压计算"
+],
+"updated": "2026-11-30",
+"summary": "改变变压器高压侧分接头（如 110±2×2.5%）调整变比从而改变二次电压；分接头选择按\"最大/最小负荷时二次电压都合格\"折算。",
+"plain": "分接头是变压器的\"挡位\"：二次电压低了往上调一挡（提高变比输出），五档可调——但它只搬动电压分布，不解决无功缺额。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>分接头电压：$U_t = \\dfrac{U_1}{U_2'}\\times U_{2N}$（按最大负荷折算） 档位：110±2×2.5% → 104.5~115.5kV 共 5 档</p>",
+"pitfalls": [
+"分接头在高压侧（匝数多、电流小、便于调）。",
+"只按一个负荷状态选挡（要兼顾最大/最小负荷）。",
+"无功不足时单靠分接头调压（拆东补西）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>分接头计算（c810–c814）是调压计算的主力；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pro-a22fca88\">并联补偿</button> 常与它联合使用。</p>"
+}
+],
+"hasMath": true,
+"words": 345,
+"links": [
+{
+"t": "并联补偿",
+"id": "pro-a22fca88"
+}
+]
+},
+{
+"id": "pro-a22fca88",
+"library": "pro",
+"folder": "电气工程基础",
+"path": "pro-08-04_并联补偿.md",
+"title": "并联补偿",
+"tags": [
+"并联补偿",
+"无功补偿",
+"SVG"
+],
+"updated": "2026-11-30",
+"summary": "并联电容器/SVG 就地提供无功，减少线路无功输送从而降低电压降落；补偿容量按调压要求（ΔU≈Qc·X/U 反推）或功率因数要求计算。",
+"plain": "并联补偿是\"电压的急救包\"：在负荷旁边直接注入无功，电压立刻回升——电容器便宜但出力随电压平方衰减，SVG 快速连续但贵。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>调压估算：$Q_c \\approx \\dfrac{\\Delta U \\cdot U}{X}$ 电压提升：$\\Delta U \\approx \\dfrac{Q_c \\cdot X}{U}$ 电容器出力：$Q_C = \\dfrac{U^2}{X_C}$（随电压平方下降）</p>",
+"pitfalls": [
+"电容器低压时出力反而足（实际随 U² 下降）。",
+"分组投切当成连续调节（阶梯式，SVG 才连续）。",
+"补偿容量只按功率因数算，忽略调压要求。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>补偿容量与电压提升计算（c812、c816–c818）是固定考法；供配电 Gpd-7 会按手册口径再深化。</p>"
+}
+],
+"hasMath": true,
+"words": 406,
+"links": []
+},
+{
+"id": "pro-671f5687",
+"library": "pro",
+"folder": "电气工程基础",
+"path": "pro-08-05_短路类型与无限大系统.md",
+"title": "短路类型与无限大系统",
+"tags": [
+"短路",
+"无限大系统",
+"短路危害"
+],
+"updated": "2026-11-30",
+"summary": "短路分三相/两相/两相接地/单相接地四类；无限大容量系统（S→∞、Z→0）电压频率恒定，短路电流周期分量不衰减——实用计算的基本模型。",
+"plain": "无限大系统是\"超级稳的电源\"：短路电流多大都面不改色（电压不跌）；实际系统只要\"块头够大\"（阻抗占比 <5–10%）就能这样近似。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>判据：系统阻抗 &lt; 短路回路总阻抗的 5–10%（或系统短路容量≥50 倍供电容量） 周期分量：$I''=\\dfrac{U}{\\sqrt{3}X_\\Sigma}$（恒定） 非周期分量：按时间常数衰减（产生冲击电流）</p>",
+"pitfalls": [
+"短路电流周期分量也衰减（无限大系统不衰减，有限容量才衰减）。",
+"断路（缺相）当成短路类型。",
+"无限大系统短路时母线电压为零（短路点为零，母线仍有残压）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p><button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pro-101d7c9e\">三相短路电流实用计算</button> 全部建立在无限大系统模型上；有限容量用运算曲线（c843–c846）。</p>"
+}
+],
+"hasMath": true,
+"words": 393,
+"links": [
+{
+"t": "三相短路电流实用计算",
+"id": "pro-101d7c9e"
+}
+]
+},
+{
+"id": "pro-101d7c9e",
+"library": "pro",
+"folder": "电气工程基础",
+"path": "pro-08-06_三相短路电流实用计算.md",
+"title": "三相短路电流实用计算",
+"tags": [
+"短路计算",
+"标么值法",
+"三相短路"
+],
+"updated": "2026-11-30",
+"summary": "无限大系统三相短路实用计算四步：参数归算标么值 → 网络化简求 X Σ → I″ =1/X Σ → I″=I″ ×IB。",
+"plain": "短路计算就是\"倒数游戏\"：总电抗标么值取倒数就是短路电流标么值，再乘基准电流还原——X 越小（短路点越近电源）电流越大。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>$I''_*=\\dfrac{1}{X_{*\\Sigma}}$；$I''=I''_*\\times I_B$（$I_B=\\dfrac{S_B}{\\sqrt{3}U_B}$） 两相短路：$I^{(2)}=\\dfrac{\\sqrt{3}}{2}I^{(3)}=0.866I^{(3)}$ 短路容量：$S_{sc}=\\sqrt{3}U_N I''=\\dfrac{S_B}{X_{*\\Sigma}}$</p>",
+"pitfalls": [
+"标么值基准不统一就相加（先统一 SB、UB）。",
+"I″ 乘成基准电压（应乘基准电流）。",
+"两相短路当成三相（0.866 倍，灵敏度校验用）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>四步连环（c825–c832）是下午场大题标准流程；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pro-ea587881\">冲击电流与短路容量</button> 是其后续校验。</p>"
+}
+],
+"hasMath": true,
+"words": 449,
+"links": [
+{
+"t": "冲击电流与短路容量",
+"id": "pro-ea587881"
+}
+]
+},
+{
+"id": "pro-ea587881",
+"library": "pro",
+"folder": "电气工程基础",
+"path": "pro-08-07_冲击电流与短路容量.md",
+"title": "冲击电流与短路容量",
+"tags": [
+"冲击电流",
+"短路容量",
+"动稳定"
+],
+"updated": "2026-11-30",
+"summary": "短路冲击电流 ich=2.55I″（短路后 0.01s 最大值）用于动稳定校验；短路容量 Ssc=√3·UN·I″ 反映母线强弱，是断路器开断能力选择依据。",
+"plain": "冲击电流是短路电流的\"浪尖\"（直流分量叠加把第一个峰推到 2.55 倍），设备能不能扛住这一下靠它校验；短路容量则是母线的\"块头\"标签。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>冲击电流：$i_{ch}=\\sqrt{2}K_{ch}I''=2.55I''$（Kch=1.8） 全电流最大有效值：$I_{ch}=1.52I''$ 短路容量：$S_{sc}=\\sqrt{3}U_N I''=\\dfrac{S_B}{X_{*\\Sigma}}$</p>",
+"pitfalls": [
+"动稳定用 I″（应用 ich=2.55I″ 峰值）。",
+"热稳定用 ich（应用 I″ 持续的热效应）。",
+"断路器开断电流小于安装点最大短路电流（必须留裕度）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>ich 与 Ssc 计算（c834–c842）是设备选择的输入；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pro-b3634180\">热稳定与动稳定</button> 专卡讲校验规则。</p>"
+}
+],
+"hasMath": true,
+"words": 429,
+"links": [
+{
+"t": "热稳定与动稳定",
+"id": "pro-b3634180"
+}
+]
+},
+{
+"id": "pro-b3634180",
+"library": "pro",
+"folder": "电气工程基础",
+"path": "pro-08-08_热稳定与动稳定.md",
+"title": "热稳定与动稳定",
+"tags": [
+"热稳定",
+"动稳定",
+"设备校验"
+],
+"updated": "2026-11-30",
+"summary": "动稳定：设备耐受短路电动力（按 ich 峰值校验）；热稳定：设备耐受短路发热（按 I″²·t 热效应不超过短时耐受校验）。",
+"plain": "短路电流对设备是双重打击：电动力\"掰弯\"它（动稳定），发热\"烤化\"它（热稳定）——一个看浪尖、一个看总量。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>动稳定：$i_{es} \\ge i_{ch}=2.55I''$（峰值耐受） 热稳定：$I_{th}^2 t \\ge Q_k = I''^2 t$（无限大系统） 裸导体热稳定截面：$S \\ge \\dfrac{I''\\sqrt{t}}{C}$（C 为材料系数）</p>",
+"pitfalls": [
+"动稳定与热稳定用错量（峰值 vs 有效值）。",
+"无限大系统热效应也考虑衰减（周期分量恒定，Q=I″²t）。",
+"电缆与裸导体的 C 值混用。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>校验条件（c836–c838）是固定考点；Gpd-2 供配电会按手册完整做一遍设备校验。</p>"
+}
+],
+"hasMath": true,
+"words": 380,
+"links": []
+},
+{
+"id": "pro-5663c6f2",
+"library": "pro",
+"folder": "电气工程基础",
+"path": "pro-08-09_对称分量法.md",
+"title": "对称分量法",
+"tags": [
+"对称分量",
+"正序负序零序",
+"不对称短路"
+],
+"updated": "2026-11-30",
+"summary": "任意不对称三相量可分解为正序（对称、正相序）、负序（对称、反相序）、零序（三相同相）三组对称分量；不对称短路分别计算各序网络再合成。",
+"plain": "再乱的三个相量也能拆成三组\"整齐的队伍\"：正序队（正常运转）、负序队（反转捣乱）、零序队（齐步同相）——单相接地就是零序网络登场的时候。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>分解：$\\dot{F}_a = \\dot{F}_{a1}+\\dot{F}_{a2}+\\dot{F}_{a0}$ 存在条件：负序——任何不对称；零序——中性点接地（有零序通路） 两相短路：无零序分量，$I^{(2)}=0.866I^{(3)}$</p>",
+"pitfalls": [
+"零序分量在不接地系统也存在（无通路则电流为零，但电压可有）。",
+"两相短路有零序（无，两相不涉地）。",
+"负序的危害：使旋转电机发热、继保误动。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p><button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pro-c66b4120\">不对称短路电流排序</button> 是零序通路分析的结论；供配电 Gpd-2 的单相接地计算是应用。</p>"
+}
+],
+"hasMath": true,
+"words": 392,
+"links": [
+{
+"t": "不对称短路电流排序",
+"id": "pro-c66b4120"
+}
+]
+},
+{
+"id": "pro-c66b4120",
+"library": "pro",
+"folder": "电气工程基础",
+"path": "pro-08-10_不对称短路电流排序.md",
+"title": "不对称短路电流排序",
+"tags": [
+"单相接地",
+"两相短路",
+"短路电流比较"
+],
+"updated": "2026-11-30",
+"summary": "中性点直接接地系统中：单相接地电流可能最大（大于三相），两相接地次之，两相短路为三相的 0.866 倍最小；不接地系统单相接地电流很小（电容电流）。",
+"plain": "谁最猛取决于零序通路：直接接地系统里单相接地是\"直通短路\"，电流可超三相；不接地系统里只是\"毛细血管渗漏\"（电容电流），可带病运行。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>两相短路：$I^{(2)}=\\dfrac{\\sqrt{3}}{2}I^{(3)}$ 单相接地（直接接地系统）：$I^{(1)}$ 可达甚至超过 $I^{(3)}$（零序阻抗小时） 故障统计：单相接地占 65–70%（最常见），三相短路最少但最严重</p>",
+"pitfalls": [
+"以为三相短路电流永远最大（直接接地系统单相接地可能更大）。",
+"不接地系统单相接地按短路跳闸（实际可续运 1–2h）。",
+"灵敏度校验用三相短路电流（应用最小的两相短路电流）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>排序与接地方式的关系（c849、c850）是判断题高频；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pro-8c7daf5f\">中性点运行方式</button> 卡是前置知识。</p>"
+}
+],
+"hasMath": true,
+"words": 419,
+"links": [
+{
+"t": "中性点运行方式",
+"id": "pro-8c7daf5f"
+}
+]
+},
+{
+"id": "pro-0f603f91",
+"library": "pro",
+"folder": "电气工程基础",
+"path": "pro-09-01_电气主接线基本形式.md",
+"title": "电气主接线基本形式",
+"tags": [
+"主接线",
+"单母线",
+"双母线",
+"桥形接线"
+],
+"updated": "2026-11-30",
+"summary": "主接线基本要求：可靠、灵活、经济；基本形式：单母线（简而差）、单母分段（改善）、双母线（检修不停电）、桥形（内桥/外桥）、单元接线（大机组）。",
+"plain": "主接线是变电站的\"骨架设计图\"：单母线像独木桥（断全停），双母线像双车道（互为备用），桥形像立交桥（两变两线灵活切换），单元接线是专车专线。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>内桥：桥断路器在内侧 → 切变压器方便，适合线路长、变压器不常切换 外桥：桥断路器在外侧 → 切线路方便，适合变压器常投切 单元接线：发电机-变压器组，无发电机电压母线</p>",
+"pitfalls": [
+"双母线\"永远不停电\"（两组母线同时故障仍停，且投资大）。",
+"内桥外桥适用场合记反。",
+"单母分段与双母线混淆（分段仍单母，可靠性低于双母）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>主接线形式选择是知识题常客（c901–c905）；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pro-743594ea\">倒闸操作</button> 是主接线的运行操作规则。</p>"
+}
+],
+"hasMath": false,
+"words": 369,
+"links": [
+{
+"t": "倒闸操作",
+"id": "pro-743594ea"
+}
+]
+},
+{
+"id": "pro-743594ea",
+"library": "pro",
+"folder": "电气工程基础",
+"path": "pro-09-02_倒闸操作.md",
+"title": "倒闸操作",
+"tags": [
+"倒闸操作",
+"隔离开关",
+"操作顺序"
+],
+"updated": "2026-11-30",
+"summary": "倒闸操作顺序：停电时先断断路器 → 负荷侧隔离开关 → 电源侧隔离开关；送电时顺序相反（先电源侧后负荷侧，最后合断路器）。",
+"plain": "断路器是\"会灭弧的开关\"先动，隔离开关是\"不会灭弧的闸门\"后动——万一拉错，电弧留在负荷侧，事故范围最小。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>停电：断路器 → 负荷侧刀闸 → 电源侧刀闸 送电：电源侧刀闸 → 负荷侧刀闸 → 断路器 误拉刀闸：刚见电弧立即合上；已拉开禁止再合</p>",
+"pitfalls": [
+"隔离开关带负荷操作（无灭弧能力，必出事故）。",
+"送电顺序与停电顺序记反。",
+"隔离开关可当断路器用（只能切小电流：PT、励磁电流）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>倒闸顺序（c906–c908）是运行基本功；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pro-86f7e2ec\">断路器与隔离开关</button> 卡讲设备区别。</p>"
+}
+],
+"hasMath": false,
+"words": 312,
+"links": [
+{
+"t": "断路器与隔离开关",
+"id": "pro-86f7e2ec"
+}
+]
+},
+{
+"id": "pro-86f7e2ec",
+"library": "pro",
+"folder": "电气工程基础",
+"path": "pro-09-03_断路器与隔离开关.md",
+"title": "断路器与隔离开关",
+"tags": [
+"断路器",
+"隔离开关",
+"SF6",
+"开断能力"
+],
+"updated": "2026-11-30",
+"summary": "断路器有灭弧能力，可切断负荷电流与短路电流（核心参数：额定开断电流 ≥ 安装点最大短路电流）；隔离开关无灭弧能力，只形成可见断开点隔离电压。",
+"plain": "断路器是\"带刹车的开关\"（能灭弧，什么电流都敢切），隔离开关是\"普通闸门\"（不能带流操作，只为检修隔离）——倒闸顺序由它俩的分工决定。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>选择条件：$I_{Nbr} \\ge I''_{max}$（开断）、$I_N \\ge I_{g.max}$（载流）、动热稳定校验 SF6 断路器：灭弧好、免维护（高压主流）；真空断路器：35kV 以下</p>",
+"pitfalls": [
+"开断电流与额定电流混淆（开断是短路能力）。",
+"真空断路器用于 110kV（ SF6 才是高压主流）。",
+"隔离开关切断短路电流（绝对不能）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>设备选择校验（c913–c916）是计算小题；<span class=\"wikilink\">互感器 CT/PT</span> 是测量保护的眼睛。</p>"
+}
+],
+"hasMath": true,
+"words": 375,
+"links": []
+},
+{
+"id": "pro-74de32db",
+"library": "pro",
+"folder": "电气工程基础",
+"path": "pro-09-04_电流互感器CT.md",
+"title": "电流互感器（CT）",
+"tags": [
+"电流互感器",
+"CT",
+"变比",
+"二次开路"
+],
+"updated": "2026-11-30",
+"summary": "CT 把一次大电流按比例变换为二次标准小电流（5A/1A）供测量保护；二次侧严禁开路（开路产生数千伏高压），二次回路必须一点接地。",
+"plain": "CT 是\"电流的翻译官\"：300A 翻成 5A 给仪表看；但翻译官下岗（二次开路）时会\"发飙\"——铁芯磁通饱和感应出致命高压。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>变比：$K_i = I_{1N}/I_{2N}$（如 300/5=60） 二次电流：$I_2 = I_1/K_i$（150A → 2.5A） 误差：比差与角差（0.2/0.5/1 级）</p>",
+"pitfalls": [
+"CT 二次开路运行（最危险禁忌）。",
+"CT 与 PT 禁忌记反（CT 怕开路、PT 怕短路）。",
+"二次不接地（绝缘击穿时危及人身）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>变比计算（c920）与禁忌（c917）是固定考点；<span class=\"wikilink\">电压互感器 PT</span> 与之对偶。</p>"
+}
+],
+"hasMath": true,
+"words": 354,
+"links": []
+},
+{
+"id": "pro-5dca2efd",
+"library": "pro",
+"folder": "电气工程基础",
+"path": "pro-09-05_电压互感器PT.md",
+"title": "电压互感器（PT）",
+"tags": [
+"电压互感器",
+"PT",
+"变比",
+"二次短路"
+],
+"updated": "2026-11-30",
+"summary": "PT 把一次高电压按比例变换为二次标准电压（100V）供测量保护；二次侧严禁短路（短路电流烧绕组），必须装熔断器并一点接地。",
+"plain": "PT 是\"电压的变压器\"：110kV 翻成 100V；它本质是小容量变压器，二次短路等于变压器出口短路——瞬间烧坏。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>变比：$K_u = U_{1N}/U_{2N}$（110kV/100V=1100） 一次电压：$U_1 = U_2 \\times K_u$（100V → 110kV） 接线：Y/Y（测线电压）、V/V（测线电压，省一台）</p>",
+"pitfalls": [
+"PT 二次短路（与 CT 禁忌对偶记忆）。",
+"PT 二次熔丝与 CT 混装（PT 必须装熔断器）。",
+"三次绕组（开口三角）用途：测零序电压（接地监视）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>变比计算（c921）是送分题；<span class=\"wikilink\">电流互感器 CT</span> 对偶学习，<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pro-af015f70\">母线与电缆选择</button> 接续设备选择。</p>"
+}
+],
+"hasMath": true,
+"words": 379,
+"links": [
+{
+"t": "母线与电缆选择",
+"id": "pro-af015f70"
+}
+]
+},
+{
+"id": "pro-af015f70",
+"library": "pro",
+"folder": "电气工程基础",
+"path": "pro-09-06_母线与电缆选择.md",
+"title": "母线与电缆选择",
+"tags": [
+"母线",
+"电缆",
+"热稳定",
+"动稳定"
+],
+"updated": "2026-11-30",
+"summary": "母线/电缆按最大持续工作电流选截面（载流量），再按短路条件校验动稳定（电动力应力）与热稳定（S≥I″√t/C）。",
+"plain": "选导体两步走：平时\"扛得住负荷\"（载流量），短路时\"扛得住冲击\"（动稳定）与\"烤不坏\"（热稳定）——一套逻辑通吃所有导体。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>载流量：$I_{允许} \\ge I_{g.max}$ 热稳定：$S \\ge \\dfrac{I''\\sqrt{t}}{C}$（C：铝 143、铜 250 左右） 动稳定：母线应力 $\\sigma \\le \\sigma_{允许}$</p>",
+"pitfalls": [
+"只按载流量选，忘短路校验。",
+"C 值材料混用（铝铜不同）。",
+"动稳定不满足时只会换截面（可增大相间距离/减小跨距）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>热稳定截面计算（c924）是固定小题；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pro-86f7e2ec\">断路器与隔离开关</button> 的选择校验同理。</p>"
+}
+],
+"hasMath": true,
+"words": 349,
+"links": [
+{
+"t": "断路器与隔离开关",
+"id": "pro-86f7e2ec"
+}
+]
+},
+{
+"id": "pro-ad3dc638",
+"library": "pro",
+"folder": "电气工程基础",
+"path": "pro-09-07_继电保护四性.md",
+"title": "继电保护四性",
+"tags": [
+"继电保护",
+"四性",
+"主保护",
+"后备保护"
+],
+"updated": "2026-11-30",
+"summary": "继电保护四性：选择性（只切故障元件）、速动性（快速切除）、灵敏性（最小故障也能反应）、可靠性（不误动不拒动）；配置分主保护与后备保护。",
+"plain": "四性是保护的\"职业操守\"：打得准（选择）、打得快（速动）、看得见小贼（灵敏）、关键时刻不掉链子（可靠）——四者矛盾时靠整定与阶梯配合平衡。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>灵敏系数：$K_{sen} = I_{d.min}/I_{dz}$（≥1.3 近后备） 主保护：速断/差动/瓦斯（快速）；后备：过电流（兜底） 远后备：下级拒动时上级动作；近后备：本元件主保护拒动时动作</p>",
+"pitfalls": [
+"四性内容记不全（选择/速动/灵敏/可靠）。",
+"灵敏度用最大短路电流校验（应用最小两相短路电流）。",
+"主保护与后备保护动作速度记反。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>四性概念（c926–c928）是判断题常客；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pro-e8ae049e\">三段式电流保护</button> 是四性的工程实现。</p>"
+}
+],
+"hasMath": true,
+"words": 369,
+"links": [
+{
+"t": "三段式电流保护",
+"id": "pro-e8ae049e"
+}
+]
+},
+{
+"id": "pro-e8ae049e",
+"library": "pro",
+"folder": "电气工程基础",
+"path": "pro-09-08_三段式电流保护.md",
+"title": "三段式电流保护",
+"tags": [
+"三段式",
+"速断",
+"过电流",
+"整定"
+],
+"updated": "2026-11-30",
+"summary": "I 段速断（0s，躲末端最大短路，保线路一部分）、II 段限时速断（0.5s，与下级 I 段配合，保全线）、III 段定时限过电流（1.0s，躲最大负荷，作后备）。",
+"plain": "三段式是\"三道防线\"：I 段快但短视（只保前段），II 段稍慢保全程，III 段最慢管兜底——电流一段比一段小、时限一段比一段长，阶梯保证选择性。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>I 段：$I_{dz}=K_k \\times I_{d.max}$（末端最大三相短路，Kk=1.2~1.3） III 段：$I_{dz}=\\dfrac{K_k K_{zq}}{K_f} I_{fh.max}$ 时限：I 段 0s → II 段 +0.5s → III 段再 +0.5s（阶梯）</p>",
+"pitfalls": [
+"I 段能保护线路全长（只能保一部分，否则越级）。",
+"III 段按短路电流整定（按最大负荷电流）。",
+"时限阶梯方向记反（越近电源时限越长）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>整定计算（c930–c934）年年考；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pro-e14a0687\">变压器保护配置</button> 是元件保护的另一套体系。</p>"
+}
+],
+"hasMath": true,
+"words": 436,
+"links": [
+{
+"t": "变压器保护配置",
+"id": "pro-e14a0687"
+}
+]
+},
+{
+"id": "pro-e14a0687",
+"library": "pro",
+"folder": "电气工程基础",
+"path": "pro-09-09_变压器保护配置.md",
+"title": "变压器保护配置",
+"tags": [
+"变压器保护",
+"瓦斯保护",
+"差动保护"
+],
+"updated": "2026-11-30",
+"summary": "油浸变压器：瓦斯保护（本体内部故障主保护）、纵差动（绕组及引出线主保护）、过电流（外部短路后备）、温度/压力（过热与油位异常）。",
+"plain": "变压器保护是\"内外兼修\"：肚子里出事（瓦斯）靠气体继电器，电气回路出事（差动）靠两侧 CT 比较，外面受牵连（过电流）由后备兜底。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>瓦斯：轻瓦斯发信号、重瓦斯跳闸 差动：区内故障差流≠0 动作；区外与正常差流=0 不动作 过电流：外部相间短路后备</p>",
+"pitfalls": [
+"瓦斯保护用于外部故障（只反应油箱内部）。",
+"差动保护能保护油箱内部全部故障（与瓦斯互补：差动对轻微匝间短路不灵敏）。",
+"差动动作一定是变压器内部故障（也可能 CT 回路问题）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>保护配置（c935–c938）是固定考点；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pro-e8ae049e\">三段式电流保护</button> 是线路保护的对应体系。</p>"
+}
+],
+"hasMath": false,
+"words": 345,
+"links": [
+{
+"t": "三段式电流保护",
+"id": "pro-e8ae049e"
+}
+]
+},
+{
+"id": "pro-117df442",
+"library": "pro",
+"folder": "电气工程基础",
+"path": "pro-09-10_自动重合闸与备自投.md",
+"title": "自动重合闸与备自投",
+"tags": [
+"重合闸",
+"备自投",
+"自动装置"
+],
+"updated": "2026-11-30",
+"summary": "自动重合闸：瞬时性故障跳闸后自动重合恢复供电（架空线 60–90% 故障为瞬时性）；备自投：工作电源失电确认无故障后自动投入备用电源。",
+"plain": "重合闸是\"摔倒了再爬起来试试\"（雷劈一下多数能自愈），备自投是\"正班长倒了自己上岗\"（备用电源无缝接班）——都是供电可靠性的自动卫士。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>重合闸：瞬时故障 → 跳闸 → 灭弧 → 自动重合；永久故障 → 再跳不再合 备自投条件：工作电源失压 + 母线无故障 + 备用电源有压</p>",
+"pitfalls": [
+"重合闸用于电缆线路（电缆故障多为永久性，不宜重合）。",
+"永久故障也反复重合（重合一次不成功即闭锁）。",
+"备自投在故障未隔离时投入（会扩大事故）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>重合闸与备自投（c939、c940）是概念判断题；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pro-ad3dc638\">继电保护四性</button> 是其配合基础。</p>"
+}
+],
+"hasMath": false,
+"words": 346,
+"links": [
+{
+"t": "继电保护四性",
+"id": "pro-ad3dc638"
+}
+]
+},
+{
+"id": "pro-9dccea63",
+"library": "pro",
+"folder": "电气工程基础",
+"path": "pro-09-11_避雷针保护范围.md",
+"title": "避雷针保护范围与避雷器",
+"tags": [
+"避雷针",
+"保护范围",
+"折线法",
+"避雷器"
+],
+"updated": "2026-11-30",
+"summary": "避雷针\"引雷入地\"保护设备：折线法保护半径 rx=(h−hx)p（h≤30m 时 p=1）；氧化锌避雷器（MOA）无间隙、残压低，是过电压保护主流。",
+"plain": "避雷针是\"替死鬼\"：站得高引雷上身，把雷电流导入大地；避雷器是\"泄压阀\"：电压一旦越限就导通泄流，把设备电压钳在安全线内。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>折线法（h≤30m）：$r_x = (h - h_x) \\cdot p$（p=1） 反推针高：$h = h_x + r_x/p$ MOA：正常高阻（μA 级）、过压导通泄流</p>",
+"pitfalls": [
+"折线法与滚球法混用（折线法用于发电厂/变电所针，滚球法用于建筑物 Gpd 5）。",
+"避雷针保护半径当常数（随被保护高度 hx 变化）。",
+"避雷器与避雷针功能混（一个防直击、一个防过电压侵入）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>保护范围计算（c945、c946）是固定小题；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pro-58475437\">接地方式与接地电阻</button> 是防雷的泄流通道。</p>"
+}
+],
+"hasMath": true,
+"words": 388,
+"links": [
+{
+"t": "接地方式与接地电阻",
+"id": "pro-58475437"
+}
+]
+},
+{
+"id": "pro-58475437",
+"library": "pro",
+"folder": "电气工程基础",
+"path": "pro-09-12_接地方式与接地电阻.md",
+"title": "接地方式与接地电阻",
+"tags": [
+"接地",
+"接地电阻",
+"跨步电压"
+],
+"updated": "2026-11-30",
+"summary": "接地分工作接地（中性点）、保护接地（外壳防触电）、防雷接地（泄雷电流）；接地电阻限值：大电流系统 ≤0.5Ω、小电流/低压系统 ≤4Ω、独立避雷针 ≤10Ω。",
+"plain": "接地是电力系统的\"安全出口\"：工作接地稳电压、保护接地防触电、防雷接地泄天雷——接地电阻越小，故障时接触电压与跨步电压越低。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>接地电阻限值：大电流系统 $R \\le 0.5\\Omega$；小电流系统 $R \\le 4\\Omega$；避雷针 $R \\le 10\\Omega$ 跨步电压：0.8m 步距电位差，降低 R 与敷设均压带可改善</p>",
+"pitfalls": [
+"三类接地限值记混（0.5/4/10）。",
+"保护接地与保护接零（TN 系统）混为一谈（Gpd 4 深化）。",
+"跨步电压靠绝缘鞋解决（根本措施是降接地电阻+均压）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>接地电阻限值（c949、c950）是固定考点；<span class=\"wikilink\">避雷针保护范围</span> 与 Pro-4 接地电阻计算是前后呼应。</p>"
+}
+],
+"hasMath": true,
+"words": 403,
+"links": []
+},
+{
+"id": "gpd-8fcedbd8",
+"library": "gpd",
+"folder": "负荷计算",
+"path": "gpd-01-01_负荷分级与供电要求.md",
+"title": "负荷分级与供电要求",
+"tags": [
+"负荷分级",
+"一级负荷",
+"双电源",
+"应急电源"
+],
+"updated": "2026-11-30",
+"summary": "按中断供电损失分三级：一级（人身伤亡/重大损失）需 两个独立电源 （特别重要负荷再加 应急电源 ）；二级需 双回路 ；三级无特殊要求。",
+"plain": "负荷分级是\"停电后果的定价\"：一级停电出人命（双独立电源+应急电源兜底），二级停电损失大（双回路），三级停电无所谓（单回路）——分级决定电源配置等级。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>一级：双重电源（独立）+特别重要者加应急电源（柴发/UPS/EPS） 二级：双回路（可同电源不同母线） 典型一级负荷：手术室、消防、应急照明、数据中心核心</p>",
+"pitfalls": [
+"\"双独立电源\"与\"双回路\"混（独立电源来自不同变电站）。",
+"特别重要负荷只配双电源（还需应急电源）。",
+"消防负荷平时计入正常负荷（平时不计、火灾另算）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>负荷分级（a101–a105）是供配电第一概念；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"gpd-12b581af\">需要系数法</button> 是负荷计算的主方法。</p>"
+}
+],
+"hasMath": false,
+"words": 368,
+"links": [
+{
+"t": "需要系数法",
+"id": "gpd-12b581af"
+}
+]
+},
+{
+"id": "gpd-ea5db0c3",
+"library": "gpd",
+"folder": "负荷计算",
+"path": "gpd-01-02_设备功率（工作制）.md",
+"title": "设备功率（工作制换算）",
+"tags": [
+"设备功率",
+"暂载率",
+"周期工作制",
+"电焊机"
+],
+"updated": "2026-11-30",
+"summary": "连续工作制 Pe=铭牌额定功率；周期工作制换算到基准暂载率（Pe=Pr√(JC/25%)）；电焊机换算到 100% 暂载率（Pe=Sr√JC·cosφ）；季节性负荷取大者、备用与消防不计入。",
+"plain": "设备功率是\"统一口径\"：周期工作的电机（起重机）铭牌功率随暂载率变化，要统一折算到基准值才能比较；电焊机按 100% 暂载率折算——口径统一后才能用需要系数法。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>周期工作制：$P_e=P_r\\sqrt{\\frac{JC}{25\\%}}$ 电焊机：$P_e=S_r\\sqrt{JC}\\cdot\\cos\\varphi$（100% 暂载率） 统计规则：季节性取大者、备用不计、消防平时不计</p>",
+"pitfalls": [
+"周期工作制直接用铭牌功率（需换算）。",
+"备用设备全部计入（不计入）。",
+"采暖与制冷同时计入（取大者）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>设备功率换算（a107–a110）是需要系数法的输入；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"gpd-12b581af\">需要系数法</button> 用 Pe 求计算负荷。</p>"
+}
+],
+"hasMath": true,
+"words": 411,
+"links": [
+{
+"t": "需要系数法",
+"id": "gpd-12b581af"
+}
+]
+},
+{
+"id": "gpd-12b581af",
+"library": "gpd",
+"folder": "负荷计算",
+"path": "gpd-01-03_需要系数法.md",
+"title": "需要系数法",
+"tags": [
+"需要系数法",
+"计算负荷",
+"tanφ"
+],
+"updated": "2026-11-30",
+"summary": "Pjs=Kd×Pe（计算有功=需要系数×设备功率），再按 Qjs=Pjs·tanφ、Sjs=√(P²+Q²)、Ijs=Sjs/(√3U) 全链条计算——供配电最常用的负荷计算方法。",
+"plain": "需要系数是\"打折系数\"：设备不会全开（同时率）、开了不会满载（负荷率）——Pjs=Kd·Pe 就是给铭牌总和打个折，再打出一串 P/Q/S/I。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>$P_{js}=K_d\\times P_e$ $Q_{js}=P_{js}\\times\\tan\\varphi$（cosφ=0.8→tanφ=0.75） $S_{js}=\\sqrt{P_{js}^2+Q_{js}^2}$；$I_{js}=\\frac{S_{js}}{\\sqrt{3}U}$</p>",
+"pitfalls": [
+"Kd 当成功率因数（是两回事）。",
+"tanφ 查错（0.8→0.75、0.7→1.02）。",
+"计算电流忘除 √3（I=S/(√3U)）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>需要系数法（a112–a117）是案例第一高频公式；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"gpd-f49e9abe\">同时系数</button> 处理多组汇总。</p>"
+}
+],
+"hasMath": true,
+"words": 432,
+"links": [
+{
+"t": "同时系数",
+"id": "gpd-f49e9abe"
+}
+]
+},
+{
+"id": "gpd-f49e9abe",
+"library": "gpd",
+"folder": "负荷计算",
+"path": "gpd-01-04_同时系数.md",
+"title": "同时系数",
+"tags": [
+"同时系数",
+"干线负荷",
+"逐级汇总"
+],
+"updated": "2026-11-30",
+"summary": "各设备组最大负荷不同时出现，配电干线/变电站计算负荷=各组计算负荷之和×同时系数 KΣ（0.8 0.95，级数越多越小）。",
+"plain": "同时系数是\"高峰错开\"的折减：照明晚高峰、动力白天高峰，总峰值小于各组峰值之和——每过一级配电就再乘一次 KΣ。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>干线：$P=K_{\\Sigma p}\\times\\sum P_{js}$；$Q=K_{\\Sigma q}\\times\\sum Q_{js}$ 流程：设备功率→设备组 Pjs（×Kd）→干线（×KΣp）→变电站（再×KΣp）</p>",
+"pitfalls": [
+"直接各组相加不乘 KΣ（结果偏大）。",
+"KΣ 与 Kd 混用（Kd 在设备组内、KΣ 在组间）。",
+"无功忘乘 KΣq（有功无功分别乘）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>同时系数（a118–a121）完成需要系数法的汇总环节；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"gpd-bc631a80\">利用系数法</button> 是另一条精确路线。</p>"
+}
+],
+"hasMath": true,
+"words": 363,
+"links": [
+{
+"t": "利用系数法",
+"id": "gpd-bc631a80"
+}
+]
+},
+{
+"id": "gpd-bc631a80",
+"library": "gpd",
+"folder": "负荷计算",
+"path": "gpd-01-05_利用系数法.md",
+"title": "利用系数法",
+"tags": [
+"利用系数",
+"平均负荷",
+"有效台数",
+"最大系数"
+],
+"updated": "2026-11-30",
+"summary": "Pav=Ku×Pe（平均负荷）→ 有效台数 nex=(ΣPe)²/ΣPe² → 最大系数 Km（查表，与 nex、Ku 有关）→ Pmax=Km×Pav——比需要系数法更精确的负荷计算方法。",
+"plain": "利用系数法分两步走：先算\"平时用多少\"（平均负荷），再乘\"波动系数\"（Km）推最大——台数越少波动越大（Km 越大），所以用有效台数刻画。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>$P_{av}=K_u\\times P_e$；$Q_{av}=P_{av}\\tan\\varphi$ $n_{ex}=\\frac{(\\sum P_e)^2}{\\sum P_e^2}$ $P_{max}=K_m\\times P_{av}$（Km 查表，nex 小 Ku 小则 Km 大）</p>",
+"pitfalls": [
+"Km 直接取 1（查表随 nex 与 Ku 变）。",
+"有效台数当成实际台数（容量不等需折算）。",
+"利用系数法与需要系数法混用同一系数（Ku≠Kd）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>利用系数法（a123–a128）是大容量精确计算的路线；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"gpd-12b581af\">需要系数法</button> 是简便路线。</p>"
+}
+],
+"hasMath": true,
+"words": 440,
+"links": [
+{
+"t": "需要系数法",
+"id": "gpd-12b581af"
+}
+]
+},
+{
+"id": "gpd-7d0599a7",
+"library": "gpd",
+"folder": "负荷计算",
+"path": "gpd-01-06_单相负荷换算.md",
+"title": "单相负荷换算",
+"tags": [
+"单相负荷",
+"等效三相",
+"相电压",
+"线电压"
+],
+"updated": "2026-11-30",
+"summary": "单相负荷<15% 可直接按三相计；超过时需换算：接相电压（220V）的等效三相=3×最大相负荷；接线电压（380V）的等效三相=√3×最大设备负荷。",
+"plain": "单相负荷多了会造成三相不平衡，要折算成\"等效三相\"：接 220V 的按最大相放大 3 倍，接 380V 的按最大设备放大 √3 倍——超过 15% 才需要折算。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>判据：单相负荷占比 &lt;15% 直接按三相计 相电压接入：$P_{e三相}=3\\times P_{e.max相}$ 线电压接入：$P_{e三相}=\\sqrt{3}\\times P_{e.max}$</p>",
+"pitfalls": [
+"任何单相负荷都换算（<15% 不用）。",
+"相电压与线电压换算公式混（3 倍 vs √3 倍）。",
+"各相不均匀分配（应尽量均匀分配到三相）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>单相负荷换算（a129–a131）是需要系数法的补充；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"gpd-73397329\">尖峰电流</button> 处理起动冲击。</p>"
+}
+],
+"hasMath": true,
+"words": 385,
+"links": [
+{
+"t": "尖峰电流",
+"id": "gpd-73397329"
+}
+]
+},
+{
+"id": "gpd-73397329",
+"library": "gpd",
+"folder": "负荷计算",
+"path": "gpd-01-07_尖峰电流.md",
+"title": "尖峰电流",
+"tags": [
+"尖峰电流",
+"起动电流",
+"电压波动"
+],
+"updated": "2026-11-30",
+"summary": "尖峰电流是设备起动瞬间的最大电流：单台 Ipk=Kq·IN（直接起动 4 7 倍）；多台 Ipk=Kq·IN.max+KΣ×IN(n−1)——用于校验母线电压波动与保护电器躲起动。",
+"plain": "电机起动像\"汽车弹射起步\"：瞬间吃掉 6 倍额定电流，把母线电压拉低——尖峰电流就是校验\"这一脚油门会不会让其他设备熄火\"的指标。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>单台：$I_{pk}=K_q\\times I_N$（Kq=4~7） 多台：$I_{pk}=K_q I_{N.max}+K_{\\Sigma}\\times I_N(n-1)$（最大一台起动+其余额定×同时系数）</p>",
+"pitfalls": [
+"尖峰电流用于选导线截面（计算负荷才选导线，尖峰校验波动）。",
+"多台同时起动（按最大一台起动+其余额定）。",
+"保护整定不躲起动电流（会误动）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>尖峰电流（a133–a135）是校验类考点；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"gpd-e4f10771\">单位指标法与计算负荷</button> 回到正常负荷。</p>"
+}
+],
+"hasMath": true,
+"words": 392,
+"links": [
+{
+"t": "单位指标法与计算负荷",
+"id": "gpd-e4f10771"
+}
+]
+},
+{
+"id": "gpd-e4f10771",
+"library": "gpd",
+"folder": "负荷计算",
+"path": "gpd-01-08_单位指标法与计算负荷.md",
+"title": "单位指标法与计算负荷",
+"tags": [
+"单位指标法",
+"计算负荷",
+"变压器选择"
+],
+"updated": "2026-11-30",
+"summary": "单位指标法用单位面积/产品负荷指标估算（方案/初设阶段）；计算负荷=30 分钟最大平均负荷，是选择变压器、导线、保护电器的基准。",
+"plain": "单位指标法是\"毛估\"（方案阶段没清单，按面积×指标估）；计算负荷是\"定盘星\"（30 分钟最大平均负荷）——变压器、导线、开关都按它选。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>估算：$P=指标\\times面积$（车间 0.1kW/m²、住宅 30~50W/m²） 计算负荷：30min 最大平均负荷 → Sjs → 变压器（负载率 70~85%）</p>",
+"pitfalls": [
+"单位指标法用于施工图精确计算（只能估算）。",
+"计算负荷=铭牌相加（要乘需要系数）。",
+"变压器按计算负荷满载选（留负载率 70 85%）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>单位指标法（a136–a137）与计算负荷概念（a138–a140）收束负荷计算单元；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"gpd-8fcedbd8\">负荷分级与供电要求</button> 决定电源配置。</p>"
+}
+],
+"hasMath": true,
+"words": 376,
+"links": [
+{
+"t": "负荷分级与供电要求",
+"id": "gpd-8fcedbd8"
+}
+]
+},
+{
+"id": "gpd-d4a6cb6d",
+"library": "gpd",
+"folder": "短路计算",
+"path": "gpd-02-01_短路计算基准与归算.md",
+"title": "短路计算基准与归算",
+"tags": [
+"基准容量",
+"基准电压",
+"标么值",
+"阻抗归算"
+],
+"updated": "2026-11-30",
+"summary": "SB=100MVA、UB=各级平均额定电压（10.5/115/0.4kV）；系统电抗 X s=SB/Ssc；变压器 X T=Uk%/100×(SB/SN)；线路 X =X/ZB——所有参数统一到同一基准才能相加。",
+"plain": "归算是\"统一货币\"：系统给短路容量（取倒数）、变压器给 Uk%（乘容量比）、线路给欧姆（除基准阻抗 ZB=UB²/SB）——三种来路换成标么值后串联直接加。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>$X_s^*=\\dfrac{S_B}{S_{sc}}$；$X_T^*=\\dfrac{U_k\\%}{100}\\times\\dfrac{S_B}{S_N}$；$X^*=\\dfrac{X}{Z_B}$（$Z_B=\\dfrac{U_B^2}{S_B}$） 基准电压：UB=平均额定电压（10→10.5、110→115、0.38→0.4kV）</p>",
+"pitfalls": [
+"UB 取设备额定电压（应取平均额定电压）。",
+"变压器 X T 忘乘 SB/SN（基准容量变换）。",
+"不同基准的参数直接相加。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p><span class=\"wikilink\">三相短路电流（标么值）</span> 以归算为前提；<span class=\"wikilink\">变压器阻抗电压</span> 是核心参数。</p>"
+}
+],
+"hasMath": true,
+"words": 470,
+"links": []
+},
+{
+"id": "gpd-057e7275",
+"library": "gpd",
+"folder": "短路计算",
+"path": "gpd-02-02_三相短路电流（标么值）.md",
+"title": "三相短路电流（标么值法）",
+"tags": [
+"标么值法",
+"三相短路",
+"短路容量"
+],
+"updated": "2026-11-30",
+"summary": "无限大系统高压短路四步：归算→X Σ 求和→I″ =1/X Σ→I″=I″ ×IB；短路容量 Ssc=SB/X Σ=√3·UN·I″，反映母线强弱。",
+"plain": "标么值法是\"倒数游戏\"：总电抗标么值取倒数就是短路电流标么值，乘基准电流还原——X Σ 越小（离电源越近）短路电流越大。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>$I''_*=\\dfrac{1}{X^*_{\\Sigma}}$；$I''=I''_*\\times I_B$（$I_B=\\dfrac{S_B}{\\sqrt{3}U_B}$） $S_{sc}=\\dfrac{S_B}{X^*_{\\Sigma}}=\\sqrt{3}U_NI''$ 周期分量：无限大系统不衰减</p>",
+"pitfalls": [
+"I″ 乘基准电压（应乘基准电流）。",
+"网络化简时并联电抗忘减半（两台变压器并联）。",
+"短路容量与短路电流混（Ssc=√3·UN·I″）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>四步连环（b107–b114）是案例标准流程；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"pro-ea587881\">冲击电流与短路容量</button> 是后续校验。</p>"
+}
+],
+"hasMath": true,
+"words": 414,
+"links": [
+{
+"t": "冲击电流与短路容量",
+"id": "pro-ea587881"
+}
+]
+},
+{
+"id": "gpd-f478133b",
+"library": "gpd",
+"folder": "短路计算",
+"path": "gpd-02-03_冲击电流与短路容量.md",
+"title": "冲击电流与短路容量",
+"tags": [
+"冲击电流",
+"冲击系数",
+"短路容量"
+],
+"updated": "2026-11-30",
+"summary": "冲击电流 ich=√2·Kch·I″（高压 Kch=1.8→2.55I″、低压 Kch=1.3→1.84I″），短路后 0.01s 最大瞬时值，用于动稳定校验；全电流最大有效值 Ich=1.52I″。",
+"plain": "冲击电流是短路电流的\"浪尖\"：直流分量叠加把第一个峰推高——高压推 2.55 倍、低压推 1.84 倍（低压电阻大、直流衰减快）。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>$ich=\\sqrt{2}K_{ch}I''$：高压 2.55I″、低压 1.84I″ 全电流最大有效值：$I_{ch}=1.52I''$ 动稳定：设备峰值耐受 ≥ ich</p>",
+"pitfalls": [
+"高低压冲击系数混（1.8 vs 1.3）。",
+"动稳定用 I″（应用 ich 峰值）。",
+"热稳定用 ich（应用 I″²t）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p><span class=\"wikilink\">动稳定校验</span> 用 ich、<span class=\"wikilink\">热稳定校验</span> 用 I″²t——两个校验两套量。</p>"
+}
+],
+"hasMath": true,
+"words": 376,
+"links": []
+},
+{
+"id": "gpd-a074c07b",
+"library": "gpd",
+"folder": "短路计算",
+"path": "gpd-02-04_低压短路计算.md",
+"title": "低压短路计算（有名值法）",
+"tags": [
+"低压短路",
+"有名值法",
+"变压器阻抗"
+],
+"updated": "2026-11-30",
+"summary": "低压（0.4kV）短路用有名值：变压器阻抗 ZT=Uk%/100×U2²/SN（mΩ），系统阻抗 Zs=U2²/Ssc，I″=U2/(√3×ZΣ)——精确计算应计入高压系统阻抗。",
+"plain": "低压短路是\"欧姆定律直球\"：变压器阻抗（6.4mΩ/1000kVA@Uk4%）加系统阻抗（0.8mΩ/200MVA），相电压除以总阻抗就是短路电流——全部用 mΩ 和 kA 说话。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>$Z_T=\\dfrac{U_k\\%}{100}\\times\\dfrac{U_2^2}{S_N}$；$Z_s=\\dfrac{U_2^2}{S_{sc}}$ $I''=\\dfrac{U_2}{\\sqrt{3}\\times(Z_s+Z_T)}$ 低压冲击：ich=1.84I″；短路容量：Ssc=√3·U2·I″</p>",
+"pitfalls": [
+"忽略系统阻抗（精确计算应计入 Zs）。",
+"单位混乱（mΩ、kA、kV 配套使用）。",
+"低压也用 Kch=1.8（低压 Kch=1.3）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>低压短路（b122–b127）是供配电案例常客；<span class=\"wikilink\">最小短路电流</span> 用两相/单相值校验灵敏度。</p>"
+}
+],
+"hasMath": true,
+"words": 474,
+"links": []
+},
+{
+"id": "gpd-118f6899",
+"library": "gpd",
+"folder": "短路计算",
+"path": "gpd-02-05_最小短路电流.md",
+"title": "最小短路电流与灵敏度校验",
+"tags": [
+"最小短路电流",
+"两相短路",
+"灵敏度校验"
+],
+"updated": "2026-11-30",
+"summary": "两相短路电流 I(2)=0.866I(3)（无零序）；保护灵敏度用 最小运行方式 （系统最弱）下的两相短路电流校验：Ksen=I(2)min/Idz≥1.3——最不利情况也要能动作。",
+"plain": "\"最大\"与\"最小\"一对用途：断路器开断按 最大 短路电流选（扛得住），保护灵敏度按 最小 短路电流校验（叫得应）——方向相反别记混。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>$I^{(2)}=\\dfrac{\\sqrt{3}}{2}I^{(3)}=0.866I^{(3)}$ 灵敏度：$K_{sen}=\\dfrac{I^{(2)}_{min}}{I_{dz}}\\ge1.3$ 单相接地（TN）：I=相电压/相零回路阻抗</p>",
+"pitfalls": [
+"灵敏度用最大方式三相电流（应用最小方式两相）。",
+"两相短路当成三相（0.866 倍）。",
+"最小运行方式理解反（系统最弱、阻抗最大时）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p><span class=\"wikilink\">三相短路电流（标么值）</span> 求最大、本卡求最小——短路计算的一体两面。</p>"
+}
+],
+"hasMath": true,
+"words": 410,
+"links": []
+},
+{
+"id": "gpd-6c6848bc",
+"library": "gpd",
+"folder": "短路计算",
+"path": "gpd-02-06_动稳定与热稳定校验.md",
+"title": "动稳定与热稳定校验",
+"tags": [
+"动稳定",
+"热稳定",
+"设备校验",
+"截面选择"
+],
+"updated": "2026-11-30",
+"summary": "动稳定：设备峰值耐受 ≥ ich（电动力∝i²）；热稳定：设备 Ith²·t ≥ I″²·t（发热∝I²t）；导体最小截面 S≥I″√t/C（C：铝 143、铜 250）。",
+"plain": "短路对设备双重打击：动稳定看\"浪尖\"（ich 会不会把它掰弯），热稳定看\"总量\"（I″²t 会不会把它烤化）——导体截面由热稳定公式 S≥I″√t/C 直接算出。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>动稳定：$i_{es}\\ge ich$（2.55I″ 或 1.84I″） 热稳定：$I_{th}^2 t\\ge I''^2 t$；截面：$S\\ge\\dfrac{I''\\sqrt{t}}{C}$ 母线：弯曲应力 σ≤允许应力（增大相间距离/减小跨距改善）</p>",
+"pitfalls": [
+"动稳定用 I″、热稳定用 ich（张冠李戴）。",
+"C 值材料混用（铝 143、铜 250）。",
+"只按载流量选导体（忘短路校验）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>校验是短路计算的落脚点（b132–b137）；<span class=\"wikilink\">低压短路计算</span> 与 <span class=\"wikilink\">三相短路电流（标么值）</span> 提供 I″ 与 ich。</p>"
+}
+],
+"hasMath": true,
+"words": 440,
+"links": []
+},
+{
+"id": "gpd-13f4c7b3",
+"library": "gpd",
+"folder": "变配电",
+"path": "gpd-03-01_供配电系统与电源.md",
+"title": "供配电系统与电源",
+"tags": [
+"供配电系统",
+"电源配置",
+"应急电源",
+"电压等级"
+],
+"updated": "2026-11-30",
+"summary": "供配电系统=总降压变电所→配电线路→车间变电所→用电设备；中小负荷 10kV 进线、0.4kV 配电；一级负荷双重电源，应急电源按允许中断时间选（UPS 毫秒/EPS 秒/柴发分钟）。",
+"plain": "供配电是\"分级降压、逐级配送\"：10kV 进来、0.4kV 到户；应急电源看\"能停多久\"——数据中心要 UPS（不能停）、应急照明用 EPS（停几秒没事）、大容量长时间用柴发。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>系统：电源→总降压（35/10kV）→配电→车间变电所（10/0.4kV） 应急电源：UPS（ms 级）/EPS（s 级）/柴油发电机（min 级） 变压器额定电流：$I_N=\\frac{S_N}{\\sqrt{3}U}$（1000kVA/0.4kV→1443A）</p>",
+"pitfalls": [
+"一级负荷用双回路（要双重独立电源）。",
+"UPS 与 EPS 混用（UPS 不间断、EPS 应急照明）。",
+"变压器电流忘除 √3。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p><button class=\"wlbtn\" data-action=\"open-node\" data-id=\"gpd-8fcedbd8\">负荷分级与供电要求</button> 决定电源配置；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"gpd-87bf2458\">变配电所所址与布置</button> 是落地环节。</p>"
+}
+],
+"hasMath": true,
+"words": 438,
+"links": [
+{
+"t": "变配电所所址与布置",
+"id": "gpd-87bf2458"
+},
+{
+"t": "负荷分级与供电要求",
+"id": "gpd-8fcedbd8"
+}
+]
+},
+{
+"id": "gpd-87bf2458",
+"library": "gpd",
+"folder": "变配电",
+"path": "gpd-03-02_变配电所所址与布置.md",
+"title": "变配电所所址与布置",
+"tags": [
+"所址选择",
+"箱式变电站",
+"变压器室",
+"防火"
+],
+"updated": "2026-11-30",
+"summary": "所址靠近负荷中心、进出线方便、地势高不积水；型式分独立式/附设式/箱式；变压器室要通风散热、油浸变压器设储油池、配电室长 7m 设两个出口。",
+"plain": "选所址是\"选址买房\"：离负荷近（省线损）、进出线顺、不积水；变压器室是\"设备的家\"：要散热（通风）、防火灾（储油池）、留逃生口（长 7m 两个出口）。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>所址：负荷中心+进出线方便+不积水+远离污秽 型式：独立式/附设式/箱式（预制快装） 布置：变压器室通风、油浸设储油池、配电室&gt;7m 两个出口</p>",
+"pitfalls": [
+"油浸变压器装建筑物内（应干式）。",
+"配电室出口只设一个（ 7m 要两个）。",
+"变压器室密闭不通风（要散热）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>所址布置（c108–c115）是 GB 50053 核心条文；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"gpd-30af9717\">变压器容量台数选择</button> 是设备配置。</p>"
+}
+],
+"hasMath": false,
+"words": 350,
+"links": [
+{
+"t": "变压器容量台数选择",
+"id": "gpd-30af9717"
+}
+]
+},
+{
+"id": "gpd-30af9717",
+"library": "gpd",
+"folder": "变配电",
+"path": "gpd-03-03_变压器容量台数选择.md",
+"title": "变压器容量台数选择",
+"tags": [
+"变压器",
+"负载率",
+"台数",
+"干式油浸"
+],
+"updated": "2026-11-30",
+"summary": "负载率宜 70 85%（经济+过载裕度）；一、二级负荷宜两台及以上（故障一台带全部一二级负荷，油浸允许 1.3 倍短时过载）；建筑内选干式、独立所可选油浸。",
+"plain": "变压器选型三件事：带多少（负载率 70 85%，别满载）、带几台（一二级负荷两台互为备用）、选什么型（楼内干式、独立油浸）——两台配置正常各带一半、故障一台顶上去。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>负载率：$\\beta=\\frac{S_{js}}{S_N}=70\\sim85\\%$ 两台配置：正常各带约一半；故障一台短时过载（1.3 倍）带全部一二级负荷 Dyn11：抑制三次谐波、承受不平衡负荷（民用首选组别）</p>",
+"pitfalls": [
+"变压器长期满载运行（老化加速）。",
+"一二级负荷只装一台（必须两台及以上）。",
+"楼内装油浸变压器（应干式）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>容量台数（c116–c122）是案例常客；<span class=\"wikilink\">并联运行条件</span> 是两台变压器的技术门槛。</p>"
+}
+],
+"hasMath": true,
+"words": 391,
+"links": []
+},
+{
+"id": "gpd-949fa0d1",
+"library": "gpd",
+"folder": "变配电",
+"path": "gpd-03-04_配电接线与无功补偿.md",
+"title": "配电接线与无功补偿",
+"tags": [
+"放射式",
+"树干式",
+"环式",
+"无功补偿"
+],
+"updated": "2026-11-30",
+"summary": "配电接线三方式：放射式（一一对应，可靠投资大）、树干式（一串多，省投资可靠性低）、环式（闭环设计开环运行）；补偿容量 Qc=P(tanφ1−tanφ2)，分 3 组左右阶梯投切。",
+"plain": "放射式像\"专线直达\"（一户一线，停电互不影响但费线）；树干式像\"公交车\"（一线串多户，省钱但一坏一片）；环式像\"环形公交\"（闭环备用，开环运行）。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>接线：放射式（重要负荷）/树干式（一般）/环式（兼顾） 补偿：$Q_c=P(\\tan\\varphi_1-\\tan\\varphi_2)$（0.7→0.95：tanφ 1.02→0.33） 分组：分 3 组左右阶梯投切</p>",
+"pitfalls": [
+"树干式用于一级负荷（可靠性不够）。",
+"环式闭环长期运行（一般开环运行）。",
+"补偿不分组（无法随负荷调节）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>接线方式（c126–c128）与补偿（c129、c130）是 GB 50052 应用；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"gpd-30af9717\">变压器容量台数选择</button> 是上游决策。</p>"
+}
+],
+"hasMath": true,
+"words": 412,
+"links": [
+{
+"t": "变压器容量台数选择",
+"id": "gpd-30af9717"
+}
+]
+},
+{
+"id": "gpd-efd88c7b",
+"library": "gpd",
+"folder": "低压配电",
+"path": "gpd-04-01_低压配电与导体选择.md",
+"title": "低压配电与导体选择",
+"tags": [
+"导体选择",
+"载流量",
+"电压降",
+"N线"
+],
+"updated": "2026-11-30",
+"summary": "低压配电级数以三级为宜；导体按载流量选（≥Ijs）再校验电压降（≤5%）与热稳定；载流量按敷设方式修正；N 线平衡时与相线同截面、三次谐波大时加大。",
+"plain": "选导体三步走：载流量够不够（发热）→电压降超不超（末端能不能用）→短路扛不扛（热稳定）；N 线平时清闲（平衡电流小），三次谐波来了会\"超载\"（叠加 3 倍）要加粗。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>电压降：一般 ≤5%（照明更严） 载流量修正：埋地&gt;空气中&gt;穿管/桥架密集 N 线：平衡时=相线截面；三次谐波大时加大</p>",
+"pitfalls": [
+"只按载流量选（忘电压降校验）。",
+"敷设方式不修正载流量（桥架密集要降容）。",
+"N 线永远比相线细（谐波大时要加粗）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>导体选择（d102–d106）是 GB 50054 基础；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"gpd-a4168883\">过电流保护与选择性</button> 是保护配置。</p>"
+}
+],
+"hasMath": false,
+"words": 351,
+"links": [
+{
+"t": "过电流保护与选择性",
+"id": "gpd-a4168883"
+}
+]
+},
+{
+"id": "gpd-60196db9",
+"library": "gpd",
+"folder": "低压配电",
+"path": "gpd-04-02_电击防护.md",
+"title": "电击防护（直接/间接接触）",
+"tags": [
+"电击防护",
+"SELV",
+"等电位联结",
+"RCD"
+],
+"updated": "2026-11-30",
+"summary": "直接接触防护：绝缘/遮拦/SELV 特低电压（≤50V）；间接接触防护：自动切断电源（过电流保护/RCD）+接地系统+等电位联结；防人身电击 RCD 选 30mA/0.1s。",
+"plain": "防触电两道防线：不让你碰到电（绝缘/安全电压），碰到故障电也能保命（接地泄流+保护跳闸+等电位让你摸哪都同电位）——30mA 是人体的生死线。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>SELV：≤50V AC（干燥）、潮湿 12~25V RCD 防电击：30mA/≤0.1s；防火：300mA 故障电流：$I_d=U/Z$（TN 相零回路阻抗）</p>",
+"pitfalls": [
+"RCD 30mA 与 300mA 混（30 防人身、300 防火）。",
+"等电位联结当接地（是使各导体同电位）。",
+"潮湿场所用普通安全电压（要更低 12V）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p><span class=\"wikilink\">接地系统型式</span> 是间接接触防护的载体；<span class=\"wikilink\">保护导体与截面积</span> 是故障电流通路。</p>"
+}
+],
+"hasMath": true,
+"words": 386,
+"links": []
+},
+{
+"id": "gpd-899103dd",
+"library": "gpd",
+"folder": "低压配电",
+"path": "gpd-04-03_接地系统型式.md",
+"title": "接地系统型式（TN/TT/IT）",
+"tags": [
+"TN系统",
+"TT系统",
+"IT系统",
+"接地"
+],
+"updated": "2026-11-30",
+"summary": "TN：电源中性点接地、外壳接零（故障形成短路回路，保护速断）；TT：电源接地、外壳独立接地（故障电流小，靠 RCD）；IT：电源不接地（第一次接地故障可运行，医院手术室用）。",
+"plain": "三种接地系统三种\"排障思路\"：TN 让故障变短路（一跳了之）；TT 让故障电流走大地（小，要靠 RCD）；IT 干脆不接地（第一次故障不跳闸，报警后继续运行）。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>TN：故障电流 $I_d=\\frac{U}{Z_{相零}}$（大，过电流保护切断） TT：$U_{接触}=I_d\\times R_A$（靠 RCD+限接触电压≤50V） TN-C（PEN 合一）/TN-S（分开）/TN-C-S（先合后分）</p>",
+"pitfalls": [
+"TN 与 TT 混（接零 vs 独立接地）。",
+"TT 靠过电流保护（电流小，要靠 RCD）。",
+"TN C 的 PEN 当普通 N 线（双重任务，截面≥10mm²）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p><span class=\"wikilink\">电击防护</span> 讲防护原理，本卡讲系统实现；<span class=\"wikilink\">保护导体与截面积</span> 讲导体规格。</p>"
+}
+],
+"hasMath": true,
+"words": 438,
+"links": []
+},
+{
+"id": "gpd-d86b178a",
+"library": "gpd",
+"folder": "低压配电",
+"path": "gpd-04-04_保护导体与截面积.md",
+"title": "保护导体与截面积（GB/T 16895.3）",
+"tags": [
+"PE线",
+"PEN线",
+"等电位联结",
+"截面积"
+],
+"updated": "2026-11-30",
+"summary": "PE 是故障电流通路：相线 S≤16mm² 时 PE=S；16<S≤35 时 PE=16mm²；S 35 时 PE≥S/2；PEN（铜）≥10mm²；总等电位联结线≥6mm²。",
+"plain": "PE 线截面三档口诀：\"小同（≤16 同截面）、中 16（16 35 固定 16）、大半（ 35 取一半）\"——PE 是保命线，截面必须够（故障电流全指望它）。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>PE 截面：S≤16→PE=S；16&lt;S≤35→PE=16；S&gt;35→PE≥S/2 PEN（铜）：≥10mm²（铝 16mm²） 总等电位联结线（铜）：≥6mm²</p>",
+"pitfalls": [
+"PE 截面一律取相线一半（分三档）。",
+"PEN 当普通 N 线选（≥10mm² 铜）。",
+"等电位联结线过细（≥6mm²）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>GB/T 16895.3-2024 是 2026 考季新版热点（d122–d126）；<span class=\"wikilink\">接地系统型式</span> 是系统背景。</p>"
+}
+],
+"hasMath": false,
+"words": 412,
+"links": []
+},
+{
+"id": "gpd-a4168883",
+"library": "gpd",
+"folder": "低压配电",
+"path": "gpd-04-05_过电流保护与选择性.md",
+"title": "过电流保护与选择性",
+"tags": [
+"断路器",
+"脱扣特性",
+"分断能力",
+"选择性"
+],
+"updated": "2026-11-30",
+"summary": "断路器选择：In≥Ijs（且≤导体载流量）、Icu≥短路电流、脱扣特性按负载（B 电子/C 配电/D 电机）；选择性配合：上级 In≥1.6 倍下级（过载）、上级短延时 下级（短路）。",
+"plain": "断路器四看：看电流（In≥Ijs）、看分断（Icu≥短路）、看曲线（电机选 D 躲起动）、看配合（上级 1.6 倍下级，故障时\"小的先跳大的不动\"）。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>In≥Ijs；Icu≥I″（短路电流） 脱扣：B 3~5In（电子）、C 5~10In（配电）、D 10~20In（电机） 选择性：上级 In≥1.6×下级；短路靠上级短延时</p>",
+"pitfalls": [
+"断路器 In 大于导体载流量（失去过载保护）。",
+"电机回路用 C 型（起动误动，应 D 型）。",
+"上下级 1:1 配置（无选择性，越级跳闸）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>选择性配合（d133–d136）是计算考点；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"gpd-efd88c7b\">低压配电与导体选择</button> 提供 Ijs 与短路电流。</p>"
+}
+],
+"hasMath": false,
+"words": 403,
+"links": [
+{
+"t": "低压配电与导体选择",
+"id": "gpd-efd88c7b"
+}
+]
+},
+{
+"id": "gpd-694deb47",
+"library": "gpd",
+"folder": "低压配电",
+"path": "gpd-04-06_SPD与电压骚扰防护.md",
+"title": "SPD 与电压骚扰防护",
+"tags": [
+"SPD",
+"电涌保护",
+"分级",
+"过电压"
+],
+"updated": "2026-11-30",
+"summary": "SPD（电涌保护器）正常高阻、过电压时低阻泄流钳压；分级配置：进线Ⅰ级（10/350μs 直击雷）、分配电Ⅱ级（8/20μs 感应/操作）、末端Ⅲ级；级间要能量配合（退耦）。",
+"plain": "SPD 是\"电压的泄洪闸\"：平时关着（高阻），电涌一来就开闸泄流把电压钳住；分级泄流像\"三道闸门\"——进线挡大洪水（直击雷）、分配电挡中浪、末端挡余波。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>Ⅰ级试验：10/350μs（直击雷，进线 LPZ0→1） Ⅱ级试验：8/20μs（感应/操作，分配电） 级间配合：能量配合/退耦（上级泄大流、下级钳低压）</p>",
+"pitfalls": [
+"SPD 串联安装（应并联）。",
+"只装一级（分级泄流）。",
+"Ⅰ级Ⅱ级波形混（10/350 直击、8/20 感应）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>SPD（d137–d140）是 GB/T 16895.10 核心；<span class=\"wikilink\">电击防护</span> 与防雷（Gpd-5）是它的应用场景。</p>"
+}
+],
+"hasMath": false,
+"words": 387,
+"links": []
+},
+{
+"id": "gpd-ab59664e",
+"library": "gpd",
+"folder": "防雷接地",
+"path": "gpd-05-01_防雷分类与滚球半径.md",
+"title": "防雷分类与滚球半径",
+"tags": [
+"防雷分类",
+"滚球半径",
+"防雷装置"
+],
+"updated": "2026-11-30",
+"summary": "建筑物防雷分三类：一类（爆炸危险，hr=30m）、二类（国家级重点/大型，hr=45m）、三类（一般民用，hr=60m）；防雷装置=接闪器+引下线+接地装置（外部）+等电位联结/SPD（内部）。",
+"plain": "防雷分类是\"保护等级\"：越危险滚球越小（保护越严）——30/45/60 三个滚球半径是必背数；防雷装置就是\"接闪 引流 入地\"三件套加内部防护。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>滚球半径：一类 30m、二类 45m、三类 60m 外部防雷装置：接闪器（杆/带/网/线）+引下线+接地装置 内部防雷装置：等电位联结+SPD</p>",
+"pitfalls": [
+"滚球半径记反（类别越高 hr 越小）。",
+"一类防雷当普通民用（是爆炸危险场所）。",
+"外部与内部防雷装置混。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p><button class=\"wlbtn\" data-action=\"open-node\" data-id=\"gpd-e739db0f\">滚球法保护范围</button> 用 hr 计算；<span class=\"wikilink\">引下线与接地装置</span> 是泄流通路。</p>"
+}
+],
+"hasMath": false,
+"words": 357,
+"links": [
+{
+"t": "滚球法保护范围",
+"id": "gpd-e739db0f"
+}
+]
+},
+{
+"id": "gpd-e739db0f",
+"library": "gpd",
+"folder": "防雷接地",
+"path": "gpd-05-02_滚球法保护范围.md",
+"title": "滚球法保护范围",
+"tags": [
+"滚球法",
+"保护半径",
+"接闪杆"
+],
+"updated": "2026-11-30",
+"summary": "以滚球半径 hr 的球体沿接闪器滚动，球体触及不到的空间即保护范围：地面半径 rx0=√(h(2hr−h))，高度 hx 处 rx=rx0−√(hx(2hr−hx))。",
+"plain": "滚球法把避雷针保护想象成\"一个球沿针滚动\"：球能滚到的地方危险（要接闪），滚不到的地方安全——针越高保护越大，但超过 hr 后收益递减。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>地面保护半径：$r_{x0}=\\sqrt{h(2h_r-h)}$（h=20、hr=45 → 37.4m） 高度 hx 处：$r_x=\\sqrt{h(2h_r-h)}-\\sqrt{h_x(2h_r-h_x)}$（hx=10 → 9.1m） h&gt;hr 时：滚球只在杆顶以上滚动（保护不再扩大）</p>",
+"pitfalls": [
+"保护半径与针高成正比（超过 hr 后不再扩大）。",
+"与折线法混（变电所针用折线法、建筑物用滚球法）。",
+"hx 处公式忘减第二项。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>滚球法（e107–e110）是每年案例轮换考点；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"gpd-0b91cfe7\">接闪网与引下线</button> 是防雷装置规格。</p>"
+}
+],
+"hasMath": true,
+"words": 427,
+"links": [
+{
+"t": "接闪网与引下线",
+"id": "gpd-0b91cfe7"
+}
+]
+},
+{
+"id": "gpd-0b91cfe7",
+"library": "gpd",
+"folder": "防雷接地",
+"path": "gpd-05-03_接闪网与引下线.md",
+"title": "接闪网与引下线",
+"tags": [
+"接闪网",
+"引下线",
+"网格尺寸",
+"间距"
+],
+"updated": "2026-11-30",
+"summary": "接闪网网格：一类≤5×5m、二类≤10×10m、三类≤20×20m；引下线把雷电流引入接地装置：一类≥2 根间距≤12m、二类≤18m、三类≤25m；可利用柱内主筋（≥10mm×4 根）。",
+"plain": "接闪网是屋顶的\"金属渔网\"（类别越高网越密）；引下线是雷电流的\"下行高速\"——要短直、够数（≥2 根）、间距达标，用柱内主筋最省事。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>网格：一类≤5×5、二类≤10×10、三类≤20×20m 引下线间距：一类≤12m、二类≤18m、三类≤25m；≥2 根 自然引下线：柱内主筋直径≥10mm（≥4 根）或≥16mm（≥2 根）</p>",
+"pitfalls": [
+"引下线只设 1 根（≥2 根）。",
+"间距记错（一类 12/二类 18/三类 25）。",
+"引下线 3m 内不做防接触电压处理。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p><button class=\"wlbtn\" data-action=\"open-node\" data-id=\"gpd-e739db0f\">滚球法保护范围</button> 定接闪器位置；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"gpd-a5dc8460\">接地电阻计算</button> 定泄流终点。</p>"
+}
+],
+"hasMath": false,
+"words": 377,
+"links": [
+{
+"t": "接地电阻计算",
+"id": "gpd-a5dc8460"
+},
+{
+"t": "滚球法保护范围",
+"id": "gpd-e739db0f"
+}
+]
+},
+{
+"id": "gpd-a5dc8460",
+"library": "gpd",
+"folder": "防雷接地",
+"path": "gpd-05-04_接地电阻计算.md",
+"title": "接地电阻计算",
+"tags": [
+"接地电阻",
+"冲击电阻",
+"垂直接地极",
+"并联"
+],
+"updated": "2026-11-30",
+"summary": "单根垂直接地极 R=ρ/(2πL)·ln(4L/d)；多根并联 R≈单根/n×利用系数（0.6 0.9）；冲击接地电阻 Ri=α·Rg（火花效应 α≤1）；一、二类防雷≤10Ω、三类≤30Ω。",
+"plain": "接地电阻是\"雷电流泄入大地的阻力\"：极越长越粗土越湿（ρ 小）电阻越小；多根并联能降阻但有屏蔽（乘利用系数）；雷电流大时土壤击穿打火，冲击电阻反而更小。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>单根：$R=\\frac{\\rho}{2\\pi L}\\ln\\frac{4L}{d}$（L=2.5m、d=0.05m、ρ=100 → 33.7Ω） 并联：$R\\approx\\frac{R_1}{n}\\times$ 利用系数（4 根×0.7 → 5.9Ω） 冲击：$R_i=\\alpha R_g$（α≤1，防雷用冲击值） 限值：一、二类≤10Ω、三类≤30Ω</p>",
+"pitfalls": [
+"防雷用 L 工频电阻（应用冲击电阻 Ri）。",
+"并联当简单相加除以 n（要乘利用系数）。",
+"优先用人工接地体（应优先利用基础钢筋）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>接地电阻计算（e124–e128）是案例常客；<span class=\"wikilink\">引下线与接地装置</span> 是结构组成。</p>"
+}
+],
+"hasMath": true,
+"words": 476,
+"links": []
+},
+{
+"id": "gpd-f4fe346a",
+"library": "gpd",
+"folder": "照明",
+"path": "gpd-06-01_照度标准与LPD.md",
+"title": "照度标准与 LPD",
+"tags": [
+"照度标准",
+"LPD",
+"光源选择",
+"色温"
+],
+"updated": "2026-11-30",
+"summary": "照度标准值：办公 300lx、商场 500lx、走廊 100lx；LPD=照明总功率/面积（W/m²）是节能核心指标；光源主流 LED（Ra≥80、办公 4000K 中性白）。",
+"plain": "照度是\"桌面有多亮\"（办公 300lx 够看文件）；LPD 是\"每平米花多少瓦\"（越省越好）——LED 高光效+合理配光是达标的两大抓手。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>照度标准：办公 300lx、教室 300lx、商场 500lx $LPD=\\frac{\\sum P}{A}$（W/m²，与限值比较） 光源参数：Ra≥80（一般场所）、办公 4000K、住宅 3000K</p>",
+"pitfalls": [
+"照度越高越好（过亮浪费且眩光）。",
+"LPD 与照度混（一个是功率密度、一个是照度水平）。",
+"色温乱选（办公冷白、住宅暖白）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p><button class=\"wlbtn\" data-action=\"open-node\" data-id=\"gpd-362f04c5\">利用系数法照度计算</button> 是照明设计主方法；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"gpd-481d1f28\">应急照明</button> 是特殊要求。</p>"
+}
+],
+"hasMath": true,
+"words": 381,
+"links": [
+{
+"t": "利用系数法照度计算",
+"id": "gpd-362f04c5"
+},
+{
+"t": "应急照明",
+"id": "gpd-481d1f28"
+}
+]
+},
+{
+"id": "gpd-362f04c5",
+"library": "gpd",
+"folder": "照明",
+"path": "gpd-06-02_利用系数法照度计算.md",
+"title": "利用系数法照度计算",
+"tags": [
+"利用系数法",
+"室形指数",
+"照度计算",
+"维护系数"
+],
+"updated": "2026-11-30",
+"summary": "平均照度 E=F×N×U×K/A：光通量×灯具数×利用系数（房间几何与反射决定）×维护系数（衰减 0.7 0.8）/面积——照明设计第一公式，可正算照度也可反算灯具数。",
+"plain": "利用系数法回答\"装几盏灯够亮\"：总光通量打个折（U：多少光真正到桌面；K：用久了衰减）再除以面积——正算照度够不够，反算需要几盏灯。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>$E=\\frac{F\\times N\\times U\\times K}{A}$ 反算：$N=\\frac{E\\times A}{F\\times U\\times K}$（向上取整） 室形指数：$RI=\\frac{LW}{(L+W)H}$（越大 U 越高）；维护系数 K：清洁 0.8、一般 0.7</p>",
+"pitfalls": [
+"维护系数 K 取 1（要打折 0.7 0.8）。",
+"室形指数公式记错（LW/((L+W)H)）。",
+"反算灯具数不向上取整。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>照度计算（f105–f110）是照明案例主力；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"gpd-e65c0cf7\">逐点计算法</button> 是点光源精确算法。</p>"
+}
+],
+"hasMath": true,
+"words": 422,
+"links": [
+{
+"t": "逐点计算法",
+"id": "gpd-e65c0cf7"
+}
+]
+},
+{
+"id": "gpd-e65c0cf7",
+"library": "gpd",
+"folder": "照明",
+"path": "gpd-06-03_逐点计算法.md",
+"title": "逐点计算法",
+"tags": [
+"逐点法",
+"平方反比",
+"余弦定律",
+"点光源"
+],
+"updated": "2026-11-30",
+"summary": "点光源照度 E=I×cosθ/d²：与光强成正比、与距离平方成反比、与入射角余弦成正比（θ 为光线与被照面法线的夹角）——精确计算某点照度的方法。",
+"plain": "逐点法算\"某一个点有多亮\"：灯越亮越近越正对照度越大——距离加倍照度变 1/4（平方反比），斜射还要再打余弦折扣。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>$E=\\frac{I\\cdot\\cos\\theta}{d^2}$（I 光强 cd、d 距离 m） 正下方（θ=0）：E=I/d²（I=1000cd、d=3m → 111lx） θ=60°：cosθ=0.5（照度减半）</p>",
+"pitfalls": [
+"θ 取错（是光线与被照面法线的夹角，不是与水平面）。",
+"忘平方（d 是一次方）。",
+"垂直照度与水平照度 θ 取法混。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p><button class=\"wlbtn\" data-action=\"open-node\" data-id=\"gpd-362f04c5\">利用系数法照度计算</button> 算平均、本卡算点值——照明计算两种方法互补。</p>"
+}
+],
+"hasMath": true,
+"words": 355,
+"links": [
+{
+"t": "利用系数法照度计算",
+"id": "gpd-362f04c5"
+}
+]
+},
+{
+"id": "gpd-481d1f28",
+"library": "gpd",
+"folder": "照明",
+"path": "gpd-06-04_应急照明.md",
+"title": "应急照明",
+"tags": [
+"应急照明",
+"疏散照明",
+"备用照明",
+"照度时间"
+],
+"updated": "2026-11-30",
+"summary": "应急照明分疏散照明（引导逃生：走道地面≥1.0lx）与备用照明（维持工作）；蓄电池持续供电≥90min（特殊场所 180min）。",
+"plain": "应急照明是\"火灾时的指路明灯\"：疏散照明照亮逃生路（地面≥1lx 能看清方向），备用照明让消防控制室继续工作——断电后至少撑 90 分钟。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>疏散照明：走道地面最低照度 ≥1.0lx（人员密集场所更高） 持续时间：≥90min（一般）、180min（医院/高层等特殊） 设置：疏散走道、安全出口、楼梯间</p>",
+"pitfalls": [
+"疏散与备用照明混（功能不同）。",
+"持续时间当 30min（≥90min）。",
+"照度要求与正常照明混（应急照度低很多）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p>应急照明（f115–f117）是消防相关考点；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"gpd-f4fe346a\">照度标准与 LPD</button> 是正常照明标准。</p>"
+}
+],
+"hasMath": false,
+"words": 342,
+"links": [
+{
+"t": "照度标准与 LPD",
+"id": "gpd-f4fe346a"
+}
+]
+},
+{
+"id": "gpd-2f7097b0",
+"library": "gpd",
+"folder": "电能质量",
+"path": "gpd-07-01_电能质量指标.md",
+"title": "电能质量指标",
+"tags": [
+"电压偏差",
+"频率偏差",
+"三相不平衡",
+"电能质量"
+],
+"updated": "2026-11-30",
+"summary": "电能质量五大指标：电压偏差（10kV ±7%）、频率偏差（±0.2Hz）、三相不平衡度（≤2%）、电压波动闪变、谐波畸变率 THD——各有国标限值。",
+"plain": "电能质量是\"电的体检报告\"：电压稳不稳（偏差）、频率准不准（±0.2Hz）、三相匀不匀（≤2%）、有没有闪（波动闪变）、波形纯不纯（谐波）。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>电压偏差：$\\frac{U_{实测}-U_N}{U_N}\\times100\\%$（10kV ±7%） 频率偏差：±0.2Hz；三相不平衡：≤2%（短时 4%） THD：$\\frac{\\sqrt{\\sum U_n^2}}{U_1}\\times100\\%$</p>",
+"pitfalls": [
+"偏差限值记错（10kV ±7%、220V +7%/−10%）。",
+"不平衡度与电压偏差混。",
+"THD 当算术和（是平方和开方）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p><button class=\"wlbtn\" data-action=\"open-node\" data-id=\"gpd-9e01e2b6\">谐波与治理</button> 是电能质量最活跃的问题；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"gpd-6e6483db\">无功补偿与节能</button> 是改善手段。</p>"
+}
+],
+"hasMath": true,
+"words": 391,
+"links": [
+{
+"t": "无功补偿与节能",
+"id": "gpd-6e6483db"
+},
+{
+"t": "谐波与治理",
+"id": "gpd-9e01e2b6"
+}
+]
+},
+{
+"id": "gpd-9e01e2b6",
+"library": "gpd",
+"folder": "电能质量",
+"path": "gpd-07-02_谐波与治理.md",
+"title": "谐波与治理",
+"tags": [
+"谐波",
+"THD",
+"滤波器",
+"谐波源"
+],
+"updated": "2026-11-30",
+"summary": "谐波源：整流/变频/开关电源/电弧炉等非线性负荷；特征谐波 6k±1（6 脉波以 5、7 次为主）；治理用 LC 无源滤波（调谐到特征频率吸收谐波）。",
+"plain": "谐波是\"电流波形的毛刺\"：电力电子设备把正弦波啃成锯齿——5、7 次最凶（6 脉波整流）；LC 滤波器调谐到 250Hz（5 次）给毛刺修条\"专用通道\"吸走。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>特征谐波：h=6k±1（6 脉波：5、7、11、13 次） 谐波阻抗：$X_{Lk}=k\\omega L$（感抗随次数增大）、$X_{Ck}=\\frac{1}{k\\omega C}$ THD：$\\frac{\\sqrt{\\sum U_n^2}}{U_1}$（例：20V+15V/100V=25%）</p>",
+"pitfalls": [
+"谐波次数乱猜（6 脉波是 6k±1）。",
+"滤波器不调谐（失谐效果差）。",
+"电容器在谐波下直接并联（要串电抗器防过载）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p><button class=\"wlbtn\" data-action=\"open-node\" data-id=\"gpd-2f7097b0\">电能质量指标</button> 讲限值；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"gpd-6e6483db\">无功补偿与节能</button> 讲补偿与滤波配合。</p>"
+}
+],
+"hasMath": true,
+"words": 411,
+"links": [
+{
+"t": "无功补偿与节能",
+"id": "gpd-6e6483db"
+},
+{
+"t": "电能质量指标",
+"id": "gpd-2f7097b0"
+}
+]
+},
+{
+"id": "gpd-6e6483db",
+"library": "gpd",
+"folder": "电能质量",
+"path": "gpd-07-03_无功补偿与节能.md",
+"title": "无功补偿与节能",
+"tags": [
+"无功补偿",
+"补偿容量",
+"串联电抗器",
+"节能"
+],
+"updated": "2026-11-30",
+"summary": "补偿容量 Qc=P(tanφ1−tanφ2)，分 3 组阶梯投切；谐波场合电容器串电抗器（4.5 6% 抑 5 次以上谐波放大）；过补偿使电压升高（功率因数超前）；节能：负载率 70 85%、风机水泵变频（P∝n³）。",
+"plain": "补偿三问：补多少（Qc=PΔtanφ）、怎么补（分组投切）、谐波怎么办（串电抗器防放大）——过补也坏事（电压抬高）；节能两大招：变压器别轻载、风机水泵变频（降速 20% 省电 50%）。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>$Q_c=P(\\tan\\varphi_1-\\tan\\varphi_2)$（0.8→0.95：0.75→0.33） 串联电抗率 4.5%~6%（抑 5 次及以上谐波） 损耗：空载（铁耗固定）+负载（铜耗∝β²）；变频 P∝n³</p>",
+"pitfalls": [
+"补偿越多越好（过补偿电压升高）。",
+"谐波场合直接并电容器（要串电抗器）。",
+"变压器轻载节能（轻载效率低浪费容量）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p><button class=\"wlbtn\" data-action=\"open-node\" data-id=\"gpd-9e01e2b6\">谐波与治理</button> 与补偿配合；Gpd-3 的补偿计算是本卡的基础。</p>"
+}
+],
+"hasMath": true,
+"words": 430,
+"links": [
+{
+"t": "谐波与治理",
+"id": "gpd-9e01e2b6"
+}
+]
+},
+{
+"id": "gpd-c543d0a6",
+"library": "gpd",
+"folder": "继电保护",
+"path": "gpd-08-01_继保基础与接线系数.md",
+"title": "继保基础与接线系数",
+"tags": [
+"继保四性",
+"接线系数",
+"微机保护",
+"一二次换算"
+],
+"updated": "2026-11-30",
+"summary": "继保四性：选择/速动/灵敏/可靠；微机型保护是主流（精度高、功能集成、可通信）；接线系数 Kjx 反映 CT 接线方式对动作电流的影响（两相两继电器=1、两相一继电器=√3）；二次动作电流=一次/CT 变比。",
+"plain": "继保是电路的\"保镖\"：打得准（选择）、打得快（速动）、看得见小贼（灵敏）、不掉链子（可靠）；微机保护是\"智能保镖\"（一机多能）；整定别忘了接线系数和一二次换算。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>二次动作电流：$I_{dz2}=\\frac{I_{dz1}}{K_i}$（CT 变比） 接线系数：两相两继电器 Kjx=1；两相一继电器 Kjx=√3 微机保护：测量+保护+控制+通信一体</p>",
+"pitfalls": [
+"四性记不全（选择/速动/灵敏/可靠）。",
+"整定忘除 CT 变比（继电器按二次整定）。",
+"接线系数忽视（两相一继电器 √3）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p><span class=\"wikilink\">线路保护整定</span> 与 <button class=\"wlbtn\" data-action=\"open-node\" data-id=\"gpd-4a1741b2\">变压器保护</button> 是继保两大应用；<span class=\"wikilink\">电动机与电容器保护</span> 是元件保护。</p>"
+}
+],
+"hasMath": true,
+"words": 410,
+"links": [
+{
+"t": "变压器保护",
+"id": "gpd-4a1741b2"
+}
+]
+},
+{
+"id": "gpd-a4dd5bfd",
+"library": "gpd",
+"folder": "继电保护",
+"path": "gpd-08-02_线路保护整定.md",
+"title": "线路保护整定（三段式）",
+"tags": [
+"过电流保护",
+"速断",
+"限时速断",
+"灵敏度"
+],
+"updated": "2026-11-30",
+"summary": "I 段速断（0s，躲末端最大短路 Idz=Kk×Id.max，保线路一部分）；II 段限时速断（+0.5s，与下级 I 段配合，保全线）；III 段定时限过电流（再+0.5s，躲最大负荷 Idz=(Kk·Kzq/Kf)·Ifh.max，作后备）。",
+"plain": "三段式是\"三道防线\"：速断最快但短视（只保前段）、限时速断稍慢保全线、过电流最慢管兜底——电流一段比一段小、时限一段比一段长，阶梯保证\"小的先跳\"。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>I 段：$I_{dz}=K_k\\times I_{d.max}$（Kk=1.3，躲末端最大短路） III 段：$I_{dz}=\\frac{K_k\\cdot K_{zq}}{K_f}\\times I_{fh.max}$（躲最大负荷+自启动） 灵敏度：$K_{sen}=\\frac{I^{(2)}_{min}}{I_{dz}}\\ge1.3$</p>",
+"pitfalls": [
+"速断保全长（只能保一部分）。",
+"III 段按短路电流整定（按最大负荷电流）。",
+"灵敏度用最大方式（用最小方式两相短路电流）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p><button class=\"wlbtn\" data-action=\"open-node\" data-id=\"gpd-c543d0a6\">继保基础与接线系数</button> 是前提；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"gpd-4a1741b2\">变压器保护</button> 是元件保护的对应体系。</p>"
+}
+],
+"hasMath": true,
+"words": 487,
+"links": [
+{
+"t": "变压器保护",
+"id": "gpd-4a1741b2"
+},
+{
+"t": "继保基础与接线系数",
+"id": "gpd-c543d0a6"
+}
+]
+},
+{
+"id": "gpd-4a1741b2",
+"library": "gpd",
+"folder": "继电保护",
+"path": "gpd-08-03_变压器保护.md",
+"title": "变压器保护",
+"tags": [
+"瓦斯保护",
+"差动保护",
+"后备保护",
+"励磁涌流"
+],
+"updated": "2026-11-30",
+"summary": "油浸变压器：瓦斯保护（本体内部故障主保护，轻瓦斯信号/重瓦斯跳闸）、纵差动（绕组及引出线主保护，两侧 CT 差流）、过电流（外部短路后备，躲最大负荷含自启动）。",
+"plain": "变压器保护\"内外兼修\"：肚子里出事靠瓦斯（气体继电器最灵），电气回路出事靠差动（两侧电流一比便知），外面受牵连靠过电流兜底——差动要躲励磁涌流（合闸冲击 6 8 倍）。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>瓦斯：轻瓦斯信号、重瓦斯跳闸（内部故障） 差动：区内故障差流≠0 动作；躲励磁涌流（6~8IN，二次谐波制动） 过电流：$I_{dz}=\\frac{K_k\\cdot K_{zq}}{K_f}I_{fh.max}$（后备）</p>",
+"pitfalls": [
+"瓦斯保护反应外部故障（只管油箱内部）。",
+"差动不躲励磁涌流（合闸误动）。",
+"差动与瓦斯互相替代（互补：差动对轻微匝间短路不灵敏）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p><span class=\"wikilink\">线路保护整定</span> 是线路保护；本卡是变压器保护——<span class=\"wikilink\">电动机与电容器保护</span> 是其他元件保护。</p>"
+}
+],
+"hasMath": true,
+"words": 407,
+"links": []
+},
+{
+"id": "gpd-27db994c",
+"library": "gpd",
+"folder": "继电保护",
+"path": "gpd-08-04_电动机与电容器保护.md",
+"title": "电动机与电容器保护、自动装置",
+"tags": [
+"电动机保护",
+"热继电器",
+"电容器保护",
+"自动装置"
+],
+"updated": "2026-11-30",
+"summary": "电动机：短路保护（速断/熔断器）+过载保护（热继电器，按 1.0 1.05IN 整定，反时限）；电容器：单台熔丝+成组过电流/过电压/失压保护；自动装置：重合闸（瞬时故障重合、永久闭锁）、备自投（失压+无故障+有压才投）。",
+"plain": "电动机怕两样：短路（烧）用过流/速断、过载（热）用热继电器（按额定电流整定，过载反时限跳）；电容器怕击穿（熔丝）和过压；重合闸与备自投是供电可靠性的\"自动卫士\"。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>热继电器：整定 1.0~1.05×IN（躲起动，过载反时限） 电动机速断：躲起动电流 备自投条件：工作失压+母线无故障+备用有压</p>",
+"pitfalls": [
+"热继电器按起动电流整定（按额定电流）。",
+"重合闸对永久故障反复重合（一次即闭锁）。",
+"备自投在故障未隔离时投入（扩大事故）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p><button class=\"wlbtn\" data-action=\"open-node\" data-id=\"gpd-4a1741b2\">变压器保护</button> 与 <span class=\"wikilink\">线路保护整定</span> 是继保主体；本卡覆盖元件保护与自动装置。</p>"
+}
+],
+"hasMath": false,
+"words": 391,
+"links": [
+{
+"t": "变压器保护",
+"id": "gpd-4a1741b2"
+}
+]
+},
+{
+"id": "gpd-e2b96c2c",
+"library": "gpd",
+"folder": "电气传动",
+"path": "gpd-09-01_电动机选择与起动.md",
+"title": "电动机选择与起动",
+"tags": [
+"电动机选择",
+"起动方式",
+"星三角",
+"自耦起动"
+],
+"updated": "2026-11-30",
+"summary": "电动机按负载性质/工作制/环境/容量选择（留 10 25% 裕度）；起动方式：直接（4 7IN）、星三角（1/3）、自耦（k²）、软起动/变频；起动电压降经常起动 ≤15%、不经常 ≤20 30%。",
+"plain": "选电机看\"干什么活\"（负载/工作制/环境）；起动是\" Gentle 起步\"：小电机直接上（电流 4 7 倍但容量小没事），大电机要\"缓冲\"——星三角降到 1/3、自耦降到 k²、软起动/变频最平滑。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>容量：负载功率×(1.1~1.25) 起动电流：直接 4~7IN；星三角 1/3；自耦 k²（抽头 65%→0.42） 起动电压降：≤15%（经常）/≤20~30%（不经常）</p>",
+"pitfalls": [
+"电机越大越好（轻载低效）。",
+"星三角用于重载起动（转矩也降 1/3，只适合轻载）。",
+"起动电压降忽视（影响其他设备）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p><button class=\"wlbtn\" data-action=\"open-node\" data-id=\"gpd-2d13fe6f\">调速与变频</button> 是起动之后的运行控制；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"gpd-3d20b5d9\">电气控制与 PLC</button> 是实现回路。</p>"
+}
+],
+"hasMath": false,
+"words": 409,
+"links": [
+{
+"t": "电气控制与 PLC",
+"id": "gpd-3d20b5d9"
+},
+{
+"t": "调速与变频",
+"id": "gpd-2d13fe6f"
+}
+]
+},
+{
+"id": "gpd-2d13fe6f",
+"library": "gpd",
+"folder": "电气传动",
+"path": "gpd-09-02_调速与变频.md",
+"title": "调速与变频",
+"tags": [
+"变频调速",
+"恒转矩恒功率",
+"变频节能",
+"变频器选择"
+],
+"updated": "2026-11-30",
+"summary": "调速三方式：变极（有级）、变频（无级主流）、变转差率；变频基频以下恒转矩（U/f 恒定）、基频以上恒功率（弱磁）；n=60f(1−s)/p；风机水泵 P∝n³ 变频节能显著；变频器按电机额定电流选（留 10 20% 裕度）。",
+"plain": "变频是\"电机的油门\"：基频以下保持磁通（U/f 恒定）恒转矩，基频以上电压到顶只能弱磁恒功率；风机水泵负载 P∝n³——降速 20% 省电 50%，这就是变频节能的底气。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>转速：$n=\\frac{60f(1-s)}{p}$（f=40Hz、p=2、s=0.04 → 1152r/min） 基频以下：U/f 恒定（恒转矩）；基频以上：弱磁（恒功率） 变频器：输出电流 ≥ 电机额定电流×(1.1~1.2)</p>",
+"pitfalls": [
+"基频以上还恒转矩（弱磁恒功率）。",
+"变频器按功率不按电流选（按电流匹配）。",
+"任何负载都变频节能（恒转矩负载节能有限）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p><button class=\"wlbtn\" data-action=\"open-node\" data-id=\"gpd-e2b96c2c\">电动机选择与起动</button> 是前提；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"gpd-3d20b5d9\">电气控制与 PLC</button> 是控制实现。</p>"
+}
+],
+"hasMath": true,
+"words": 427,
+"links": [
+{
+"t": "电动机选择与起动",
+"id": "gpd-e2b96c2c"
+},
+{
+"t": "电气控制与 PLC",
+"id": "gpd-3d20b5d9"
+}
+]
+},
+{
+"id": "gpd-3d20b5d9",
+"library": "gpd",
+"folder": "电气传动",
+"path": "gpd-09-03_电气控制与PLC.md",
+"title": "电气控制与 PLC",
+"tags": [
+"自锁",
+"互锁",
+"点动长动",
+"PLC"
+],
+"updated": "2026-11-30",
+"summary": "自锁：接触器辅助触点并联起动按钮实现长动；互锁：正反转接触器串联对方常闭触点防同时吸合短路；点动无自锁（按住转）、长动有自锁；PLC 组成=CPU+存储器+I/O+电源，循环扫描（输入采样→程序执行→输出刷新）。",
+"plain": "自锁是\"按下就不用管\"（触点自己保持），互锁是\"你动我就不能动\"（正反转防短路）；PLC 是\"可编程的继电器柜\"：循环扫描三阶段，串行执行是它与继电器并行控制的本质区别。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>自锁：辅助常开触点并联起动按钮 互锁：正反转接触器串联对方常闭触点 PLC 扫描：输入采样 → 程序执行 → 输出刷新（循环）</p>",
+"pitfalls": [
+"自锁与互锁混（一个保持、一个防冲突）。",
+"点动加自锁（点动就是要\"松手即停\"）。",
+"PLC 与继电器控制混（串行扫描 vs 并行）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p><button class=\"wlbtn\" data-action=\"open-node\" data-id=\"gpd-e2b96c2c\">电动机选择与起动</button> 与 <button class=\"wlbtn\" data-action=\"open-node\" data-id=\"gpd-2d13fe6f\">调速与变频</button> 是控制对象；本卡是控制实现。</p>"
+}
+],
+"hasMath": false,
+"words": 384,
+"links": [
+{
+"t": "电动机选择与起动",
+"id": "gpd-e2b96c2c"
+},
+{
+"t": "调速与变频",
+"id": "gpd-2d13fe6f"
+}
+]
+},
+{
+"id": "gpd-b533cfcb",
+"library": "gpd",
+"folder": "消防智能化",
+"path": "gpd-10-01_消防电源与配电.md",
+"title": "消防电源与配电",
+"tags": [
+"消防负荷",
+"双重电源",
+"末端互投",
+"EPS",
+"柴发"
+],
+"updated": "2026-11-30",
+"summary": "消防负荷按建筑高度与重要性分级（一类高层/重要建筑一级）；一级消防负荷双重电源+最末一级配电箱自动切换（末端互投）；EPS 按 1.2 倍应急负荷选（应急照明）、UPS≥30min（消防控制室）、柴发按消防负荷留裕度。",
+"plain": "消防供电是\"保命电\"：一级消防负荷双电源，而且切换点要放在最末一级配电箱（离设备最近，切换最可靠）；EPS 管应急照明、UPS 管消防控制室、柴发管大容量长时间——各管一段。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>一级消防负荷：双重电源+末端互投 EPS：容量 ≥1.2×应急负荷；UPS：后备 ≥30min 柴发：按消防负荷留裕度（考虑消防泵起动冲击）</p>",
+"pitfalls": [
+"切换点放在变电站（应最末一级配电箱）。",
+"EPS 与 UPS 混用（EPS 应急照明、UPS 不间断）。",
+"柴发容量按负荷正好选（留起动裕度）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p><button class=\"wlbtn\" data-action=\"open-node\" data-id=\"gpd-abaa11b9\">火灾自动报警与联动</button> 是消防的\"神经系统\"；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"gpd-dec63a92\">建筑智能化</button> 是更广泛的弱电体系。</p>"
+}
+],
+"hasMath": false,
+"words": 406,
+"links": [
+{
+"t": "建筑智能化",
+"id": "gpd-dec63a92"
+},
+{
+"t": "火灾自动报警与联动",
+"id": "gpd-abaa11b9"
+}
+]
+},
+{
+"id": "gpd-abaa11b9",
+"library": "gpd",
+"folder": "消防智能化",
+"path": "gpd-10-02_火灾自动报警与联动.md",
+"title": "火灾自动报警与联动",
+"tags": [
+"火灾探测器",
+"报警联动",
+"消防控制室",
+"探测器布置"
+],
+"updated": "2026-11-30",
+"summary": "系统=探测器+报警控制器+联动装置+警报装置；感烟（早期阴燃，60 80m²/只、间距≤15m）与感温（厨房等）按场所选；火灾确认后联动：切非消防电源、启动排烟、电梯迫降、释放门禁；消防控制室设首层或地下一层直通室外。",
+"plain": "报警系统是\"感知 判断 动作\"链条：探测器站岗（感烟管阴燃、感温管高温）、控制器判断、联动执行（断电/排烟/迫降电梯/开门禁）——消防控制室是中枢，要放在好进好出的位置。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>探测器数量：N=房间面积/单只保护面积（感烟 60~80m²/只） 间距：感烟≤15m、感温≤10m 联动动作：切非消防电源/排烟/迫降电梯/释放门禁</p>",
+"pitfalls": [
+"厨房用感烟（油烟误报，用感温）。",
+"联动不切非消防电源（必须切，防触电）。",
+"消防控制室放地下深处（要直通室外）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p><button class=\"wlbtn\" data-action=\"open-node\" data-id=\"gpd-b533cfcb\">消防电源与配电</button> 是供电保障；<button class=\"wlbtn\" data-action=\"open-node\" data-id=\"gpd-dec63a92\">建筑智能化</button> 是更大体系。</p>"
+}
+],
+"hasMath": false,
+"words": 385,
+"links": [
+{
+"t": "建筑智能化",
+"id": "gpd-dec63a92"
+},
+{
+"t": "消防电源与配电",
+"id": "gpd-b533cfcb"
+}
+]
+},
+{
+"id": "gpd-dec63a92",
+"library": "gpd",
+"folder": "消防智能化",
+"path": "gpd-10-03_建筑智能化.md",
+"title": "建筑智能化",
+"tags": [
+"综合布线",
+"机房工程",
+"安防系统",
+"IBMS"
+],
+"updated": "2026-11-30",
+"summary": "综合布线六子系统（工作区/水平/管理/干线/设备间/进线间），六类线支持千兆；机房工程=供配电（UPS）+精密空调+消防+接地+监控；安防三大件（视频监控/入侵报警/门禁）；IBMS 集成平台统一管控各弱电子系统。",
+"plain": "智能化是建筑的\"神经系统\"：综合布线是\"血管\"（六子系统全链路）、机房是\"心脏\"（电冷安全一体）、安防是\"门卫\"（看防管）、IBMS 是\"大脑\"（各系统统一管）。",
+"formal": "",
+"analogy": "",
+"formulas": "<p>综合布线：6 子系统；六类（Cat6）支持千兆 机房工程：UPS+精密空调+气体消防+等电位接地+动环监控 安防：视频监控+入侵报警+出入口控制（门禁）</p>",
+"pitfalls": [
+"布线等级乱选（千兆用六类/超五类）。",
+"机房只重装修（电冷安全才是核心）。",
+"IBMS 与各子系统混（是集成平台）。"
+],
+"sections": [
+{
+"h": "正文",
+"html": "<p><button class=\"wlbtn\" data-action=\"open-node\" data-id=\"gpd-abaa11b9\">火灾自动报警与联动</button> 是智能化中的消防子系统；本卡覆盖更广泛的弱电体系。</p>"
+}
+],
+"hasMath": false,
+"words": 386,
+"links": [
+{
+"t": "火灾自动报警与联动",
+"id": "gpd-abaa11b9"
+}
+]
+}
+]
+}

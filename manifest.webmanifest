@@ -1,0 +1,29 @@
+{
+  "name": "注电考试通 · 注册电气工程师备考",
+  "short_name": "注电考试通",
+  "description": "注册电气工程师：公共基础 / 专业基础 / 供配电 / 发输变电 概念卡 + 例题精讲 + 碎片刷题，离线可用",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0a111f",
+  "theme_color": "#0a111f",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
